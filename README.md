@@ -30,8 +30,8 @@ Copie a pasta da skill que você quer para a pasta de skills do seu agente:
 Exemplo:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPO.git
-cp -r SEU-REPO/skills/competitor-carousel ~/.codex/skills/
+git clone https://github.com/AndersonLeoni/arsenal-de-skills-ia.git
+cp -r arsenal-de-skills-ia/skills/competitor-carousel ~/.codex/skills/
 ```
 
 Depois é só pedir pelo nome: *"usa a skill competitor-carousel com o perfil @fulano"*.
