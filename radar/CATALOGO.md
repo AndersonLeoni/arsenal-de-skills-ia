@@ -33,7 +33,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (13)
+## Já instalado (14)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -50,6 +50,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Video Shotcraft | Vídeo | Planos e linguagem de câmera para vídeo com IA. | Já instalado | instalado | 3 | 2026-12-12 (22h) | repositório não identificado no post |
 | Anything2Explainer | Vídeo | Qualquer tema vira vídeo explicativo (licença não-comercial). | Já instalado | instalado | 3 | 2026-12-12 (22h) | repositório não identificado no post |
 | Herk Edit Kit | Vídeo | Kit de edição de vídeo com agente. | Já instalado | instalado | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
+| cidade_3d_mapa (adaptada) | Mapa 3D/imobiliário | Cidade 3D a partir do OpenStreetMap: prédios reais extrudados em Three.js, cidade crescendo, noite, voo de câmera, imóveis marcados e proposta para imobiliária. Adaptada do fluxo do carrossel do @gut1n, sem copiar conteúdo. | Adaptado para a casa | instalado/adaptado | 1 | 2026-12-13 (post @gut1n) | [inspiração](https://www.instagram.com/p/Dg2EY9sAKV2/) |
 
 ## Só no radar — talvez (58)
 
