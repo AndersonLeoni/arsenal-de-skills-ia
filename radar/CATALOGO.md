@@ -51,6 +51,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Anything2Explainer | Vídeo | Qualquer tema vira vídeo explicativo (licença não-comercial). | Já instalado | instalado | 3 | 2026-12-12 (22h) | repositório não identificado no post |
 | Herk Edit Kit | Vídeo | Kit de edição de vídeo com agente. | Já instalado | instalado | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | cidade_3d_mapa (adaptada) | Mapa 3D/imobiliário | Cidade 3D a partir do OpenStreetMap: prédios reais extrudados em Three.js, cidade crescendo, noite, voo de câmera, imóveis marcados e proposta para imobiliária. Adaptada do fluxo do carrossel do @gut1n, sem copiar conteúdo. | Adaptado para a casa | instalado/adaptado | 1 | 2026-12-13 (post @gut1n) | [inspiração](https://www.instagram.com/p/Dg2EY9sAKV2/) |
+| ficha_treino_garmin (adaptada) | Treino/Garmin | Ficha do personal (foto, PDF ou texto) vira treinos estruturados no Garmin, distribuídos na semana, via intervals.icu com alvo aberto. Adaptada do fluxo do reel do @douglasniccolas, sem copiar conteúdo; fluxo já provado na periodização do Anderson. | Adaptado para a casa | instalado/adaptado | 1 | 2026-12-13 (reel @douglasniccolas) | [inspiração](https://www.instagram.com/reel/DgPs4zUREhX/) |
 
 ## Só no radar — talvez (58)
 
