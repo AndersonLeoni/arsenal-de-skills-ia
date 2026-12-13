@@ -59,3 +59,27 @@ ID interno avocado_v2:vdc_31875_pt_br), escolhida pelo Anderson por soar mais
 paulista e humana que a voz anterior, que ele achou carioca demais e pouco
 humana. Tomada contínua, ritmo de listão. Abertura e fechamento podem usar o
 Crimson animado em close falando, com esta voz por cima da animação.
+
+Atualização 2026-12-13: abertura/fechamento com Crimson falando usam voz gerada
+junto da animação (sincronia labial perfeita), pedindo voz masculina paulista
+natural; narração dos cards segue a Voz A. Anderson aprovou como "melhor que
+nada, refinando nos próximos" — a cada episódio, tentar refinar a voz falante.
+Nunca colocar narração separada sobre close falante (dessincroniza).
+
+## Limite de gerações de fala (2026-12-13)
+
+No máximo **duas tentativas de geração por trecho falante** (abertura e
+fechamento) por episódio. Depois disso, usar a melhor tomada já gerada e
+remontar — nunca ficar regenerando em busca da tomada perfeita. Anderson
+cobrou isso no episódio 1 ("primeiro" saía "primeuro" numa tomada e certo
+na anterior; a tomada aprovada tinha só o "s-kills" como senão menor).
+Pronúncia a vigiar nas falas geradas: "primeiro" e "SKILLS" como palavra
+única. Se um trecho aprovado já existe, reaproveitar o arquivo em vez de
+gerar de novo.
+
+## Calendário de constância (definido pelo Anderson em 2026-12-13)
+- Segunda: carrossel de livro.
+- Segunda e sexta: reels das ferramentas de IA (Crimson apresenta).
+- Quinta: TBT.
+- Fotos únicas ou carrossel da vida particular quando houver momento, para manter as características pessoais do perfil.
+- Stories pontuais e diários quando aplicado: treino, periodização, conclusão de livro etc.

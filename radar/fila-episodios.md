@@ -2,8 +2,8 @@
 
 **Formato confirmado em 12/12/2026: cada episódio apresenta
 obrigatoriamente 10 skills/repositórios**, em lista numerada rápida, no
-ritmo dos vídeos de listão (referência: o reel dos 32 repos). Um episódio
-a cada 3 dias, o Crimson apresentando só como "Crimson", narração contínua
+ritmo dos vídeos de listão (referência: o reel dos 32 repos). Episódios
+de ferramentas às segundas e sextas, o Crimson apresentando só como "Crimson", narração contínua
 e fluida, e o CTA no fim: comentar **SKILLS** para receber o guia em PDF
 na DM. A automação do ManyChat (plano grátis) migra de publicação em
 publicação. Cada edição do PDF destaca exatamente os 10 do episódio.
@@ -14,13 +14,12 @@ radar, guia, fila e roteiros ficam versionados aqui (ver
 
 ## Quantos episódios o banco atual sustenta
 
-Banco de 12/12/2026: 77 itens — 15 em avaliação (vale instalar),
-11 já instalados, 32 só no radar (talvez) e 19 descartados (fora dos
-episódios). Descartados à parte, são 58 itens apresentáveis:
-**5 episódios completos de 10 (ep. 1–5), mais 8 itens de reserva** que
-fecham o ep. 6 quando o radar trouxer pelo menos 2 novidades
-apresentáveis. Somando o episódio 0 (arsenal), são 6 episódios prontos
-para montar só com o banco atual, sem depender de varredura nova.
+Banco de 13/12/2026: 118 itens — 22 em avaliação (vale instalar),
+13 já instalados, 58 só no radar (talvez) e 25 descartados (fora dos
+episódios). Descartados à parte, são 93 itens apresentáveis:
+**9 episódios completos de 10, mais 3 itens de reserva**. Os eps. 1–6
+abaixo já estão alocados (60 itens); os 33 restantes formam a reserva
+que fecha os eps. 7–9 e sobra 3, sem depender de varredura nova.
 
 Regra de honestidade: status real de cada item na tela e no roteiro.
 Item em avaliação ou só no radar ainda não foi instalado/testado, e o
@@ -35,7 +34,7 @@ paper-cut-animation, paper-pop-up-book, verify-scheduled-posts,
 ffmpeg-video-tools, youtube-clipper, video-prompt-film, bang-motion e
 instagram-content-agent. Status: **testado**. Piloto v2 pronto.
 
-## Episódio 1 — 15/12/2026 · pendente
+## Episódio 1 — segunda 14/12/2026, 9h · agendado
 
 Roteiro pronto em [episodios/ep01-roteiro.md](../episodios/ep01-roteiro.md).
 Os 10 desta edição são os destaques do guia em PDF.
@@ -53,7 +52,7 @@ Os 10 desta edição são os destaques do guia em PDF.
 | 9 | Matt Pocock Skills | Programação | em avaliação |
 | 10 | last30days-skill | Pesquisa | em avaliação |
 
-## Episódio 2 — 18/12/2026 · pendente
+## Episódio 2 — sexta 18/12/2026 · pendente
 
 Os 5 restantes em avaliação + 5 talvez de maior menção, com variedade
 de categoria.
@@ -71,22 +70,28 @@ de categoria.
 | 9 | yt-dlp | Vídeo/download | só no radar |
 | 10 | Diagram Design | Design/diagramas | só no radar |
 
-## Episódio 3 — 21/12/2026 · pendente
+## Episódio 3 — segunda 21/12/2026 · pendente (novidades de 13/12)
+
+Os 7 recomendados novos de 13/12 (em avaliação) + os 3 "só no radar"
+de maior menção do dia. Os 10 que estavam aqui (Motion Skills,
+Three.js Skills, Impeccable, Graphify, Caveman, claude-mem, Karpathy
+Skills / LLM Wiki, gstack, DeepFilterNet, T3 Code) descem para a
+reserva, sem sair do banco.
 
 | # | Item | Categoria | Status |
 |---|------|-----------|--------|
-| 1 | Motion Skills | Vídeo/motion | só no radar |
-| 2 | Three.js Skills | 3D/web | só no radar |
-| 3 | Impeccable | Design | só no radar |
-| 4 | Graphify | Código/contexto | só no radar |
-| 5 | Caveman | Programação | só no radar |
-| 6 | claude-mem | Memória/contexto | só no radar |
-| 7 | Karpathy Skills / LLM Wiki | Memória/conhecimento | só no radar |
-| 8 | gstack | Testes/web | só no radar |
-| 9 | DeepFilterNet | Áudio | só no radar |
-| 10 | T3 Code | Agentes | só no radar |
+| 1 | earshot (LeonInx/earshot) | Áudio | em avaliação |
+| 2 | auto-editor (WyattBlue/auto-editor) | Vídeo falado | em avaliação |
+| 3 | Chrome DevTools MCP | Automação web/MCP | em avaliação |
+| 4 | Reanimate | Vídeo/motion | em avaliação |
+| 5 | video-to-skill | Vídeo/skills | em avaliação |
+| 6 | artemnovitckii/content-skills | Conteúdo | em avaliação |
+| 7 | OpenFilm | Vídeo | em avaliação |
+| 8 | skill-creator | Skills | só no radar |
+| 9 | Frontend Slides (zarazhangrui/frontend-slides) | Design/apresentações | só no radar |
+| 10 | MotionSites-AI/claude-skill | Design/sites | só no radar |
 
-## Episódio 4 — 24/12/2026 · pendente
+## Episódio 4 — sexta 25/12/2026 · pendente (cai no Natal — confirmar se mantém ou remaneja)
 
 | # | Item | Categoria | Status |
 |---|------|-----------|--------|
@@ -101,7 +106,7 @@ de categoria.
 | 9 | youtube-agent-skill | YouTube | só no radar |
 | 10 | unslop | Design | só no radar |
 
-## Episódio 5 — 27/12/2026 · pendente (edição "já uso")
+## Episódio 5 — segunda 28/12/2026 · pendente (edição "já uso")
 
 Os já instalados fora do pacote das 10 — episódio com prova de uso,
 sem selo de avaliação.
@@ -119,10 +124,10 @@ sem selo de avaliação.
 | 9 | Anatomy | Skills | instalado |
 | 10 | Video Shotcraft | Vídeo | instalado |
 
-## Episódio 6 — 30/12/2026 · reserva (8/10, aguardando radar)
+## Episódio 6 — sexta 01/01/2027 · pendente (fechado com o radar de 13/12)
 
-Fecha quando entrarem pelo menos 2 novidades apresentáveis nas
-varreduras seguintes. Itens com repositório não identificado ou detalhe
+Fechou 10/10 com NotebookLM Skill e Scroll World, novidades de
+13/12 12h. Itens com repositório não identificado ou detalhe
 escasso (/brag, Huashu Motion) só entram se a fonte for confirmada;
 Anything2Explainer entra com o aviso de licença não-comercial.
 
@@ -136,7 +141,24 @@ Anything2Explainer entra com o aviso de licença não-comercial.
 | 6 | Figma MCP | Design/MCP | só no radar |
 | 7 | mcpfs | MCP/infra | só no radar |
 | 8 | Anything2Explainer | Vídeo | instalado |
-| 9–10 | novidades do radar | — | a definir |
+| 9 | NotebookLM Skill (PleasePrompto) | Conhecimento | só no radar |
+| 10 | Scroll World | Design/web | só no radar |
+
+## Reserva — eps. 7–9 + 3 (33 itens, banco de 13/12/2026)
+
+Candidatos aos próximos pacotes de 10, na ordem em que o radar os
+trouxe: Motion Skills, Three.js Skills, Impeccable, Graphify, Caveman,
+claude-mem, Karpathy Skills / LLM Wiki, gstack, DeepFilterNet, T3 Code
+(descidos do ep. 3), morluto/rea, Awesome Claude Design / getdesign.md,
+Design Motion Principles (kylezantos), HKUDS/CLI-Anything,
+Agent-Skills-for-Context-Engineering (muratcankoylan), jakubkrehel/skills,
+Agent Reach (Agent-Reach), petergpt/cpp-3d-styles, VideoLingo, GRILL ME,
+shadcn/ui, KKKKhazix/khazix-skills, Awesome DESIGN.md (awesome-design-md),
+WhisperX, Baoyu Skills (JimLiu/baoyu-skills),
+Knowledge Work Plugins (anthropics/knowledge-work-plugins),
+planning-with-files, MediaPipe + rembg, Postiz, pixelfx + Logo Design,
+Bumblebee (Perplexity) e os já instalados instagram-agent-skill e
+Herk Edit Kit (candidatos a uma segunda edição "já uso").
 
 Depois disso, a fila se alimenta das varreduras diárias do radar
 (8h, 12h e 22h): item novo com veredito vale/talvez entra no próximo

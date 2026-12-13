@@ -7,3 +7,8 @@ __pycache__/
 *.mp3
 *.m4a
 carrossel/story-base.jpg
+
+# Artefatos locais de geração
+episodios/.thumbnails/
+episodios/ep01-capa.jpg
+episodios/media-generation-*.json
