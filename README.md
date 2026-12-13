@@ -38,6 +38,38 @@ Depois é só pedir pelo nome: *"usa a skill competitor-carousel com o perfil @f
 
 Algumas skills são adaptações de projetos maiores. Nesses casos, o `SKILL.md` indica o repositório original para instalar o conjunto completo de ferramentas.
 
+## Este repositório é o banco de dados
+
+Além das 10 skills testadas, este repositório é a base oficial do
+projeto: os materiais dos relatórios do radar, o catálogo, o guia em
+PDF, a fila e os roteiros dos episódios ficam versionados aqui. Tudo
+que o radar de repositórios de IA encontra entra com veredito e status
+honesto (testado / instalado / em avaliação / só no radar /
+descartado). Item não instalado não tem código copiado aqui — tem
+resumo, motivo e link do original, com crédito. Sem dados brutos
+pesados e sem arquivos pessoais: só o material do relatório, em
+formato legível.
+
+Onde fica cada material:
+
+- [`skills/`](skills/) — as 10 skills testadas do pacote, uma pasta
+  por skill, cada uma com seu `SKILL.md`
+- [`radar/`](radar/) — o banco da curadoria:
+  [CATALOGO.md](radar/CATALOGO.md) com todos os itens, vereditos e
+  status (fonte de dados: [catalogo.json](radar/catalogo.json));
+  [relatorios/](radar/relatorios/) com o resumo arquivado de cada
+  execução do radar (posts analisados, período, itens e vereditos);
+  e [fila-episodios.md](radar/fila-episodios.md) com os pacotes de 10
+  dos próximos episódios
+- [`guia/`](guia/) — o [Guia do Crimson em PDF](guia/arsenal-guia.pdf),
+  edição datada com as 10 testadas e os 10 destaques do episódio
+  atual; é esse PDF que a DM entrega para quem comenta **SKILLS**
+- [`episodios/`](episodios/) — roteiro e legenda de cada episódio da
+  série em que o Crimson apresenta, a cada 3 dias no
+  [@anderson.leoni](https://www.instagram.com/anderson.leoni/),
+  obrigatoriamente **10 skills/repositórios por episódio**, em lista
+  numerada rápida no estilo dos vídeos de listão
+
 ## Créditos e licenças
 
 Curadoria, organização, adaptações em português e as skills próprias são do autor deste repositório. As skills adaptadas mantêm o crédito e a licença dos autores originais — veja [CREDITS.md](CREDITS.md).

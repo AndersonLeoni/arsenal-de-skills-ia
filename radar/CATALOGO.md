@@ -1,0 +1,110 @@
+# Catálogo do radar — Arsenal de Skills de IA
+
+Banco vivo da curadoria: tudo que o radar de repositórios de IA no Instagram encontrou, com veredito e **status honesto**. Item "em avaliação" ou "só no radar" **não foi instalado nem testado** — está aqui para não se perder, com crédito e link do original quando o post identificou. Nenhum código de terceiros não instalados é copiado neste repositório.
+
+**Status:** `testado` (uso real no fluxo) · `instalado` (na máquina, em uso) · `em avaliação` (vale instalar, aguardando teste) · `só no radar` (talvez um dia) · `descartado` (não faz sentido, com motivo).
+
+Menções = posts que citaram o item na varredura de 12/12/2026. Aviso: listões repostados inflam menções; menção alta não é prova de uso.
+
+## Em avaliação — vale instalar (15)
+
+| Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
+|---|---|---|---|---|---|---|---|
+| Ponytail | Programação | Skill pequena que faz o agente escrever menos código desnecessário. | Vale instalar | em avaliação | 9 | 2026-12-12 (teste) | repositório não identificado no post |
+| Superpowers | Fluxo de engenharia | Fluxo de trabalho estruturado para agentes programarem. | Vale instalar | em avaliação | 9 | 2026-12-12 (teste) | repositório não identificado no post |
+| Claude Shorts | Vídeo curto | Gera shorts/reels a partir de conteúdo com o agente. | Vale instalar | em avaliação | 7 | 2026-12-12 (teste) | repositório não identificado no post |
+| Ghost Editor | Vídeo falado | Edição automática de vídeo de pessoa falando para a câmera. | Vale instalar | em avaliação | 7 | 2026-12-12 (teste) | repositório não identificado no post |
+| Matt Pocock Skills | Programação | Hábitos leves de engenharia para agentes, do Matt Pocock. | Vale instalar | em avaliação | 6 | 2026-12-12 (teste) | repositório não identificado no post |
+| Cloudflare security-audit-skill | Segurança | Auditoria de segurança de app/site pelo agente. | Vale instalar | em avaliação | 6 | 2026-12-12 (teste) | repositório não identificado no post |
+| Emil Kowalski's skills | Design/motion | Skills de design e motion fino do Emil Kowalski. | Vale instalar | em avaliação | 6 | 2026-12-12 (22h) | repositório não identificado no post |
+| Agent Browser | Automação web | Navegador feito para agente operar site de forma confiável. | Vale instalar | em avaliação | 6 | 2026-12-12 (22h) | [original](https://github.com/vercel-labs/agent-browser) |
+| Humanizer | Texto | Reescreve texto para tirar a cara de IA. | Vale instalar | em avaliação | 4 | 2026-12-12 (12h) | repositório não identificado no post |
+| video-use | Vídeo falado | Remove pausas, 'ééé' e takes ruins de vídeo falado. | Vale instalar | em avaliação | 4 | 2026-12-12 (12h) | [original](https://github.com/browser-use/video-use) |
+| OpenMotion | Vídeo/motion | Motion/vídeo com agente, edição por código. | Vale instalar | em avaliação | 4 | 2026-12-12 (22h) | [original](https://github.com/nexu-io/openmotion) |
+| Context7 | Docs/MCP | Documentação atualizada de bibliotecas via MCP para o agente. | Vale instalar | em avaliação | 3 | 2026-12-12 (08h) | repositório não identificado no post |
+| last30days-skill | Pesquisa | Pesquisa do que foi falado nos últimos 30 dias sobre um tema. | Vale instalar | em avaliação | 2 | 2026-12-12 (08h) | repositório não identificado no post |
+| addyosmani/agent-skills | Fluxo de engenharia | Skills de engenharia do Addy Osmani para agentes. | Vale instalar | em avaliação | 2 | 2026-12-12 (08h) | [original](https://github.com/addyosmani/agent-skills) |
+| book-to-skill | Livros/conhecimento | Transforma livro/documento técnico numa skill consultável pelo agente. | Vale instalar | em avaliação | 2 | 2026-12-12 (12h) | [original](https://github.com/virgilio94/book-to-skill) |
+
+## Já instalado (11)
+
+| Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
+|---|---|---|---|---|---|---|---|
+| HyperFrames | Vídeo/motion | Animação, títulos, legendas e motion graphics por código. | Já instalado | instalado | 9 | 2026-12-12 (teste) | repositório não identificado no post |
+| Remotion Skills | Vídeo | Vídeo programático com Remotion. | Já instalado | instalado | 9 | 2026-12-12 (22h) | repositório não identificado no post |
+| FFmpeg Skill | Vídeo | Edição de vídeo/áudio via FFmpeg pelo agente. | Já instalado | instalado | 7 | 2026-12-12 (teste) | repositório não identificado no post |
+| frontend-design | Design | Skill da Anthropic contra design genérico. | Já instalado | instalado | 7 | 2026-12-12 (22h) | repositório não identificado no post |
+| UI UX Pro Max | Design | Estilos e regras de UI/UX para o agente desenhar melhor. | Já instalado | instalado | 6 | 2026-12-12 (teste) | repositório não identificado no post |
+| OpenMontage | Vídeo | Estúdio de edição de vídeo com IA, timeline e cortes. | Já instalado | instalado | 6 | 2026-12-12 (12h) | repositório não identificado no post |
+| Animated Shorts | Vídeo curto | Shorts animados automáticos. | Já instalado | instalado | 4 | 2026-12-12 (22h) | repositório não identificado no post |
+| Anatomy | Skills | Skill em alta nos rankings de crescimento do radar. | Já instalado | instalado | 4 | 2026-12-12 (22h) | repositório não identificado no post |
+| coreyhaines31/marketingskills | Marketing | Skills de marketing: auditoria, funil, e-mail. | Já instalado | instalado | 3 | 2026-12-12 (08h) | [original](https://github.com/coreyhaines31/marketingskills) |
+| Video Shotcraft | Vídeo | Planos e linguagem de câmera para vídeo com IA. | Já instalado | instalado | 3 | 2026-12-12 (22h) | repositório não identificado no post |
+| Anything2Explainer | Vídeo | Qualquer tema vira vídeo explicativo (licença não-comercial). | Já instalado | instalado | 3 | 2026-12-12 (22h) | repositório não identificado no post |
+
+## Só no radar — talvez (32)
+
+| Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
+|---|---|---|---|---|---|---|---|
+| github/github-mcp-server | MCP/GitHub | MCP oficial do GitHub para o agente mexer em repo, issue e PR. | Talvez | só no radar | 20 | 2026-12-12 (22h) | [original](https://github.com/github/github-mcp-server) |
+| AI Design Skills | Design | Sites com cara de designer, não de IA. | Talvez | só no radar | 9 | 2026-12-12 (22h) | [original](https://github.com/elayadesign/ai-design-skills) |
+| Whisper | Áudio/transcrição | Transcrição de áudio com timestamps. | Talvez | só no radar | 8 | 2026-12-12 (teste) | repositório não identificado no post |
+| yt-dlp | Vídeo/download | Baixa vídeo/áudio de plataformas para referência. | Talvez | só no radar | 7 | 2026-12-12 (teste) | repositório não identificado no post |
+| Motion Skills | Vídeo/motion | Skills de animação e motion para agentes. | Talvez | só no radar | 7 | 2026-12-12 (teste) | repositório não identificado no post |
+| Three.js Skills | 3D/web | Skills para criar cenas 3D com Three.js. | Talvez | só no radar | 7 | 2026-12-12 (teste) | repositório não identificado no post |
+| Impeccable | Design | Skill de design/front-end caprichado. | Talvez | só no radar | 6 | 2026-12-12 (teste) | repositório não identificado no post |
+| Graphify | Código/contexto | Mapa/grafo do código para o agente se localizar em projeto grande. | Talvez | só no radar | 6 | 2026-12-12 (teste) | repositório não identificado no post |
+| Caveman | Programação | Estilo de resposta enxuto do agente, economia de tokens. | Talvez | só no radar | 6 | 2026-12-12 (08h) | repositório não identificado no post |
+| claude-mem | Memória/contexto | Memória persistente entre sessões do agente. | Talvez | só no radar | 5 | 2026-12-12 (08h) | repositório não identificado no post |
+| Serena | Código/contexto | Agente de código com entendimento semântico do projeto. | Talvez | só no radar | 5 | 2026-12-12 (22h) | repositório não identificado no post |
+| Karpathy Skills / LLM Wiki | Memória/conhecimento | Base de conhecimento/wiki mantida pelo agente. | Talvez | só no radar | 4 | 2026-12-12 (08h) | repositório não identificado no post |
+| gstack | Testes/web | Testes e navegação web pelo agente. | Talvez | só no radar | 4 | 2026-12-12 (08h) | repositório não identificado no post |
+| Diagram Design | Design/diagramas | Diagramas e fluxos desenhados pelo agente. | Talvez | só no radar | 4 | 2026-12-12 (12h) | repositório não identificado no post |
+| DeepFilterNet | Áudio | Limpa ruído de fundo do áudio. | Talvez | só no radar | 4 | 2026-12-12 (12h) | repositório não identificado no post |
+| T3 Code | Agentes | Agentes controlando o computador e rodando tarefas. | Talvez | só no radar | 4 | 2026-12-12 (12h) | [original](https://github.com/pingdotgg/t3code) |
+| playwright-mcp | Testes/web | Navegador controlado pelo agente via MCP para testar site/app. | Talvez | só no radar | 3 | 2026-12-12 (12h) | repositório não identificado no post |
+| firecrawl | Pesquisa/web | Extrai conteúdo de sites de forma estruturada (costuma exigir API key). | Talvez | só no radar | 3 | 2026-12-12 (12h) | repositório não identificado no post |
+| stop-slop | Texto | Remove frases clichês e texto genérico. | Talvez | só no radar | 3 | 2026-12-12 (12h) | [original](https://github.com/hardikpandya/stop-slop) |
+| Ollama | Modelos locais | Roda modelos de IA localmente no computador. | Talvez | só no radar | 3 | 2026-12-12 (12h) | repositório não identificado no post |
+| Claude-BugHunter | Segurança | Caça bugs e problemas de segurança com o agente. | Talvez | só no radar | 3 | 2026-12-12 (12h) | repositório não identificado no post |
+| stitch-skills | Design | Skills de design do Google Stitch para agentes. | Talvez | só no radar | 3 | 2026-12-12 (12h) | [original](https://github.com/google-labs-code/stitch-skills) |
+| Figma MCP | Design/MCP | Agente lê e usa arquivo do Figma via MCP. | Talvez | só no radar | 3 | 2026-12-12 (22h) | repositório não identificado no post |
+| mcpfs | MCP/infra | Ferramentas de sistema de arquivos via MCP, da OpenAI. | Talvez | só no radar | 3 | 2026-12-12 (22h) | [original](https://github.com/openai/mcpfs) |
+| Lemo-Opuscar | Vídeo | Ferramenta de vídeo citada no radar, sobrepõe skills atuais. | Talvez | só no radar | 2 | 2026-12-12 (08h) | repositório não identificado no post |
+| Archify | Arquitetura | Mapas de arquitetura de sistema gerados pelo agente. | Talvez | só no radar | 2 | 2026-12-12 (08h) | repositório não identificado no post |
+| Claude SEO | Marketing/SEO | SEO feito com agente. | Talvez | só no radar | 2 | 2026-12-12 (12h) | repositório não identificado no post |
+| youtube-agent-skill | YouTube | Skills para canal de YouTube: roteiro, título, retenção, cortes. | Talvez | só no radar | 2 | 2026-12-12 (12h) | repositório não identificado no post |
+| Demucs | Áudio | Separa trilhas de áudio (voz, instrumentos). | Talvez | só no radar | 1 | 2026-12-12 (08h) | repositório não identificado no post |
+| Huashu Motion | Vídeo/motion | Motion citado em post, repositório não identificado. | Talvez | só no radar | 1 | 2026-12-12 (08h) | repositório não identificado no post |
+| /brag | Divulgação | Comando para divulgar lançamento, repositório não identificado. | Talvez | só no radar | 1 | 2026-12-12 (08h) | repositório não identificado no post |
+| unslop | Design | Contra o visual genérico de app feito por IA. | Talvez | só no radar | 1 | 2026-12-12 (12h) | repositório não identificado no post |
+
+## Descartados — não faz sentido (19)
+
+Transparência: o que a gente viu e decidiu não usar, e por quê.
+
+| Nome | Categoria | O que faz | Motivo do descarte | Menções | Radar | Link |
+|---|---|---|---|---|---|---|
+| anthropic/skills | Skills (pacote) | Pacote oficial de skills da Anthropic. | pacote inteiro não; as úteis já estão instaladas | 11 | 2026-12-12 (teste) | [original](https://github.com/anthropic/skills) |
+| affaan-m/ECC — Everything Claude Code | Skills (pacote) | Pacotão de skills e fluxos para Claude Code. | duplica muito do que já temos e pesa o contexto; só cherry-pick | 11 | 2026-12-12 (teste) | [original](https://github.com/affaan-m/ECC) |
+| taste-skill | Design | Skill de gosto visual para fugir do design genérico. | Hallmark cobre design anti-genérico melhor | 8 | 2026-12-12 (teste) | repositório não identificado no post |
+| Awesome Claude Video Skills | Catálogo | Lista/catálogo de skills de vídeo. | só catálogo, o radar já faz a curadoria | 7 | 2026-12-12 (teste) | repositório não identificado no post |
+| MotionClone | Vídeo/pesquisa | Clone de movimento de vídeo, perfil de pesquisa pesada. | pesquisa pesada, fora do fluxo atual | 7 | 2026-12-12 (teste) | repositório não identificado no post |
+| Claude Code Router | Infra | Roteia o Claude Code para outros modelos/provedores. | não usamos Claude Code como ferramenta principal | 6 | 2026-12-12 (22h) | repositório não identificado no post |
+| awesome-claude-skills | Catálogo | Diretório de skills da comunidade. | só diretório | 4 | 2026-12-12 (08h) | repositório não identificado no post |
+| awesome-gamedev-agent-skills | Games | Skills de agente para desenvolvimento de jogos. | fora dos projetos atuais | 4 | 2026-12-12 (08h) | repositório não identificado no post |
+| awesome-claude-code | Catálogo | Diretório de recursos de Claude Code. | só diretório | 4 | 2026-12-12 (22h) | repositório não identificado no post |
+| Astryx | Listão | Citada em listão de design, detalhe escasso. | sem clareza de uso | 4 | 2026-12-12 (22h) | repositório não identificado no post |
+| AI Website Cloner | Web | Clona site existente como base. | clonar site alheio não é o jogo; risco de direito autoral | 4 | 2026-12-12 (22h) | repositório não identificado no post |
+| Magpie | Listão | Citado em listão sem detalhe claro de uso. | hype de listão, sem caso de uso claro | 3 | 2026-12-12 (12h) | repositório não identificado no post |
+| Handy | Listão | Utilitário citado em listão, função pouco clara nos posts. | sem clareza de função nos posts | 3 | 2026-12-12 (12h) | repositório não identificado no post |
+| skill-distill | Modelos | Agente 'professor' treina modelo barato para reproduzir uma skill. | engenharia de modelo, fora do fluxo | 3 | 2026-12-12 (12h) | [original](https://github.com/sybil-solutions/skill-distill) |
+| vibe-kanban | Gestão | Kanban para acompanhar agentes codando. | gestão visual não pedida | 3 | 2026-12-12 (22h) | repositório não identificado no post |
+| headroom | Listão | Citado em listão de contexto/tokens, detalhe escasso. | sem clareza nos posts | 3 | 2026-12-12 (22h) | repositório não identificado no post |
+| OpenMausBot | Agentes | Bot/agente em alta, detalhe escasso nos posts. | trend sem caso de uso claro | 2 | 2026-12-12 (12h) | repositório não identificado no post |
+| alisadiq-ai/favstash-ai-video-editing-skills | Vídeo | Reembalagem de skills de edição de vídeo. | reembalagem do que já existe | 1 | 2026-12-12 (08h) | [original](https://github.com/alisadiq-ai/favstash-ai-video-editing-skills) |
+| /zach-d-films | Vídeo | Fluxo viral genérico de vídeo, sem detalhe verificável. | hype viral genérico | 1 | 2026-12-12 (08h) | repositório não identificado no post |
+
+---
+
+Atualizado em 12/12/2026 a partir das execuções teste, 08h, 12h e 22h do radar. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
