@@ -33,7 +33,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (14)
+## Já instalado (20)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -52,6 +52,12 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Herk Edit Kit | Vídeo | Kit de edição de vídeo com agente. | Já instalado | instalado | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | cidade_3d_mapa (adaptada) | Mapa 3D/imobiliário | Cidade 3D a partir do OpenStreetMap: prédios reais extrudados em Three.js, cidade crescendo, noite, voo de câmera, imóveis marcados e proposta para imobiliária. Adaptada do fluxo do carrossel do @gut1n, sem copiar conteúdo. | Adaptado para a casa | instalado/adaptado | 1 | 2026-12-13 (post @gut1n) | [inspiração](https://www.instagram.com/p/Dg2EY9sAKV2/) |
 | ficha_treino_garmin (adaptada) | Treino/Garmin | Ficha do personal (foto, PDF ou texto) vira treinos estruturados no Garmin, distribuídos na semana, via intervals.icu com alvo aberto. Adaptada do fluxo do reel do @douglasniccolas, sem copiar conteúdo; fluxo já provado na periodização do Anderson. | Adaptado para a casa | instalado/adaptado | 1 | 2026-12-13 (reel @douglasniccolas) | [inspiração](https://www.instagram.com/reel/DgPs4zUREhX/) |
+| make-the-film (JamesDimachkie) | Vídeo/motion | Curta/motion em código com imagem e som sincronizados a partir de brief aberto (Apache-2.0). Instalada em 2026-12-14 por autorização permanente do Anderson. | Vale instalar | instalado | 2 | 2026-12-13 (22h) | [original](https://github.com/JamesDimachkie/make-the-film) |
+| REV / reverse-engineer-video (Bajanpunkw) | Vídeo | Recria o estilo visual de vídeo de referência em código, com história própria (MIT). Instalada em 2026-12-14. | Vale instalar | instalado | 1 | 2026-12-13 (22h) | [original](https://github.com/Bajanpunkw/reverse-engineer-video) |
+| Skills Janitor (khendzel) | Skills/segurança | Auditoria da coleção de skills: duplicatas, custo de contexto, scan de prompt injection (MIT). Nunca deletar sem aprovação. Instalada em 2026-12-14. | Vale instalar | instalado | 2 | 2026-12-13 (22h) | [original](https://github.com/khendzel/skills-janitor) |
+| NVIDIA SkillSpector | Segurança | Scanner de segurança de skills antes de instalar: prompt injection, exfiltração, supply chain (Apache-2.0). Instalada em 2026-12-14. | Vale instalar | instalado | 2 | 2026-12-14 (08h) | [original](https://github.com/NVIDIA/SkillSpector) |
+| Chatterbox TTS (resemble-ai) | Áudio/voz | TTS multilíngue open source com clonagem de voz (MIT); projeto aposentado/sem manutenção e modelo pesado — não baixar sem aprovação. Instalada em 2026-12-14. | Vale instalar | instalado | 4 | 2026-12-14 (08h) | [original](https://github.com/resemble-ai/chatterbox) |
+| open-seo (every-app) | SEO | SEO open source com MCP/skills (MIT); dados reais exigem chave DataForSEO paga — nenhuma chave sem aprovação. Instalada em 2026-12-14. | Vale instalar | instalado | 5 | 2026-12-14 (08h) | [original](https://github.com/every-app/open-seo) |
 
 ## Só no radar — talvez (58)
 

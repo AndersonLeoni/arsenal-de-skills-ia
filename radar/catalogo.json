@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-14",
   "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
   "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
   "itens": [
@@ -1300,6 +1300,66 @@
       "status": "só no radar",
       "link_original": "repositório não identificado no post",
       "motivo_descarte": null
+    },
+    {
+      "nome": "make-the-film (JamesDimachkie)",
+      "mencoes": 2,
+      "radar": "2026-12-13 (22h)",
+      "categoria": "Vídeo/motion",
+      "o_que_faz": "Curta/motion em código com imagem e som sincronizados (Apache-2.0).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/JamesDimachkie/make-the-film"
+    },
+    {
+      "nome": "REV / reverse-engineer-video (Bajanpunkw)",
+      "mencoes": 1,
+      "radar": "2026-12-13 (22h)",
+      "categoria": "Vídeo",
+      "o_que_faz": "Recria estilo visual de vídeo de referência em código, história própria (MIT).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/Bajanpunkw/reverse-engineer-video"
+    },
+    {
+      "nome": "Skills Janitor (khendzel)",
+      "mencoes": 2,
+      "radar": "2026-12-13 (22h)",
+      "categoria": "Skills/segurança",
+      "o_que_faz": "Auditoria de skills: duplicatas, contexto, prompt injection (MIT).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/khendzel/skills-janitor"
+    },
+    {
+      "nome": "NVIDIA SkillSpector",
+      "mencoes": 2,
+      "radar": "2026-12-14 (08h)",
+      "categoria": "Segurança",
+      "o_que_faz": "Scanner de segurança de skills antes de instalar (Apache-2.0).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/NVIDIA/SkillSpector"
+    },
+    {
+      "nome": "Chatterbox TTS (resemble-ai)",
+      "mencoes": 4,
+      "radar": "2026-12-14 (08h)",
+      "categoria": "Áudio/voz",
+      "o_que_faz": "TTS multilíngue MIT, projeto aposentado, modelo pesado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/resemble-ai/chatterbox"
+    },
+    {
+      "nome": "open-seo (every-app)",
+      "mencoes": 5,
+      "radar": "2026-12-14 (08h)",
+      "categoria": "SEO",
+      "o_que_faz": "SEO open source MIT; dados exigem chave DataForSEO paga.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/every-app/open-seo"
     }
   ]
 }
