@@ -33,7 +33,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (20)
+## Já instalado (22)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -59,7 +59,9 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Chatterbox TTS (resemble-ai) | Áudio/voz | TTS multilíngue open source com clonagem de voz (MIT); projeto aposentado/sem manutenção e modelo pesado — não baixar sem aprovação. Instalada em 2026-12-14. | Vale instalar | instalado | 4 | 2026-12-14 (08h) | [original](https://github.com/resemble-ai/chatterbox) |
 | open-seo (every-app) | SEO | SEO open source com MCP/skills (MIT); dados reais exigem chave DataForSEO paga — nenhuma chave sem aprovação. Instalada em 2026-12-14. | Vale instalar | instalado | 5 | 2026-12-14 (08h) | [original](https://github.com/every-app/open-seo) |
 
-## Só no radar — talvez (58)
+| AutoClip (zhouxiaoka/autoclip) | Vídeo/cortes | Cortes verticais de vídeo longo/live com legenda, capa e texto; local-first, MCP e modo sem chave paga. | Vale instalar | instalado | 4 | 2026-12-14 (12h) | [original](https://github.com/zhouxiaoka/autoclip) |
+
+## Só no radar — talvez (72)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -122,7 +124,22 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | pixelfx + Logo Design | Design | Efeitos/logo citados no radar; dono não identificado no post. | Talvez | só no radar | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 | Bumblebee (Perplexity) | Agentes | Item da Perplexity citado no radar; detalhe escasso no post. | Talvez | só no radar | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Descartados — não faz sentido (25)
+| OpenUI (thesysdev/openui) | UI generativa | Padrão aberto de UI generativa: resposta vira dashboard, formulário e tabela (MIT segundo post). | Talvez | só no radar | 4 | 2026-12-14 (12h) | [original](https://github.com/thesysdev/openui) |
+| OpenBot (CopilotKit/OpenBot) | Agentes | Workspace aberto de agentes/colegas de IA na própria infraestrutura, qualquer modelo, MCP (MIT segundo post). | Talvez | só no radar | 4 | 2026-12-14 (12h) | [original](https://github.com/CopilotKit/OpenBot) |
+| Plannotator | Programação | Citado só em listão de 30 skills repostado; função não detalhada nos posts. | Talvez | só no radar | 3 | 2026-12-14 (12h) | repositório não identificado no post |
+| Modern Web Guidance | Design/web | Citado só no mesmo listão de 30 skills repostado; função não detalhada nos posts. | Talvez | só no radar | 3 | 2026-12-14 (12h) | repositório não identificado no post |
+| React Bits (DavidHDev/react-bits) | Design/front-end | 200+ componentes React animados; licença MIT + Commons Clause (não redistribuir os componentes). | Talvez | só no radar | 3 | 2026-12-14 (12h) | [original](https://github.com/DavidHDev/react-bits) |
+| LangBot (langbot-app/LangBot) | Agentes/chat | Agentes de atendimento em Telegram/Slack/Discord respondendo da própria documentação. | Talvez | só no radar | 3 | 2026-12-14 (12h) | [original](https://github.com/langbot-app/LangBot) |
+| Sculta (wrong-nebula/sculta) | 3D | Motor de modelagem 3D leve em Rust feito para agentes de código. | Talvez | só no radar | 2 | 2026-12-14 (12h) | [original](https://github.com/wrong-nebula/sculta) |
+| FreeHand (microsoft/FreeHand) | Agentes | Harness de agente da Microsoft com uma ferramenta bash; post alerta que roda sem sandbox. | Talvez | só no radar | 2 | 2026-12-14 (12h) | [original](https://github.com/microsoft/FreeHand) |
+| Context Mode (mksglu/context-mode) | Contexto | Plugin local que tira saída de ferramenta da janela de contexto; licença Elastic 2.0 (source-available). | Talvez | só no radar | 2 | 2026-12-14 (12h) | [original](https://github.com/mksglu/context-mode) |
+| Hermes Agent (Nous Research) | Agentes | Assistente que 'sobe de nível' com o uso, aprendendo das tarefas. | Talvez | só no radar | 2 | 2026-12-14 (12h) | repositório não identificado no post |
+| Scrolltide AI Studio | Design/web | Skill que constrói site interativo de scroll (câmera move, rota se desenha); dono não identificado no post. | Talvez | só no radar | 1 | 2026-12-14 (12h) | repositório não identificado no post |
+| Concat | Vídeo | Editor de vídeo local-first citado em ranking de trending; dono não identificado no post. | Talvez | só no radar | 1 | 2026-12-14 (12h) | repositório não identificado no post |
+| ICM Architect | Fluxo/agentes | Pastas numeradas + Markdown viram fluxo do agente (brief → draft → final); dono não identificado no post. | Talvez | só no radar | 1 | 2026-12-14 (12h) | repositório não identificado no post |
+| codex-with-chatgpt (XiaoDuoYa) | Fluxo/Codex | ChatGPT Plus planeja/revisa e o Codex executa, via ponte MCP somente leitura. | Talvez | só no radar | 1 | 2026-12-14 (12h) | [original](https://github.com/XiaoDuoYa/codex-with-chatgpt) |
+
+## Descartados — não faz sentido (30)
 
 Transparência: o que a gente viu e decidiu não usar, e por quê.
 
@@ -154,6 +171,12 @@ Transparência: o que a gente viu e decidiu não usar, e por quê.
 | /zach-d-films | Vídeo | Fluxo viral genérico de vídeo, sem detalhe verificável. | hype viral genérico | 1 | 2026-12-12 (08h) | repositório não identificado no post |
 | MoneyPrinterTurbo | Vídeo curto | Automação de vídeos curtos em volume (faceless). | vídeo faceless em volume não é o jogo; conteúdo é a jornada real | 1 | 2026-12-13 (08h) | repositório não identificado no post |
 
+| Strata (Niko1221/Strata) | Modelos locais | Instalação em um clique de modelos grandes locais, sem conta (MIT segundo post). | modelo local pesado, fora do fluxo atual | 4 | 2026-12-14 (12h) | [original](https://github.com/Niko1221/Strata) |
+| Magnitude (magnitudedev/magnitude) | Modelos locais | Roda modelo maior que a GPU espalhando por GPU/RAM/SSD (Apache-2.0 segundo post). | modelo local pesado, fora do fluxo atual | 3 | 2026-12-14 (12h) | [original](https://github.com/magnitudedev/magnitude) |
+| PraisonAI (MervinPraison/PraisonAI) | Frameworks | Framework Python de agentes locais/offline com Ollama (MIT segundo post). | framework pesado de engenharia, fora do fluxo | 3 | 2026-12-14 (12h) | [original](https://github.com/MervinPraison/PraisonAI) |
+| All Uncensored AI (5bodila) | Modelos locais | Modelo local 'sem censura' rodando offline; dono divergente entre posts (5bodila/5ibodila). | hype de modelo sem censura, sem caso de uso | 3 | 2026-12-14 (12h) | repositório não identificado no post |
+| Unsloth (unslothai/unsloth) | Modelos locais | Rodar e treinar modelos localmente (Apache-2.0 segundo post). | treino/modelo local pesado, fora do fluxo | 2 | 2026-12-14 (12h) | [original](https://github.com/unslothai/unsloth) |
+
 ---
 
-Atualizado em 13/12/2026 a partir das execuções de 12/12 (teste, 08h, 12h e 22h), do reel enviado pelo Anderson e das execuções de 13/12 (08h e 12h). Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
+Atualizado em 14/12/2026 (radar 12h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
