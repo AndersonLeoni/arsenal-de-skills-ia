@@ -33,7 +33,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (22)
+## Já instalado (25)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -60,8 +60,11 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | open-seo (every-app) | SEO | SEO open source com MCP/skills (MIT); dados reais exigem chave DataForSEO paga — nenhuma chave sem aprovação. Instalada em 2026-12-14. | Vale instalar | instalado | 5 | 2026-12-14 (08h) | [original](https://github.com/every-app/open-seo) |
 
 | AutoClip (zhouxiaoka/autoclip) | Vídeo/cortes | Cortes verticais de vídeo longo/live com legenda, capa e texto; local-first, MCP e modo sem chave paga. | Vale instalar | instalado | 4 | 2026-12-14 (12h) | [original](https://github.com/zhouxiaoka/autoclip) |
+| Unslop (heydamir/unslop) | Design | Audita e corrige UI com cara genérica de IA em passadas ordenadas; CC BY 4.0 com crédito. | Vale instalar | instalado | 5 | 2026-12-14 (22h) | [original](https://github.com/heydamir/unslop) |
+| visual-explainer (nicobailon/visual-explainer) | Conteúdo/diagramas | Explicação densa vira HTML autocontido com diagramas, tabelas e slides; MIT. | Vale instalar | instalado | 1 | 2026-12-14 (22h) | [original](https://github.com/nicobailon/visual-explainer) |
+| icon-design (Jaksenc/icon-design) | Design | Ícone SVG novo combinando com o conjunto do app; MIT, repo novo (09/12/2026). | Vale instalar | instalado | 1 | 2026-12-14 (22h) | [original](https://github.com/Jaksenc/icon-design) |
 
-## Só no radar — talvez (72)
+## Só no radar — talvez (84)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -112,7 +115,6 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Demucs | Áudio | Separa trilhas de áudio (voz, instrumentos). | Talvez | só no radar | 1 | 2026-12-12 (08h) | repositório não identificado no post |
 | Huashu Motion | Vídeo/motion | Motion citado em post, repositório não identificado. | Talvez | só no radar | 1 | 2026-12-12 (08h) | repositório não identificado no post |
 | /brag | Divulgação | Comando para divulgar lançamento, repositório não identificado. | Talvez | só no radar | 1 | 2026-12-12 (08h) | repositório não identificado no post |
-| unslop | Design | Contra o visual genérico de app feito por IA. | Talvez | só no radar | 1 | 2026-12-12 (12h) | repositório não identificado no post |
 | petergpt/cpp-3d-styles | 3D | Estilos 3D citados em post de 13/12; detalhe escasso. | Talvez | só no radar | 1 | 2026-12-13 (08h) | [original](https://github.com/petergpt/cpp-3d-styles) |
 | VideoLingo | Vídeo/legendas | Fluxo de tradução/legendagem de vídeo citado em post de 13/12. | Talvez | só no radar | 1 | 2026-12-13 (08h) | repositório não identificado no post |
 | GRILL ME | Skills | Citado no radar; repositório não identificado no post. | Talvez | só no radar | 1 | 2026-12-13 (08h) | repositório não identificado no post |
@@ -138,8 +140,21 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Concat | Vídeo | Editor de vídeo local-first citado em ranking de trending; dono não identificado no post. | Talvez | só no radar | 1 | 2026-12-14 (12h) | repositório não identificado no post |
 | ICM Architect | Fluxo/agentes | Pastas numeradas + Markdown viram fluxo do agente (brief → draft → final); dono não identificado no post. | Talvez | só no radar | 1 | 2026-12-14 (12h) | repositório não identificado no post |
 | codex-with-chatgpt (XiaoDuoYa) | Fluxo/Codex | ChatGPT Plus planeja/revisa e o Codex executa, via ponte MCP somente leitura. | Talvez | só no radar | 1 | 2026-12-14 (12h) | [original](https://github.com/XiaoDuoYa/codex-with-chatgpt) |
+| youtube-agent-skill (Jakeschincariol) | YouTube/conteúdo | 11 skills de canal: ideias, roteiro, hook, título/thumbnail, retenção e cortes. | Talvez | só no radar | 3 | 2026-12-14 (22h) | repositório não identificado no post |
+| Blender MCP (ahujasid/mcp-for-blender) | Vídeo/3D | Conecta o agente ao Blender para cena, objeto e animação via MCP. | Talvez | só no radar | 2 | 2026-12-14 (22h) | [original](https://github.com/ahujasid/mcp-for-blender) |
+| Manim (3b1b/manim) | Vídeo/animação | Motor de animação matemática/explicativa por código, do 3Blue1Brown. | Talvez | só no radar | 2 | 2026-12-14 (22h) | [original](https://github.com/3b1b/manim) |
+| Claude Code UI skill pack (Layout fixer) | Design | Pacote de 15 skills de UI: layout, acessibilidade, animação, mockups. | Talvez | só no radar | 2 | 2026-12-14 (22h) | repositório não identificado no post |
+| Understand Anything | Código/contexto | Citada em listões/setup para entender codebase; detalhe escasso nos posts. | Talvez | só no radar | 2 | 2026-12-14 (22h) | repositório não identificado no post |
+| Promptfoo / Keploy / Snyk Agent Scan | Segurança/teste | Red-team de prompt, testes a partir de chamadas reais e scan de MCP/skills; só listões. | Talvez | só no radar | 2 | 2026-12-14 (22h) | repositório não identificado no post |
+| Repos pixel-art e Minecraft (post do @alvarocruuz) | Vídeo/animação | Dois repos open-source que geram vídeo pixel-art e estilo Minecraft de graça. | Talvez | só no radar | 1 | 2026-12-14 (22h) | repositório não identificado no post |
+| Substituto do ManyChat com Claude (post do @ramiro.cubria) | Instagram/automação | Automação de DM por palavra-chave via app Meta + chaves de API próprias. | Talvez | só no radar | 1 | 2026-12-14 (22h) | repositório não identificado no post |
+| Google design skills (Gemini Frontend Design, Extract DESIGN.md etc.) | Design | Seis skills de design do Google/Stitch para agente desenhar como time de design. | Talvez | só no radar | 1 | 2026-12-14 (22h) | repositório não identificado no post |
+| teardown / factory-skill / anima / SeeCode / TinyCharts | Vídeo/3D | Skills de cena 3D e explicação visual interativa no navegador. | Talvez | só no radar | 1 | 2026-12-14 (22h) | repositório não identificado no post |
+| Hindsight (memória para agentes) | Memória/contexto | Memória persistente para Claude Code/Codex/Cursor; exige Docker e modelo próprio. | Talvez | só no radar | 1 | 2026-12-14 (22h) | repositório não identificado no post |
+| explainer-video | Vídeo/explicador | Vídeo explicador 1080p de um prompt, render local, MIT segundo o post. | Talvez | só no radar | 1 | 2026-12-14 (22h) | repositório não identificado no post |
+| Vox Explainer / Paint MV / Explainer Studio | Vídeo/explicador | Skills de vídeo explicador e clipe em aquarela a partir de tema/música. | Talvez | só no radar | 1 | 2026-12-14 (22h) | repositório não identificado no post |
 
-## Descartados — não faz sentido (30)
+## Descartados — não faz sentido (33)
 
 Transparência: o que a gente viu e decidiu não usar, e por quê.
 
@@ -176,7 +191,10 @@ Transparência: o que a gente viu e decidiu não usar, e por quê.
 | PraisonAI (MervinPraison/PraisonAI) | Frameworks | Framework Python de agentes locais/offline com Ollama (MIT segundo post). | framework pesado de engenharia, fora do fluxo | 3 | 2026-12-14 (12h) | [original](https://github.com/MervinPraison/PraisonAI) |
 | All Uncensored AI (5bodila) | Modelos locais | Modelo local 'sem censura' rodando offline; dono divergente entre posts (5bodila/5ibodila). | hype de modelo sem censura, sem caso de uso | 3 | 2026-12-14 (12h) | repositório não identificado no post |
 | Unsloth (unslothai/unsloth) | Modelos locais | Rodar e treinar modelos localmente (Apache-2.0 segundo post). | treino/modelo local pesado, fora do fluxo | 2 | 2026-12-14 (12h) | [original](https://github.com/unslothai/unsloth) |
+| openai/skills (deprecado) → OpenAI Plugins | Skills/Codex | Catálogo de skills do Codex deprecado; OpenAI aponta para Plugins. | deprecado pela OpenAI; caminho atual é Plugins | 2 | 2026-12-14 (22h) | repositório não identificado no post |
+| DeepSeek Harness | Agentes | Agente local 'substituto do Claude Code' com claims de recorde de estrelas. | hype sem repo identificado; exige hardware/modelo local | 1 | 2026-12-14 (22h) | repositório não identificado no post |
+| Card Skill (Pokémon, compra e revenda) | Renda extra | Pack que monitora drops, compra e lista carta para revenda automaticamente. | compra/revenda automatizada, risco e fora do jogo | 1 | 2026-12-14 (22h) | repositório não identificado no post |
 
 ---
 
-Atualizado em 14/12/2026 (radar 12h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
+Atualizado em 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).

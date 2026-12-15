@@ -620,17 +620,6 @@
    "motivo_descarte": null
   },
   {
-   "nome": "unslop",
-   "mencoes": 1,
-   "radar": "2026-12-12 (12h)",
-   "categoria": "Design",
-   "o_que_faz": "Contra o visual genérico de app feito por IA.",
-   "veredito": "Talvez",
-   "status": "só no radar",
-   "link_original": "repositório não identificado no post",
-   "motivo_descarte": null
-  },
-  {
    "nome": "github/github-mcp-server",
    "mencoes": 20,
    "radar": "2026-12-12 (22h)",
@@ -1580,6 +1569,215 @@
    "status": "só no radar",
    "link_original": "https://github.com/XiaoDuoYa/codex-with-chatgpt",
    "motivo_descarte": null
+  },
+  {
+   "nome": "Unslop (heydamir/unslop)",
+   "mencoes": 5,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Design",
+   "o_que_faz": "Audita e corrige UI com cara genérica de IA em passadas ordenadas; CC BY 4.0 com crédito.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/heydamir/unslop",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "visual-explainer (nicobailon/visual-explainer)",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Conteúdo/diagramas",
+   "o_que_faz": "Explicação densa vira HTML autocontido com diagramas, tabelas e slides; MIT.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/nicobailon/visual-explainer",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "icon-design (Jaksenc/icon-design)",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Design",
+   "o_que_faz": "Ícone SVG novo combinando com o conjunto do app; MIT, repo novo (09/12/2026).",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/Jaksenc/icon-design",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "youtube-agent-skill (Jakeschincariol)",
+   "mencoes": 3,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "YouTube/conteúdo",
+   "o_que_faz": "11 skills de canal: ideias, roteiro, hook, título/thumbnail, retenção e cortes.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Blender MCP (ahujasid/mcp-for-blender)",
+   "mencoes": 2,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Vídeo/3D",
+   "o_que_faz": "Conecta o agente ao Blender para cena, objeto e animação via MCP.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/ahujasid/mcp-for-blender",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Manim (3b1b/manim)",
+   "mencoes": 2,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Vídeo/animação",
+   "o_que_faz": "Motor de animação matemática/explicativa por código, do 3Blue1Brown.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/3b1b/manim",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Claude Code UI skill pack (Layout fixer)",
+   "mencoes": 2,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Design",
+   "o_que_faz": "Pacote de 15 skills de UI: layout, acessibilidade, animação, mockups.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Understand Anything",
+   "mencoes": 2,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Código/contexto",
+   "o_que_faz": "Citada em listões/setup para entender codebase; detalhe escasso nos posts.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Promptfoo / Keploy / Snyk Agent Scan",
+   "mencoes": 2,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Segurança/teste",
+   "o_que_faz": "Red-team de prompt, testes a partir de chamadas reais e scan de MCP/skills; só listões.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Repos pixel-art e Minecraft (post do @alvarocruuz)",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Vídeo/animação",
+   "o_que_faz": "Dois repos open-source que geram vídeo pixel-art e estilo Minecraft de graça.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Substituto do ManyChat com Claude (post do @ramiro.cubria)",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Instagram/automação",
+   "o_que_faz": "Automação de DM por palavra-chave via app Meta + chaves de API próprias.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Google design skills (Gemini Frontend Design, Extract DESIGN.md etc.)",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Design",
+   "o_que_faz": "Seis skills de design do Google/Stitch para agente desenhar como time de design.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "teardown / factory-skill / anima / SeeCode / TinyCharts",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Vídeo/3D",
+   "o_que_faz": "Skills de cena 3D e explicação visual interativa no navegador.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Hindsight (memória para agentes)",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Memória/contexto",
+   "o_que_faz": "Memória persistente para Claude Code/Codex/Cursor; exige Docker e modelo próprio.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "explainer-video",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Vídeo/explicador",
+   "o_que_faz": "Vídeo explicador 1080p de um prompt, render local, MIT segundo o post.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Vox Explainer / Paint MV / Explainer Studio",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Vídeo/explicador",
+   "o_que_faz": "Skills de vídeo explicador e clipe em aquarela a partir de tema/música.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "openai/skills (deprecado) → OpenAI Plugins",
+   "mencoes": 2,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Skills/Codex",
+   "o_que_faz": "Catálogo de skills do Codex deprecado; OpenAI aponta para Plugins.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "deprecado pela OpenAI; caminho atual é Plugins"
+  },
+  {
+   "nome": "DeepSeek Harness",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Agente local 'substituto do Claude Code' com claims de recorde de estrelas.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "hype sem repo identificado; exige hardware/modelo local"
+  },
+  {
+   "nome": "Card Skill (Pokémon, compra e revenda)",
+   "mencoes": 1,
+   "radar": "2026-12-14 (22h)",
+   "categoria": "Renda extra",
+   "o_que_faz": "Pack que monitora drops, compra e lista carta para revenda automaticamente.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "compra/revenda automatizada, risco e fora do jogo"
   }
  ]
 }
