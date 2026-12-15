@@ -334,14 +334,14 @@
    "motivo_descarte": null
   },
   {
-   "nome": "Archify",
-   "mencoes": 2,
-   "radar": "2026-12-12 (08h)",
-   "categoria": "Arquitetura",
-   "o_que_faz": "Mapas de arquitetura de sistema gerados pelo agente.",
-   "veredito": "Talvez",
-   "status": "só no radar",
-   "link_original": "repositório não identificado no post",
+   "nome": "Archify (tt-a1i/archify)",
+   "mencoes": 8,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Design/diagramas",
+   "o_que_faz": "Ideia, plano ou codebase vira diagrama interativo ou página-resposta em HTML único, com fontes citadas; Apache-2.0.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/tt-a1i/archify",
    "motivo_descarte": null
   },
   {
@@ -1976,6 +1976,215 @@
    "status": "descartado",
    "link_original": "repositório não identificado no post",
    "motivo_descarte": "fora dos projetos atuais"
+  },
+  {
+   "nome": "handoff (mattpocock/skills)",
+   "mencoes": 3,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Contexto",
+   "o_que_faz": "Compacta conversa longa num handoff.md para recomeçar chat sem reler o histórico inteiro.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Video Director / Motion B-Roll / 3D Web Skills",
+   "mencoes": 3,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Direção de vídeo, B-roll de motion e cenas 3D web; só listões de 15 repos de vídeo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Cinematic Skill (Moh4696/cinematic-skill)",
+   "mencoes": 2,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Vídeo/documentário",
+   "o_que_faz": "Documentário narrado feito só com código: roteiro, voz, fotos de domínio público com licença registrada e câmera contínua; MIT.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/Moh4696/cinematic-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Obsidian + Git (memória do agente)",
+   "mencoes": 2,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Memória/contexto",
+   "o_que_faz": "Fluxo: vault Obsidian versionado no GitHub privado como memória que o agente lê entre conversas.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "tu-chat-con-claude",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Instagram/automação",
+   "o_que_faz": "Substituto do ManyChat: DM por palavra-chave via app Meta + chaves de API próprias (nome do repo identificado nesta varredura).",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "ASTRA 6.3 AI Video Editor",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Editor por prompt com 'Open Codex'/GPT-6.3 segundo o post; repositório não identificado, cara de hype.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "hype sem repo identificado; video-use/HyperFrames/DeepFilterNet citados já cobrem o fluxo"
+  },
+  {
+   "nome": "rscode / llmfit / shannon / scrcpy (gittrend top 10)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Ferramentas",
+   "o_que_faz": "Editor de código em Rust, checador de hardware p/ LLM local, agente de pentest e espelho de Android; só ranking do dia.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "fora dos projetos atuais (modelo local, pentest, editor novo)"
+  },
+  {
+   "nome": "OpenCLI",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Agentes/browser",
+   "o_que_faz": "Transforma qualquer site logado em comando que o agente roda no terminal.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Elephant-Goldfish",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Programação",
+   "o_que_faz": "Modelo/skill do Google para desenhar e revisar software com agentes, segundo o post; repositório não identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Motion (skill de motion graphics)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Storyboard numerado vira animação em código renderizada local em 4K, sem modelo de vídeo; entregue por comentário MOTION, repo não identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Kit 6 skills Instagram (post em português)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Instagram/conteúdo",
+   "o_que_faz": "Content coach, hooks, roteiro, storyboard, vídeo e engenharia reversa de reels; entregue por comentário INSTA, repo não identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Swarm (minhducxD/codex-swarm)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Time de agentes Codex/Claude Code com interface pixel-office e modos por gasto de token; licença não confirmada.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/minhducxD/codex-swarm",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "FreeVideo / motion-video-kit",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Geração local de vídeo e kit de motion design; só listão de 10 repos de vídeo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "rust-anything / fast-anything / sprite-stacking",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Programação/pixel-art",
+   "o_que_faz": "Reescreve app em Rust, acha o trecho lento e gira sprite pixel-art 3D; topo do listão de 50 skills novas.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "banana3-25d-parallax / inkworks-skill / research-sources / true-story-video",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Vídeo/pesquisa",
+   "o_que_faz": "Parallax 2.5D, desenho, fontes de pesquisa e vídeo de história real; só listão de 50 skills novas.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "i-have-adhd / prompt-master / obsidian-markdown",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Fluxo/contexto",
+   "o_que_faz": "Resposta direta em passos, otimizador de prompt e leitura/organização de vault Obsidian; só listão.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Shreyansh.ai (time Instagram)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Instagram/conteúdo",
+   "o_que_faz": "13 skills de time de conteúdo Instagram, mesmo formato do instagram-agent-skill já instalado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "37 skills de edição / 13 repos (fluxo)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Instala 13 pacotes de edição com um comando, sem perguntar um a um; o próprio post avisa para ler antes de rodar.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Claude Code Setup (plugin oficial)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (12h)",
+   "categoria": "Skills/setup",
+   "o_que_faz": "Plugin da Anthropic que escaneia o codebase e recomenda MCPs, skills, hooks e subagentes.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
   }
  ]
 }

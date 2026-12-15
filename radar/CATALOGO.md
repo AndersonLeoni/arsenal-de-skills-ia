@@ -6,7 +6,7 @@ Banco vivo da curadoria: tudo que o radar de repositórios de IA no Instagram en
 
 Menções = posts que citaram o item na varredura em que ele entrou (coluna Radar). Aviso: listões repostados inflam menções; menção alta não é prova de uso.
 
-## Em avaliação — vale instalar (21)
+## Em avaliação — vale instalar (16)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (27)
+## Já instalado (32)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -66,7 +66,10 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Humanizer (blader/humanizer) | Texto | Reescreve texto para tirar a cara de IA (26 padrões, MIT); voltou a subir em 15/12 (8 menções) e foi instalada como skill operacional adaptada ao português/voz do Anderson. | Vale instalar | instalado | 8 | 2026-12-15 (08h; 4 em 12/12 12h) | [original](https://github.com/blader/humanizer) |
 | ibelick/skills | Design/UI | extract-taste extrai paleta/fontes/elementos de referência em código real; baseline-ui/improve-ui e correções de acessibilidade/metadata/motion; MIT, repo novo sem releases. | Vale instalar | instalado | 2 | 2026-12-15 (08h) | [original](https://github.com/ibelick/skills) |
 
-## Só no radar — talvez (99)
+| Archify (tt-a1i/archify) | Design/diagramas | Ideia, plano ou codebase vira diagrama interativo ou página-resposta em HTML único, com fontes citadas; Apache-2.0. | Vale instalar | instalado | 8 | 2026-12-15 (12h) | [original](https://github.com/tt-a1i/archify) |
+| Cinematic Skill (Moh4696/cinematic-skill) | Vídeo/documentário | Documentário narrado feito só com código: roteiro, voz, fotos de domínio público com licença registrada e câmera contínua; MIT. | Vale instalar | instalado | 2 | 2026-12-15 (12h) | [original](https://github.com/Moh4696/cinematic-skill) |
+
+## Só no radar — talvez (114)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -104,7 +107,6 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Awesome Claude Design / getdesign.md | Design | Referências de design para o agente; menções são repostagens do mesmo listão. | Talvez | só no radar | 3 | 2026-12-13 (08h) | repositório não identificado no post |
 | Design Motion Principles (kylezantos) | Design/motion | Princípios de motion design para agentes, do mesmo listão repostado. | Talvez | só no radar | 3 | 2026-12-13 (08h) | repositório não identificado no post |
 | Lemo-Opuscar | Vídeo | Ferramenta de vídeo citada no radar, sobrepõe skills atuais. | Talvez | só no radar | 2 | 2026-12-12 (08h) | repositório não identificado no post |
-| Archify | Arquitetura | Mapas de arquitetura de sistema gerados pelo agente. | Talvez | só no radar | 2 | 2026-12-12 (08h) | repositório não identificado no post |
 | Claude SEO | Marketing/SEO | SEO feito com agente. | Talvez | só no radar | 2 | 2026-12-12 (12h) | repositório não identificado no post |
 | youtube-agent-skill | YouTube | Skills para canal de YouTube: roteiro, título, retenção, cortes. | Talvez | só no radar | 2 | 2026-12-12 (12h) | repositório não identificado no post |
 | HKUDS/CLI-Anything | CLI/agentes | Citado só em listão; detalhe escasso nos posts. | Talvez | só no radar | 2 | 2026-12-13 (08h) | [original](https://github.com/HKUDS/CLI-Anything) |
@@ -172,7 +174,24 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Copy Style | Vídeo | Estuda estilo de edição de um vídeo e gera vídeo novo no mesmo estilo (não copia o conteúdo). | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
 | academic-research-skills | Pesquisa/faculdade | Skills de pesquisa acadêmica, só em leaderboard de listão. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
 
-## Descartados — não faz sentido (35)
+| handoff (mattpocock/skills) | Contexto | Compacta conversa longa num handoff.md para recomeçar chat sem reler o histórico inteiro. | Talvez | só no radar | 3 | 2026-12-15 (12h) | repositório não identificado no post |
+| Video Director / Motion B-Roll / 3D Web Skills | Vídeo/motion | Direção de vídeo, B-roll de motion e cenas 3D web; só listões de 15 repos de vídeo. | Talvez | só no radar | 3 | 2026-12-15 (12h) | repositório não identificado no post |
+| Obsidian + Git (memória do agente) | Memória/contexto | Fluxo: vault Obsidian versionado no GitHub privado como memória que o agente lê entre conversas. | Talvez | só no radar | 2 | 2026-12-15 (12h) | repositório não identificado no post |
+| tu-chat-con-claude | Instagram/automação | Substituto do ManyChat: DM por palavra-chave via app Meta + chaves de API próprias (nome do repo identificado nesta varredura). | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| OpenCLI | Agentes/browser | Transforma qualquer site logado em comando que o agente roda no terminal. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| Elephant-Goldfish | Programação | Modelo/skill do Google para desenhar e revisar software com agentes, segundo o post; repositório não identificado. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| Motion (skill de motion graphics) | Vídeo/motion | Storyboard numerado vira animação em código renderizada local em 4K, sem modelo de vídeo; entregue por comentário MOTION, repo não identificado. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| Kit 6 skills Instagram (post em português) | Instagram/conteúdo | Content coach, hooks, roteiro, storyboard, vídeo e engenharia reversa de reels; entregue por comentário INSTA, repo não identificado. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| Swarm (minhducxD/codex-swarm) | Agentes | Time de agentes Codex/Claude Code com interface pixel-office e modos por gasto de token; licença não confirmada. | Talvez | só no radar | 1 | 2026-12-15 (12h) | [original](https://github.com/minhducxD/codex-swarm) |
+| FreeVideo / motion-video-kit | Vídeo | Geração local de vídeo e kit de motion design; só listão de 10 repos de vídeo. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| rust-anything / fast-anything / sprite-stacking | Programação/pixel-art | Reescreve app em Rust, acha o trecho lento e gira sprite pixel-art 3D; topo do listão de 50 skills novas. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| banana3-25d-parallax / inkworks-skill / research-sources / true-story-video | Vídeo/pesquisa | Parallax 2.5D, desenho, fontes de pesquisa e vídeo de história real; só listão de 50 skills novas. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| i-have-adhd / prompt-master / obsidian-markdown | Fluxo/contexto | Resposta direta em passos, otimizador de prompt e leitura/organização de vault Obsidian; só listão. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| Shreyansh.ai (time Instagram) | Instagram/conteúdo | 13 skills de time de conteúdo Instagram, mesmo formato do instagram-agent-skill já instalado. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| 37 skills de edição / 13 repos (fluxo) | Vídeo | Instala 13 pacotes de edição com um comando, sem perguntar um a um; o próprio post avisa para ler antes de rodar. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| Claude Code Setup (plugin oficial) | Skills/setup | Plugin da Anthropic que escaneia o codebase e recomenda MCPs, skills, hooks e subagentes. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+
+## Descartados — não faz sentido (37)
 
 Transparência: o que a gente viu e decidiu não usar, e por quê.
 
@@ -216,6 +235,9 @@ Transparência: o que a gente viu e decidiu não usar, e por quê.
 | 9router | Infra/modelos | Conecta Claude Code a 40+ modelos e troca quando o uso acaba, prometendo economizar tokens. | roteamento para fugir de limite de plano; risco de conta e fora do fluxo | 1 | 2026-12-15 (08h) | repositório não identificado no post |
 | Text-to-CAD | 3D/CAD | Desenha objeto físico/CAD a partir de texto, só em listão. | fora dos projetos atuais | 1 | 2026-12-15 (08h) | repositório não identificado no post |
 
+| ASTRA 6.3 AI Video Editor | Vídeo | Editor por prompt com 'Open Codex'/GPT-6.3 segundo o post; repositório não identificado, cara de hype. | hype sem repo identificado; video-use/HyperFrames/DeepFilterNet citados já cobrem o fluxo | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+| rscode / llmfit / shannon / scrcpy (gittrend top 10) | Ferramentas | Editor de código em Rust, checador de hardware p/ LLM local, agente de pentest e espelho de Android; só ranking do dia. | fora dos projetos atuais (modelo local, pentest, editor novo) | 1 | 2026-12-15 (12h) | repositório não identificado no post |
+
 ---
 
-Atualizado em 15/12/2026 (radar 08h) e 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
+Atualizado em 15/12/2026 (radar 12h e 08h) e 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
