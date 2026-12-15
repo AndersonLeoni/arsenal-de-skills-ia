@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14",
+ "atualizado_em": "2026-12-15",
  "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
  "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
  "itens": [
@@ -422,14 +422,14 @@
    "motivo_descarte": null
   },
   {
-   "nome": "Humanizer",
-   "mencoes": 4,
-   "radar": "2026-12-12 (12h)",
+   "nome": "Humanizer (blader/humanizer)",
+   "mencoes": 8,
+   "radar": "2026-12-15 (08h; 4 em 12/12 12h)",
    "categoria": "Texto",
-   "o_que_faz": "Reescreve texto para tirar a cara de IA.",
+   "o_que_faz": "Reescreve texto para tirar a cara de IA (26 padrões, MIT); instalada como skill operacional adaptada ao português/voz do Anderson.",
    "veredito": "Vale instalar",
-   "status": "em avaliação",
-   "link_original": "repositório não identificado no post",
+   "status": "instalado",
+   "link_original": "https://github.com/blader/humanizer",
    "motivo_descarte": null
   },
   {
@@ -1778,6 +1778,204 @@
    "status": "descartado",
    "link_original": "repositório não identificado no post",
    "motivo_descarte": "compra/revenda automatizada, risco e fora do jogo"
+  },
+  {
+   "nome": "ibelick/skills",
+   "mencoes": 2,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Design/UI",
+   "o_que_faz": "extract-taste extrai paleta/fontes/elementos de referência em código real; baseline-ui/improve-ui, acessibilidade/metadata/motion; MIT.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/ibelick/skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "wshobson/agents",
+   "mencoes": 2,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Skills (pacote)",
+   "o_que_faz": "Regras/skills em Markdown aplicadas em várias ferramentas de IA.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Storyscope",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Texto/pesquisa",
+   "o_que_faz": "Pesquisa sobre por que texto de IA soa distinto; usada com Humanizer.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "LinkedIn Skills",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Conteúdo/LinkedIn",
+   "o_que_faz": "12 skills Claude/Codex para posts, comentários e análise no LinkedIn.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "OfficeCLI (iOfficeAI)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Documentos",
+   "o_que_faz": "Suíte Office para agentes editarem Word/Excel/PowerPoint sem Microsoft Office.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "nuwa-skill (alchaincyf)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Conhecimento",
+   "o_que_faz": "Destila como um especialista pensa numa skill reutilizável.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "product-launch-motion",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Vídeo de lançamento de produto por código com SFX no beat.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "motionmaxxing",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Corrige timing/easing de animação de IA.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "ButterCut",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Exporta corte bruto como timeline para Final Cut/Premiere/DaVinci.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "13 skills de conteúdo para Instagram (repo não identificado)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Instagram/conteúdo",
+   "o_que_faz": "Ideias, roteiro de Reel, pesquisa viral, legenda/carrossel e auditoria de perfil.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "design-auditor / claude-design-skill / web-design-guidelines / design-system-skills",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Design",
+   "o_que_faz": "Auditoria de design, decks/landing, guidelines Vercel e design system.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "pre-post-check / retention-doctor / comment-miner / broll-finder",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Conteúdo/análise",
+   "o_que_faz": "Auditoria pré-post, retenção, comentários em ideias e B-roll local.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-video-vision / ffmpeg-normalize / Robust Video Matting / Video2X",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Agente enxerga vídeo, loudness, recorte de fundo e upscale.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "threejs-cinematic-skill-for-agents (michaelheina)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "3D/vídeo",
+   "o_que_faz": "Imagem vira cena Three.js cinematográfica em tempo real; MIT.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Copy Style",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Estuda estilo de edição e gera vídeo novo no mesmo estilo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "academic-research-skills",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Pesquisa/faculdade",
+   "o_que_faz": "Skills de pesquisa acadêmica, só em listão.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "9router",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "Infra/modelos",
+   "o_que_faz": "Troca de modelo quando o uso acaba prometendo economizar tokens.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "roteamento para fugir de limite de plano"
+  },
+  {
+   "nome": "Text-to-CAD",
+   "mencoes": 1,
+   "radar": "2026-12-15 (08h)",
+   "categoria": "3D/CAD",
+   "o_que_faz": "Objeto físico/CAD a partir de texto, só em listão.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "fora dos projetos atuais"
   }
  ]
 }

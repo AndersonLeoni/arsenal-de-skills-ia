@@ -6,7 +6,7 @@ Banco vivo da curadoria: tudo que o radar de repositórios de IA no Instagram en
 
 Menções = posts que citaram o item na varredura em que ele entrou (coluna Radar). Aviso: listões repostados inflam menções; menção alta não é prova de uso.
 
-## Em avaliação — vale instalar (22)
+## Em avaliação — vale instalar (21)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -18,7 +18,6 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Cloudflare security-audit-skill | Segurança | Auditoria de segurança de app/site pelo agente. | Vale instalar | em avaliação | 6 | 2026-12-12 (teste) | repositório não identificado no post |
 | Emil Kowalski's skills | Design/motion | Skills de design e motion fino do Emil Kowalski. | Vale instalar | em avaliação | 6 | 2026-12-12 (22h) | repositório não identificado no post |
 | Agent Browser | Automação web | Navegador feito para agente operar site de forma confiável. | Vale instalar | em avaliação | 6 | 2026-12-12 (22h) | [original](https://github.com/vercel-labs/agent-browser) |
-| Humanizer | Texto | Reescreve texto para tirar a cara de IA. | Vale instalar | em avaliação | 4 | 2026-12-12 (12h) | repositório não identificado no post |
 | video-use | Vídeo falado | Remove pausas, 'ééé' e takes ruins de vídeo falado. | Vale instalar | em avaliação | 4 | 2026-12-12 (12h) | [original](https://github.com/browser-use/video-use) |
 | OpenMotion | Vídeo/motion | Motion/vídeo com agente, edição por código. | Vale instalar | em avaliação | 4 | 2026-12-12 (22h) | [original](https://github.com/nexu-io/openmotion) |
 | Context7 | Docs/MCP | Documentação atualizada de bibliotecas via MCP para o agente. | Vale instalar | em avaliação | 3 | 2026-12-12 (08h) | repositório não identificado no post |
@@ -33,7 +32,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (25)
+## Já instalado (27)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -64,7 +63,10 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | visual-explainer (nicobailon/visual-explainer) | Conteúdo/diagramas | Explicação densa vira HTML autocontido com diagramas, tabelas e slides; MIT. | Vale instalar | instalado | 1 | 2026-12-14 (22h) | [original](https://github.com/nicobailon/visual-explainer) |
 | icon-design (Jaksenc/icon-design) | Design | Ícone SVG novo combinando com o conjunto do app; MIT, repo novo (09/12/2026). | Vale instalar | instalado | 1 | 2026-12-14 (22h) | [original](https://github.com/Jaksenc/icon-design) |
 
-## Só no radar — talvez (84)
+| Humanizer (blader/humanizer) | Texto | Reescreve texto para tirar a cara de IA (26 padrões, MIT); voltou a subir em 15/12 (8 menções) e foi instalada como skill operacional adaptada ao português/voz do Anderson. | Vale instalar | instalado | 8 | 2026-12-15 (08h; 4 em 12/12 12h) | [original](https://github.com/blader/humanizer) |
+| ibelick/skills | Design/UI | extract-taste extrai paleta/fontes/elementos de referência em código real; baseline-ui/improve-ui e correções de acessibilidade/metadata/motion; MIT, repo novo sem releases. | Vale instalar | instalado | 2 | 2026-12-15 (08h) | [original](https://github.com/ibelick/skills) |
+
+## Só no radar — talvez (99)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -154,7 +156,23 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | explainer-video | Vídeo/explicador | Vídeo explicador 1080p de um prompt, render local, MIT segundo o post. | Talvez | só no radar | 1 | 2026-12-14 (22h) | repositório não identificado no post |
 | Vox Explainer / Paint MV / Explainer Studio | Vídeo/explicador | Skills de vídeo explicador e clipe em aquarela a partir de tema/música. | Talvez | só no radar | 1 | 2026-12-14 (22h) | repositório não identificado no post |
 
-## Descartados — não faz sentido (33)
+| wshobson/agents | Skills (pacote) | Regras/skills em Markdown uma vez, aplicadas em várias ferramentas de IA. | Talvez | só no radar | 2 | 2026-12-15 (08h) | repositório não identificado no post |
+| Storyscope | Texto/pesquisa | Pesquisa sobre por que texto de IA soa distinto; usada com Humanizer para escrever mais humano. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| LinkedIn Skills | Conteúdo/LinkedIn | 12 skills Claude/Codex para posts, comentários e análise no LinkedIn; nada publica sem aprovação. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| OfficeCLI (iOfficeAI) | Documentos | Suíte Office para agentes lerem/editarem Word, Excel e PowerPoint sem Microsoft Office. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| nuwa-skill (alchaincyf) | Conhecimento | Destila como um especialista pensa numa skill reutilizável para decisões. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| product-launch-motion | Vídeo/motion | Vídeo de lançamento de produto por código, SFX no beat e motion blur 60fps. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| motionmaxxing | Vídeo/motion | Corrige timing/easing de animação de IA para parecer feito por designer. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| ButterCut | Vídeo | Exporta corte bruto como timeline para Final Cut/Premiere/DaVinci em vez de render final. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| 13 skills de conteúdo para Instagram (repo não identificado) | Instagram/conteúdo | Ideias, roteiro de Reel com hooks, pesquisa viral, legenda/carrossel, auditoria de perfil e respostas. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| design-auditor / claude-design-skill (jiji262) / web-design-guidelines (Vercel) / design-system-skills | Design | Auditoria de design, decks/landing/protótipo, revisão de UI pelas guidelines da Vercel e skills de design system (mesmo carrossel). | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| pre-post-check / retention-doctor / comment-miner / broll-finder | Conteúdo/análise | Auditoria pré-post, onde o espectador sai do vídeo, minerar comentários em ideias e indexar B-roll local (pack do @umer.does.ai). | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| claude-video-vision / ffmpeg-normalize / Robust Video Matting / Video2X | Vídeo | Agente enxerga vídeo, normaliza loudness, recorta fundo e upscale por IA (mesmo listão). | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| threejs-cinematic-skill-for-agents (michaelheina) | 3D/vídeo | Imagem de referência vira cena Three.js em tempo real com cara de filme; MIT, Claude/Codex/Cursor. | Talvez | só no radar | 1 | 2026-12-15 (08h) | [original](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) |
+| Copy Style | Vídeo | Estuda estilo de edição de um vídeo e gera vídeo novo no mesmo estilo (não copia o conteúdo). | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| academic-research-skills | Pesquisa/faculdade | Skills de pesquisa acadêmica, só em leaderboard de listão. | Talvez | só no radar | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+
+## Descartados — não faz sentido (35)
 
 Transparência: o que a gente viu e decidiu não usar, e por quê.
 
@@ -195,6 +213,9 @@ Transparência: o que a gente viu e decidiu não usar, e por quê.
 | DeepSeek Harness | Agentes | Agente local 'substituto do Claude Code' com claims de recorde de estrelas. | hype sem repo identificado; exige hardware/modelo local | 1 | 2026-12-14 (22h) | repositório não identificado no post |
 | Card Skill (Pokémon, compra e revenda) | Renda extra | Pack que monitora drops, compra e lista carta para revenda automaticamente. | compra/revenda automatizada, risco e fora do jogo | 1 | 2026-12-14 (22h) | repositório não identificado no post |
 
+| 9router | Infra/modelos | Conecta Claude Code a 40+ modelos e troca quando o uso acaba, prometendo economizar tokens. | roteamento para fugir de limite de plano; risco de conta e fora do fluxo | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+| Text-to-CAD | 3D/CAD | Desenha objeto físico/CAD a partir de texto, só em listão. | fora dos projetos atuais | 1 | 2026-12-15 (08h) | repositório não identificado no post |
+
 ---
 
-Atualizado em 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
+Atualizado em 15/12/2026 (radar 08h) e 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
