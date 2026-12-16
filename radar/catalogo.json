@@ -2581,6 +2581,138 @@
    "status": "descartado",
    "link_original": "repositório não identificado no post",
    "motivo_descarte": "duplica o Muse, API key paga"
+  },
+  {
+   "nome": "Claude Code Templates (davila7/claude-code-templates)",
+   "mencoes": 2,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Skills/catálogo",
+   "o_que_faz": "Catálogo aberto de ~1.980 componentes Claude Code (skills, agentes, comandos, hooks, MCPs) com prévia dos arquivos e CLI npx; MIT. Instalada como skill operacional de consulta, com trava: nada do catálogo entra sem licença conferida e adaptação da casa.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/davila7/claude-code-templates",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "openai/plugins",
+   "mencoes": 5,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Codex/plugins",
+   "o_que_faz": "Layout oficial de plugins do Codex: manifesto .codex-plugin/plugin.json, skills, MCP e marketplace; referência para empacotar skills. Voltou a subir (5 menções).",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/openai/plugins",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "codebase-memory-mcp (DeusData)",
+   "mencoes": 3,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "MCP/memória de código",
+   "o_que_faz": "Inteligência de código local via MCP para agentes; dono identificado nesta varredura. Voltou a subir.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/DeusData/codebase-memory-mcp",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "postzen-dev/instagram-agent-skill",
+   "mencoes": 8,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Instagram",
+   "o_que_faz": "Variante do instagram-agent-skill com 14 skills e publicação/agendamento via serviço PostZen; MIT. Duplica a skill já instalada (Jakeschincariol) e adiciona dependência de serviço.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/postzen-dev/instagram-agent-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "fastsh (QwinkleTee/fastsh)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Performance/Windows",
+   "o_que_faz": "Runner nativo Windows + MCP que mantém terminal aberto e roda comandos em paralelo para Claude Code/Codex; MIT, .exe Rust. Só faz sentido se ele usar agente no Windows.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/QwinkleTee/fastsh",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Skill video + Connettore social (@michelecottiai)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Vídeo/conteúdo",
+   "o_que_faz": "Fluxo de 1 vídeo/dia: skill de vídeo explicativo + conector social que publica e lê analytics; repositório não identificado no post, funil de comentários.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "ccusage (ccusage/ccusage)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Uso/custo",
+   "o_que_faz": "Lê logs locais do Claude Code e mostra uso diário por modelo a preço de API; MIT. Apareceu em listão.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/ccusage/ccusage",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "agent-orphan-reap (scorpioboyznex)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Agentes/operação",
+   "o_que_faz": "Acha sessões órfãs de agentes/MCPs segurando RAM e encerra as verdadeiras, dry-run por padrão; MIT, repo novo sem tração (0 stars na conferência).",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/scorpioboyznex/agent-orphan-reap",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Codex Skill Manager",
+   "mencoes": 1,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Skills/gestão",
+   "o_que_faz": "Gerenciador de skills do Codex citado via fosshunter.com; repositório não identificado no post.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Anthropic-Cybersecurity-Skills (mukul1975)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Segurança",
+   "o_que_faz": "800+ skills de cibersegurança mapeadas a MITRE/NIST segundo o post; repositório citado retornou 404 na conferência e foge do foco dele.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "repo 404/foge do foco"
+  },
+  {
+   "nome": "AgentRank",
+   "mencoes": 1,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Marketing",
+   "o_que_faz": "Time de marketing com 53 skills (copy, SEO etc.); dono não identificado no post e duplica marketing_skills já instalada.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "duplica marketing_skills, dono não identificado"
+  },
+  {
+   "nome": "BladeCP",
+   "mencoes": 1,
+   "radar": "2026-12-16 (12h)",
+   "categoria": "Cloud/MCP",
+   "o_que_faz": "Cloud de GPU para agentes via MCP/CLI/skills; serviço pago de infraestrutura, fora do fluxo dele.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "serviço pago de GPU"
   }
  ]
 }

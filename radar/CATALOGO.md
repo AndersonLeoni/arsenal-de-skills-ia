@@ -32,7 +32,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (36)
+## Já instalado (37)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -73,8 +73,9 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 
 | Grill Me (mattpocock/skills) | Fluxo/decisão | Entrevista em rodadas para afiar plano/decisão antes de construir, com resposta recomendada por pergunta; MIT. Voltou a subir (13 menções); instalada só a parte grill-me/grilling, não o pacote inteiro. | Vale instalar | instalado | 13 | 2026-12-16 (08h) | [original](https://github.com/mattpocock/skills) |
 | Logo Design Skill (kaankiziltug/logo-design-skill) | Design/identidade | Logo e kit de identidade em SVG: brief, conceitos, teste 16px/uma cor/invertido, checkpoint antes do kit; MIT. Voltou a subir e dono identificado. | Vale instalar | instalado | 3 | 2026-12-16 (08h) | [original](https://github.com/kaankiziltug/logo-design-skill) |
+| Claude Code Templates (davila7/claude-code-templates) | Skills/catálogo | Catálogo aberto de ~1.980 componentes Claude Code (skills, agentes, comandos, hooks, MCPs) com prévia dos arquivos e CLI npx; MIT. Instalada como skill operacional de consulta, com trava: nada do catálogo entra sem licença conferida e adaptação da casa. | Vale instalar | instalado | 2 | 2026-12-16 (12h) | [original](https://github.com/davila7/claude-code-templates) |
 
-## Só no radar — talvez (140)
+## Só no radar — talvez (148)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -223,8 +224,16 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | CorreaHow/skills-br | Skills PT-BR | Pack brasileiro de skills em série de 10 dias; repo citado não confirmado (404 na conferência de 16/12). | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
 | anthropics/claude-cookbooks | Referência | Notebooks oficiais de exemplos Claude com ferramentas e padrões de agente. | Talvez | só no radar | 1 | 2026-12-16 (08h) | [original](https://github.com/anthropics/claude-cookbooks) |
 | Grafana MCP | MCP/observabilidade | MCP oficial do Grafana para perguntar a dashboards e alertas. | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+| openai/plugins | Codex/plugins | Layout oficial de plugins do Codex: manifesto .codex-plugin/plugin.json, skills, MCP e marketplace; referência para empacotar skills. Voltou a subir (5 menções). | Talvez | só no radar | 5 | 2026-12-16 (12h) | [original](https://github.com/openai/plugins) |
+| codebase-memory-mcp (DeusData) | MCP/memória de código | Inteligência de código local via MCP para agentes; dono identificado nesta varredura. Voltou a subir. | Talvez | só no radar | 3 | 2026-12-16 (12h) | [original](https://github.com/DeusData/codebase-memory-mcp) |
+| postzen-dev/instagram-agent-skill | Instagram | Variante do instagram-agent-skill com 14 skills e publicação/agendamento via serviço PostZen; MIT. Duplica a skill já instalada (Jakeschincariol) e adiciona dependência de serviço. | Talvez | só no radar | 8 | 2026-12-16 (12h) | [original](https://github.com/postzen-dev/instagram-agent-skill) |
+| fastsh (QwinkleTee/fastsh) | Performance/Windows | Runner nativo Windows + MCP que mantém terminal aberto e roda comandos em paralelo para Claude Code/Codex; MIT, .exe Rust. Só faz sentido se ele usar agente no Windows. | Talvez | só no radar | 1 | 2026-12-16 (12h) | [original](https://github.com/QwinkleTee/fastsh) |
+| Skill video + Connettore social (@michelecottiai) | Vídeo/conteúdo | Fluxo de 1 vídeo/dia: skill de vídeo explicativo + conector social que publica e lê analytics; repositório não identificado no post, funil de comentários. | Talvez | só no radar | 1 | 2026-12-16 (12h) | repositório não identificado no post |
+| ccusage (ccusage/ccusage) | Uso/custo | Lê logs locais do Claude Code e mostra uso diário por modelo a preço de API; MIT. Apareceu em listão. | Talvez | só no radar | 1 | 2026-12-16 (12h) | [original](https://github.com/ccusage/ccusage) |
+| agent-orphan-reap (scorpioboyznex) | Agentes/operação | Acha sessões órfãs de agentes/MCPs segurando RAM e encerra as verdadeiras, dry-run por padrão; MIT, repo novo sem tração (0 stars na conferência). | Talvez | só no radar | 1 | 2026-12-16 (12h) | [original](https://github.com/scorpioboyznex/agent-orphan-reap) |
+| Codex Skill Manager | Skills/gestão | Gerenciador de skills do Codex citado via fosshunter.com; repositório não identificado no post. | Talvez | só no radar | 1 | 2026-12-16 (12h) | repositório não identificado no post |
 
-## Descartados — não faz sentido (43)
+## Descartados — não faz sentido (46)
 
 Transparência: o que a gente viu e decidiu não usar, e por quê.
 
@@ -282,3 +291,7 @@ Transparência: o que a gente viu e decidiu não usar, e por quê.
 ---
 
 Atualizado em 16/12/2026 (radar 08h), 15/12/2026 (radar 22h, 12h e 08h) e 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
+| Anthropic-Cybersecurity-Skills (mukul1975) | Segurança | 800+ skills de cibersegurança mapeadas a MITRE/NIST segundo o post; repositório citado retornou 404 na conferência e foge do foco dele. | Não faz sentido | descartado | 1 | 2026-12-16 (12h) | repositório não identificado no post |
+| AgentRank | Marketing | Time de marketing com 53 skills (copy, SEO etc.); dono não identificado no post e duplica marketing_skills já instalada. | Não faz sentido | descartado | 1 | 2026-12-16 (12h) | repositório não identificado no post |
+| BladeCP | Cloud/MCP | Cloud de GPU para agentes via MCP/CLI/skills; serviço pago de infraestrutura, fora do fluxo dele. | Não faz sentido | descartado | 1 | 2026-12-16 (12h) | repositório não identificado no post |
+
