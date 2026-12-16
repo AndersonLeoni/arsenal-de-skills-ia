@@ -2185,6 +2185,204 @@
    "status": "só no radar",
    "link_original": "repositório não identificado no post",
    "motivo_descarte": null
+  },
+  {
+   "nome": "Huashu Art Motion (alchaincyf/huashu-art-motion)",
+   "mencoes": 2,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Animação de arte e explainer por código com plano de shots, paleta hex e regras de câmera; MIT (assets de demo fora do MIT).",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/alchaincyf/huashu-art-motion",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Design DNA (zanwei/design-dna)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Design",
+   "o_que_faz": "Referência visual (screenshot/URL) vira JSON estruturado de cores, tipo, espaçamento e efeitos, e gera UI nova nesse perfil; MIT.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/zanwei/design-dna",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "agency-agents / AI agency 283 agentes",
+   "mencoes": 3,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Pacotão de 283 agentes especialistas em 18 times (engenharia, marketing, design etc.); voltou a subir com 2 posts fortes em 15/12, crédito @nocodealex nos posts.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Logo Design Skill (kaankiziltug/logo-design-skill)",
+   "mencoes": 2,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Design",
+   "o_que_faz": "Gera logo do brief às variantes, com teste de legibilidade em 16px e brand kit; dono identificado nesta varredura.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/kaankiziltug/logo-design-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "remocn",
+   "mencoes": 2,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Componentes/animações prontas para Remotion (centenas de exemplos) para montar reel sem desenhar do zero.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Deep-Research (dzhng/deep-research)",
+   "mencoes": 2,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Pesquisa",
+   "o_que_faz": "Pesquisa automatizada longa que devolve relatório/roteiro; dono identificado em post anterior da varredura.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/dzhng/deep-research",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "StyleSeed (bitjaru/styleseed)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Design",
+   "o_que_faz": "Mantém design system consistente entre telas, com regras e verificação do render; MIT.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/bitjaru/styleseed",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "UI Craft (educlopex/ui-craft)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Design",
+   "o_que_faz": "Dashboards e interfaces com acabamento de designer a partir de skill.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/educlopex/ui-craft",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-code-best-practice",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Fluxo/setup",
+   "o_que_faz": "Método de setup do criador do Claude Code virado repo: contexto, agentes, memória e review; MIT segundo o post, dono não identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "find-skills (skills.sh)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Skills/descoberta",
+   "o_que_faz": "Descreve o que está construindo e a skill procura skills compatíveis no ecossistema aberto.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Screenshot-to-Code",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Design/web",
+   "o_que_faz": "Screenshot vira código como ponto de partida de tela.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Claude Drawing Skill",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Simula artista desenhando traço a traço, animação estilo mão livre.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "tstack (t3dotgg/tstack)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Programação",
+   "o_que_faz": "Skills de agente do autor para Claude Code e Codex: PR completo, council de modelos, review e merge.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/t3dotgg/tstack",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "dream-team (nol-rnd/dream-team)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Agentes/fluxo",
+   "o_que_faz": "Setup multi-modelo: Claude orquestra, Codex programa, Gemini pesquisa, para baratear o fluxo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/nol-rnd/dream-team",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "OpenVoice (myshell-ai/OpenVoice)",
+   "mencoes": 2,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Áudio/voz",
+   "o_que_faz": "Clonagem instantânea de voz.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/myshell-ai/OpenVoice",
+   "motivo_descarte": "pesado e duplica chatterbox_tts já instalado; licença não confirmada nos posts"
+  },
+  {
+   "nome": "claude-youtube + Higgsfield Stickman",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Vídeo/YouTube",
+   "o_que_faz": "Canal faceless automatizado: analisa concorrentes, roteiro e animação stickman via conector.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "faceless em volume não é o jogo; conector provavelmente pago e repo não identificado"
+  },
+  {
+   "nome": "ULTRON-main",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Agentes/voz",
+   "o_que_faz": "Assistente pessoal por voz que controla o PC, com chave Gemini.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "exige API key, repo não identificado e controle total do PC sem caso de uso claro"
+  },
+  {
+   "nome": "roblox-ai-skills (SyphoDev-yt)",
+   "mencoes": 1,
+   "radar": "2026-12-15 (22h)",
+   "categoria": "Games",
+   "o_que_faz": "18 skills para criar jogo no Roblox Studio com Claude Code.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/SyphoDev-yt/roblox-ai-skills",
+   "motivo_descarte": "fora dos projetos atuais"
   }
  ]
 }

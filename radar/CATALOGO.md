@@ -32,7 +32,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (32)
+## Já instalado (34)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -68,8 +68,10 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 
 | Archify (tt-a1i/archify) | Design/diagramas | Ideia, plano ou codebase vira diagrama interativo ou página-resposta em HTML único, com fontes citadas; Apache-2.0. | Vale instalar | instalado | 8 | 2026-12-15 (12h) | [original](https://github.com/tt-a1i/archify) |
 | Cinematic Skill (Moh4696/cinematic-skill) | Vídeo/documentário | Documentário narrado feito só com código: roteiro, voz, fotos de domínio público com licença registrada e câmera contínua; MIT. | Vale instalar | instalado | 2 | 2026-12-15 (12h) | [original](https://github.com/Moh4696/cinematic-skill) |
+| Huashu Art Motion (alchaincyf/huashu-art-motion) | Vídeo/motion | Animação de arte e explainer por código com plano de shots, paleta hex e regras de câmera; MIT (assets de demo fora do MIT). | Vale instalar | instalado | 2 | 2026-12-15 (22h) | [original](https://github.com/alchaincyf/huashu-art-motion) |
+| Design DNA (zanwei/design-dna) | Design | Referência visual (screenshot/URL) vira JSON estruturado de cores, tipo, espaçamento e efeitos, e gera UI nova nesse perfil; MIT. | Vale instalar | instalado | 1 | 2026-12-15 (22h) | [original](https://github.com/zanwei/design-dna) |
 
-## Só no radar — talvez (114)
+## Só no radar — talvez (126)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -191,7 +193,20 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | 37 skills de edição / 13 repos (fluxo) | Vídeo | Instala 13 pacotes de edição com um comando, sem perguntar um a um; o próprio post avisa para ler antes de rodar. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
 | Claude Code Setup (plugin oficial) | Skills/setup | Plugin da Anthropic que escaneia o codebase e recomenda MCPs, skills, hooks e subagentes. | Talvez | só no radar | 1 | 2026-12-15 (12h) | repositório não identificado no post |
 
-## Descartados — não faz sentido (37)
+| agency-agents / AI agency 283 agentes | Agentes | Pacotão de 283 agentes especialistas em 18 times (engenharia, marketing, design etc.); voltou a subir com 2 posts fortes em 15/12, crédito @nocodealex nos posts. | Talvez | só no radar | 3 | 2026-12-15 (22h) | repositório não identificado no post |
+| Logo Design Skill (kaankiziltug/logo-design-skill) | Design | Gera logo do brief às variantes, com teste de legibilidade em 16px e brand kit; dono identificado nesta varredura. | Talvez | só no radar | 2 | 2026-12-15 (22h) | [original](https://github.com/kaankiziltug/logo-design-skill) |
+| remocn | Vídeo/motion | Componentes/animações prontas para Remotion (centenas de exemplos) para montar reel sem desenhar do zero. | Talvez | só no radar | 2 | 2026-12-15 (22h) | repositório não identificado no post |
+| Deep-Research (dzhng/deep-research) | Pesquisa | Pesquisa automatizada longa que devolve relatório/roteiro; dono identificado em post anterior da varredura. | Talvez | só no radar | 2 | 2026-12-15 (22h) | [original](https://github.com/dzhng/deep-research) |
+| StyleSeed (bitjaru/styleseed) | Design | Mantém design system consistente entre telas, com regras e verificação do render; MIT. | Talvez | só no radar | 1 | 2026-12-15 (22h) | [original](https://github.com/bitjaru/styleseed) |
+| UI Craft (educlopex/ui-craft) | Design | Dashboards e interfaces com acabamento de designer a partir de skill. | Talvez | só no radar | 1 | 2026-12-15 (22h) | [original](https://github.com/educlopex/ui-craft) |
+| claude-code-best-practice | Fluxo/setup | Método de setup do criador do Claude Code virado repo: contexto, agentes, memória e review; MIT segundo o post, dono não identificado. | Talvez | só no radar | 1 | 2026-12-15 (22h) | repositório não identificado no post |
+| find-skills (skills.sh) | Skills/descoberta | Descreve o que está construindo e a skill procura skills compatíveis no ecossistema aberto. | Talvez | só no radar | 1 | 2026-12-15 (22h) | repositório não identificado no post |
+| Screenshot-to-Code | Design/web | Screenshot vira código como ponto de partida de tela. | Talvez | só no radar | 1 | 2026-12-15 (22h) | repositório não identificado no post |
+| Claude Drawing Skill | Vídeo/motion | Simula artista desenhando traço a traço, animação estilo mão livre. | Talvez | só no radar | 1 | 2026-12-15 (22h) | repositório não identificado no post |
+| tstack (t3dotgg/tstack) | Programação | Skills de agente do autor para Claude Code e Codex: PR completo, council de modelos, review e merge. | Talvez | só no radar | 1 | 2026-12-15 (22h) | [original](https://github.com/t3dotgg/tstack) |
+| dream-team (nol-rnd/dream-team) | Agentes/fluxo | Setup multi-modelo: Claude orquestra, Codex programa, Gemini pesquisa, para baratear o fluxo. | Talvez | só no radar | 1 | 2026-12-15 (22h) | [original](https://github.com/nol-rnd/dream-team) |
+
+## Descartados — não faz sentido (41)
 
 Transparência: o que a gente viu e decidiu não usar, e por quê.
 
@@ -238,6 +253,11 @@ Transparência: o que a gente viu e decidiu não usar, e por quê.
 | ASTRA 6.3 AI Video Editor | Vídeo | Editor por prompt com 'Open Codex'/GPT-6.3 segundo o post; repositório não identificado, cara de hype. | hype sem repo identificado; video-use/HyperFrames/DeepFilterNet citados já cobrem o fluxo | 1 | 2026-12-15 (12h) | repositório não identificado no post |
 | rscode / llmfit / shannon / scrcpy (gittrend top 10) | Ferramentas | Editor de código em Rust, checador de hardware p/ LLM local, agente de pentest e espelho de Android; só ranking do dia. | fora dos projetos atuais (modelo local, pentest, editor novo) | 1 | 2026-12-15 (12h) | repositório não identificado no post |
 
+| OpenVoice (myshell-ai/OpenVoice) | Áudio/voz | Clonagem instantânea de voz. | pesado e duplica chatterbox_tts já instalado; licença não confirmada nos posts | 2 | 2026-12-15 (22h) | [original](https://github.com/myshell-ai/OpenVoice) |
+| claude-youtube + Higgsfield Stickman | Vídeo/YouTube | Canal faceless automatizado: analisa concorrentes, roteiro e animação stickman via conector. | faceless em volume não é o jogo; conector provavelmente pago e repo não identificado | 1 | 2026-12-15 (22h) | repositório não identificado no post |
+| ULTRON-main | Agentes/voz | Assistente pessoal por voz que controla o PC, com chave Gemini. | exige API key, repo não identificado e controle total do PC sem caso de uso claro | 1 | 2026-12-15 (22h) | repositório não identificado no post |
+| roblox-ai-skills (SyphoDev-yt) | Games | 18 skills para criar jogo no Roblox Studio com Claude Code. | fora dos projetos atuais | 1 | 2026-12-15 (22h) | [original](https://github.com/SyphoDev-yt/roblox-ai-skills) |
+
 ---
 
-Atualizado em 15/12/2026 (radar 12h e 08h) e 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
+Atualizado em 15/12/2026 (radar 22h, 12h e 08h) e 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
