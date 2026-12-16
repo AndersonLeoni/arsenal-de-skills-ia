@@ -32,7 +32,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (34)
+## Já instalado (36)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -71,7 +71,10 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Huashu Art Motion (alchaincyf/huashu-art-motion) | Vídeo/motion | Animação de arte e explainer por código com plano de shots, paleta hex e regras de câmera; MIT (assets de demo fora do MIT). | Vale instalar | instalado | 2 | 2026-12-15 (22h) | [original](https://github.com/alchaincyf/huashu-art-motion) |
 | Design DNA (zanwei/design-dna) | Design | Referência visual (screenshot/URL) vira JSON estruturado de cores, tipo, espaçamento e efeitos, e gera UI nova nesse perfil; MIT. | Vale instalar | instalado | 1 | 2026-12-15 (22h) | [original](https://github.com/zanwei/design-dna) |
 
-## Só no radar — talvez (126)
+| Grill Me (mattpocock/skills) | Fluxo/decisão | Entrevista em rodadas para afiar plano/decisão antes de construir, com resposta recomendada por pergunta; MIT. Voltou a subir (13 menções); instalada só a parte grill-me/grilling, não o pacote inteiro. | Vale instalar | instalado | 13 | 2026-12-16 (08h) | [original](https://github.com/mattpocock/skills) |
+| Logo Design Skill (kaankiziltug/logo-design-skill) | Design/identidade | Logo e kit de identidade em SVG: brief, conceitos, teste 16px/uma cor/invertido, checkpoint antes do kit; MIT. Voltou a subir e dono identificado. | Vale instalar | instalado | 3 | 2026-12-16 (08h) | [original](https://github.com/kaankiziltug/logo-design-skill) |
+
+## Só no radar — talvez (140)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -206,7 +209,22 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | tstack (t3dotgg/tstack) | Programação | Skills de agente do autor para Claude Code e Codex: PR completo, council de modelos, review e merge. | Talvez | só no radar | 1 | 2026-12-15 (22h) | [original](https://github.com/t3dotgg/tstack) |
 | dream-team (nol-rnd/dream-team) | Agentes/fluxo | Setup multi-modelo: Claude orquestra, Codex programa, Gemini pesquisa, para baratear o fluxo. | Talvez | só no radar | 1 | 2026-12-15 (22h) | [original](https://github.com/nol-rnd/dream-team) |
 
-## Descartados — não faz sentido (41)
+| 21st.dev Magic MCP | Design/componentes | Servidor de componentes prontos para parear com skill de design; condições/preço não confirmados nos posts. | Talvez | só no radar | 2 | 2026-12-16 (08h) | repositório não identificado no post |
+| karpathy/autoresearch | Pesquisa/modelos | Experimentos curtos de treino mantendo o que melhora benchmark; exige GPU NVIDIA segundo o post. | Talvez | só no radar | 2 | 2026-12-16 (08h) | [original](https://github.com/karpathy/autoresearch) |
+| humanizer-stack + Storyscope (jenna-russell/storyscope) | Texto | Humanizer reforçado com a pesquisa Storyscope sobre idiossincrasias da escrita de IA; storyscope é código de paper (MIT), humanizer-stack sem repo confirmado. | Talvez | só no radar | 1 | 2026-12-16 (08h) | [original](https://github.com/jenna-russell/storyscope) |
+| Opensky | Agentes/desktop | Agente desktop open source estilo Skydive que controla o computador conversando; MIT segundo o post, dono não identificado. | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+| EVOSKILL / AUTOSKILL / SKILLCLAW / COEVOSKILLS / Penguin Harness | Skills/agentes | Skills que aprendem com falhas/conversas e biblioteca compartilhada que se limpa; repositórios não identificados no post. | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+| Free Cinematic Repo (16 designs) | Design/sites | Skill com 16 designs de site 'world-class' para Claude Code; repositório não identificado no post. | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+| Blender Skills (94 skills) | 3D/Blender | 94 skills para o agente dirigir o Blender via MCP for Blender; MIT segundo o post, dono não identificado. | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+| claude-video-kit (edotheDev) + design-taste (hnyprod01) | Vídeo/design | Kit de vídeo e skill de design citados em tutorial de instalação; sem detalhe verificável nos posts. | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+| linkedin-agent-skill (Jakeschincariol) | LinkedIn/conteúdo | 11 skills de LinkedIn: posts, comentários, perfil, plano semanal e humanizer; MIT, dono identificado (voltou do 'LinkedIn Skills' sem dono). | Talvez | só no radar | 1 | 2026-12-16 (08h) | [original](https://github.com/Jakeschincariol/linkedin-agent-skill) |
+| Coral (gateway MCP) | MCP/segurança | Gateway MCP para não entregar tokens crus aos agentes; dono/repo não identificado no post. | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+| Task Observer (rebellytics/one-skill-to-rule-them-all) | Skills/meta | Meta-skill que observa sessões e melhora outras skills; repo citado não confirmado (404 na conferência de 16/12). | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+| CorreaHow/skills-br | Skills PT-BR | Pack brasileiro de skills em série de 10 dias; repo citado não confirmado (404 na conferência de 16/12). | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+| anthropics/claude-cookbooks | Referência | Notebooks oficiais de exemplos Claude com ferramentas e padrões de agente. | Talvez | só no radar | 1 | 2026-12-16 (08h) | [original](https://github.com/anthropics/claude-cookbooks) |
+| Grafana MCP | MCP/observabilidade | MCP oficial do Grafana para perguntar a dashboards e alertas. | Talvez | só no radar | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+
+## Descartados — não faz sentido (43)
 
 Transparência: o que a gente viu e decidiu não usar, e por quê.
 
@@ -258,6 +276,9 @@ Transparência: o que a gente viu e decidiu não usar, e por quê.
 | ULTRON-main | Agentes/voz | Assistente pessoal por voz que controla o PC, com chave Gemini. | exige API key, repo não identificado e controle total do PC sem caso de uso claro | 1 | 2026-12-15 (22h) | repositório não identificado no post |
 | roblox-ai-skills (SyphoDev-yt) | Games | 18 skills para criar jogo no Roblox Studio com Claude Code. | fora dos projetos atuais | 1 | 2026-12-15 (22h) | [original](https://github.com/SyphoDev-yt/roblox-ai-skills) |
 
+| agentes-chat/agentes-chat | Agentes/chat | Alternativa self-hosted ao Slack com agentes como membros, aprovação e orçamento; AGPL-3.0. | AGPL fora das regras da casa e duplica o fluxo atual | 1 | 2026-12-16 (08h) | [original](https://github.com/agentes-chat/agentes-chat) |
+| Amuse (Replit) | Agentes | Agente pessoal self-hosted com pesquisa, browser e vault; exige chave OpenAI paga e PostgreSQL. | duplica o Muse e exige API key paga | 1 | 2026-12-16 (08h) | repositório não identificado no post |
+
 ---
 
-Atualizado em 15/12/2026 (radar 22h, 12h e 08h) e 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).
+Atualizado em 16/12/2026 (radar 08h), 15/12/2026 (radar 22h, 12h e 08h) e 14/12/2026 (radar 22h) a partir das execuções de 12/12, 13/12 e 14/12. Fonte de dados: [`catalogo.json`](catalogo.json). Guia em PDF: [`../guia/arsenal-guia.pdf`](../guia/arsenal-guia.pdf).

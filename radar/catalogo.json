@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15",
+ "atualizado_em": "2026-12-16",
  "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
  "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
  "itens": [
@@ -2383,6 +2383,204 @@
    "status": "descartado",
    "link_original": "https://github.com/SyphoDev-yt/roblox-ai-skills",
    "motivo_descarte": "fora dos projetos atuais"
+  },
+  {
+   "nome": "Grill Me (mattpocock/skills)",
+   "mencoes": 13,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Fluxo/decisão",
+   "o_que_faz": "Entrevista em rodadas para afiar plano/decisão antes de construir; MIT, voltou a subir.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/mattpocock/skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Logo Design Skill (kaankiziltug/logo-design-skill)",
+   "mencoes": 3,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Design/identidade",
+   "o_que_faz": "Logo e kit de identidade em SVG com checkpoint de aprovação; MIT, voltou a subir.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/kaankiziltug/logo-design-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "21st.dev Magic MCP",
+   "mencoes": 2,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Design/componentes",
+   "o_que_faz": "Componentes prontos via MCP para parear com skill de design.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "karpathy/autoresearch",
+   "mencoes": 2,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Pesquisa/modelos",
+   "o_que_faz": "Experimentos de treino que mantêm o que melhora benchmark; exige GPU NVIDIA.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/karpathy/autoresearch",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "humanizer-stack + Storyscope (jenna-russell/storyscope)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Texto",
+   "o_que_faz": "Humanizer reforçado com pesquisa Storyscope; storyscope MIT (código de paper).",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/jenna-russell/storyscope",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Opensky",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Agentes/desktop",
+   "o_que_faz": "Agente desktop open source que controla o computador; MIT segundo o post, dono não identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "EVOSKILL / AUTOSKILL / SKILLCLAW / COEVOSKILLS / Penguin Harness",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Skills/agentes",
+   "o_que_faz": "Skills que aprendem com falhas/conversas; repos não identificados no post.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Free Cinematic Repo (16 designs)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Design/sites",
+   "o_que_faz": "Skill com 16 designs de site; repo não identificado no post.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Blender Skills (94 skills)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "3D/Blender",
+   "o_que_faz": "94 skills para dirigir o Blender via MCP; MIT segundo o post, dono não identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-video-kit (edotheDev) + design-taste (hnyprod01)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Vídeo/design",
+   "o_que_faz": "Kit de vídeo e skill de design citados em tutorial.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "linkedin-agent-skill (Jakeschincariol)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "LinkedIn/conteúdo",
+   "o_que_faz": "11 skills de LinkedIn com humanizer; MIT.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Jakeschincariol/linkedin-agent-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Coral (gateway MCP)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "MCP/segurança",
+   "o_que_faz": "Gateway MCP para não entregar tokens crus aos agentes.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Task Observer (rebellytics/one-skill-to-rule-them-all)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Skills/meta",
+   "o_que_faz": "Meta-skill que observa sessões e melhora outras skills; repo não confirmado (404).",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "CorreaHow/skills-br",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Skills PT-BR",
+   "o_que_faz": "Pack brasileiro de skills; repo não confirmado (404).",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "anthropics/claude-cookbooks",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Referência",
+   "o_que_faz": "Notebooks oficiais de exemplos Claude.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/anthropics/claude-cookbooks",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Grafana MCP",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "MCP/observabilidade",
+   "o_que_faz": "MCP oficial do Grafana.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "agentes-chat/agentes-chat",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Agentes/chat",
+   "o_que_faz": "Slack self-hosted com agentes como membros; AGPL-3.0.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/agentes-chat/agentes-chat",
+   "motivo_descarte": "AGPL/duplica fluxo"
+  },
+  {
+   "nome": "Amuse (Replit)",
+   "mencoes": 1,
+   "radar": "2026-12-16 (08h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Agente pessoal self-hosted; exige chave OpenAI paga.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "duplica o Muse, API key paga"
   }
  ]
 }
