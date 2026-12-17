@@ -32,7 +32,7 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | OpenFilm | Vídeo | Agente monta o vídeo e edita na timeline por prompt. | Vale instalar | em avaliação | 1 | 2026-12-13 (reel @fabianocarvalhojr) | repositório não identificado no post |
 | video-to-skill | Vídeo/skills | Transforma vídeo em skill consultável; dono não identificado no post — confirmar antes de instalar. | Vale instalar | em avaliação | 1 | 2026-12-13 (12h) | repositório não identificado no post |
 
-## Já instalado (37)
+## Já instalado (40)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -74,8 +74,11 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | Grill Me (mattpocock/skills) | Fluxo/decisão | Entrevista em rodadas para afiar plano/decisão antes de construir, com resposta recomendada por pergunta; MIT. Voltou a subir (13 menções); instalada só a parte grill-me/grilling, não o pacote inteiro. | Vale instalar | instalado | 13 | 2026-12-16 (08h) | [original](https://github.com/mattpocock/skills) |
 | Logo Design Skill (kaankiziltug/logo-design-skill) | Design/identidade | Logo e kit de identidade em SVG: brief, conceitos, teste 16px/uma cor/invertido, checkpoint antes do kit; MIT. Voltou a subir e dono identificado. | Vale instalar | instalado | 3 | 2026-12-16 (08h) | [original](https://github.com/kaankiziltug/logo-design-skill) |
 | Claude Code Templates (davila7/claude-code-templates) | Skills/catálogo | Catálogo aberto de ~1.980 componentes Claude Code (skills, agentes, comandos, hooks, MCPs) com prévia dos arquivos e CLI npx; MIT. Instalada como skill operacional de consulta, com trava: nada do catálogo entra sem licença conferida e adaptação da casa. | Vale instalar | instalado | 2 | 2026-12-16 (12h) | [original](https://github.com/davila7/claude-code-templates) |
+| Claude Video /watch (bradautomates/claude-video) | Vídeo/pesquisa | URL/arquivo de vídeo vira frames com timestamp + transcrição para o agente assistir e destilar skill; MIT, legenda nativa primeiro, transcrição paga só opcional. Instalada como skill operacional (claude_video_watch); upstream não executado. 2 menções do mesmo autor em posts duplicados. | Vale instalar | instalado | 2 | 2026-12-16 (22h) | [original](https://github.com/bradautomates/claude-video) |
+| Socratic Tutor (janestreet/agent_skills) | Estudo/faculdade | Tutor socrático: diagnóstico, mapa de níveis 0-5, uma pergunta por vez, revisão espaçada e teste final; MIT. Instalada como skill operacional (socratic_tutor) para estudo da faculdade. | Vale instalar | instalado | 1 | 2026-12-16 (22h) | [original](https://github.com/janestreet/agent_skills) |
+| NB3 Pixel Character Craft (cayden970207/nb3-pixel-character-craft) | Pixel-art/animação | Sprite sheet pixel-art com starters de estilo, manequins CC0 de pose/direções e extrator de grade; assets CC0, código/docs MIT. Instalada como skill operacional (nb3_pixel_character_craft); geração de imagem pode custar e exige aprovação. | Vale instalar | instalado | 1 | 2026-12-16 (22h) | [original](https://github.com/cayden970207/nb3-pixel-character-craft) |
 
-## Só no radar — talvez (148)
+## Só no radar — talvez (161)
 
 | Nome | Categoria | O que faz | Veredito | Status | Menções | Radar | Link |
 |---|---|---|---|---|---|---|---|
@@ -233,7 +236,21 @@ Menções = posts que citaram o item na varredura em que ele entrou (coluna Rada
 | agent-orphan-reap (scorpioboyznex) | Agentes/operação | Acha sessões órfãs de agentes/MCPs segurando RAM e encerra as verdadeiras, dry-run por padrão; MIT, repo novo sem tração (0 stars na conferência). | Talvez | só no radar | 1 | 2026-12-16 (12h) | [original](https://github.com/scorpioboyznex/agent-orphan-reap) |
 | Codex Skill Manager | Skills/gestão | Gerenciador de skills do Codex citado via fosshunter.com; repositório não identificado no post. | Talvez | só no radar | 1 | 2026-12-16 (12h) | repositório não identificado no post |
 
-## Descartados — não faz sentido (46)
+| claude-code-best-practice (shanraisshan) | Fluxo/setup | Playbook de engenharia com agentes: subagentes, hooks, worktrees, dicas; MIT verificado, dono identificado nesta varredura (voltou a subir). Duplica em parte claude_code_templates/grill_me já instalados. | Talvez | só no radar | 4 | 2026-12-16 (22h) | [original](https://github.com/shanraisshan/claude-code-best-practice) |
+| Hindsight (hindsightai/hindsight) | Memória/contexto | Memória de agente que aprende (retain/recall/reflect); MIT verificado, dono identificado nesta varredura (voltou a subir). Exige Docker/modelo próprio e duplica a memória do Muse. | Talvez | só no radar | 4 | 2026-12-16 (22h) | [original](https://github.com/hindsightai/hindsight) |
+| AI Design Skills (elayadesign) — landing-page-design | Design | Skill de landing page com intake estruturado e regras duras de design; voltou a subir. Duplica hallmark/taste/frontend_design já instalados. | Talvez | só no radar | 3 | 2026-12-16 (22h) | [original](https://github.com/elayadesign/ai-design-skills) |
+| sickn33/agentic-awesome-skills | Skills/catálogo | Catálogo de 3.800+ skills para Claude Code/Codex/Cursor com seleção pelo agente; MIT verificado. Voltou (tinha ficado fora do corte em 14/12); duplica claude_code_templates. | Talvez | só no radar | 2 | 2026-12-16 (22h) | [original](https://github.com/sickn33/agentic-awesome-skills) |
+| Seed Skill (Jakeschincariol/seed-skill) | Startup/renda extra | 11 skills da ideia ao pitch: concorrentes, investidores, plano, modelo financeiro, deck; MIT segundo post e conferência. Renda extra distante do jogo atual. | Talvez | só no radar | 1 | 2026-12-16 (22h) | [original](https://github.com/Jakeschincariol/seed-skill) |
+| FelixEdit | Vídeo | Agente de edição em português: corta silêncio/repetição, imagem de apoio, ouve cada emenda e confere quadro a quadro; repositório não identificado no post. Duplica auto_editor/ffmpeg_skill, o QA é o diferencial. | Talvez | só no radar | 1 | 2026-12-16 (22h) | repositório não identificado no post |
+| Fluxo ESTILO.md + referências (@joaolucato) | Vídeo/fluxo | Editar vídeo com 2 arquivos: referências que você ama + guia de estilo ESTILO.md, correção vira regra; sem repositório, fluxo em português. | Talvez | só no radar | 1 | 2026-12-16 (22h) | repositório não identificado no post |
+| AI carousel system (@vibha.in.progress) | Instagram/carrossel | Fluxo de carrossel: gosto visual via referências, análise de performance, quebra de carrosséis que funcionam e skill /ig-carousel; sem repositório, usa conectores pagos citados no post. | Talvez | só no radar | 1 | 2026-12-16 (22h) | repositório não identificado no post |
+| Transitions.dev / Oil UI / UI Skills | Design/motion | Micro-motion pronto, 3 direções de UI para escolher e skills de design engineering; só listão de design do @julian.goldie_, donos não identificados nos posts. | Talvez | só no radar | 1 | 2026-12-16 (22h) | repositório não identificado no post |
+| Ad Video Skills / Take One / Product Shots / OpenClaudia / AI Ads for Claude | Ads/vídeo | Skills de anúncio em vídeo, direção de filme, foto de produto para ad e campanha Meta; só listão de ads, donos não identificados nos posts. Não rodamos ads pagos. | Talvez | só no radar | 1 | 2026-12-16 (22h) | repositório não identificado no post |
+| self-driving-seo (KylonAI) | SEO | Loop de SEO por agentes: acha página subindo, rascunha, usuário aprova publicar, observa 14 dias; MIT verificado. Duplica open_seo já instalado. | Talvez | só no radar | 1 | 2026-12-16 (22h) | [original](https://github.com/KylonAI/self-driving-seo) |
+| live2d-from-image (shino369) | Avatar/animação | Uma ilustração vira avatar Live2D (split/rig/QA de movimento); MIT verificado. VTuber fora do jogo; Crimson é pixel-art. | Talvez | só no radar | 1 | 2026-12-16 (22h) | [original](https://github.com/shino369/live2d-from-image) |
+| Univer (dream-num) / Open Code Review (alibaba) | Apps/código | SDK de planilha dentro do app e revisor de código da Alibaba; só listão de repos em alta. | Talvez | só no radar | 1 | 2026-12-16 (22h) | repositório não identificado no post |
+
+## Descartados — não faz sentido (49)
 
 Transparência: o que a gente viu e decidiu não usar, e por quê.
 
@@ -295,3 +312,6 @@ Atualizado em 16/12/2026 (radar 08h), 15/12/2026 (radar 22h, 12h e 08h) e 14/12/
 | AgentRank | Marketing | Time de marketing com 53 skills (copy, SEO etc.); dono não identificado no post e duplica marketing_skills já instalada. | Não faz sentido | descartado | 1 | 2026-12-16 (12h) | repositório não identificado no post |
 | BladeCP | Cloud/MCP | Cloud de GPU para agentes via MCP/CLI/skills; serviço pago de infraestrutura, fora do fluxo dele. | Não faz sentido | descartado | 1 | 2026-12-16 (12h) | repositório não identificado no post |
 
+| Jan / AppFlowy / Yogurt | Modelos locais/notas | Modelo local no PC, alternativa ao Notion e notas de reunião sem bot; só listão de trocas pago→grátis, donos não identificados nos posts. | Não faz sentido | descartado | 1 | 2026-12-16 (22h) | repositório não identificado no post |
+| Passenger / AISOC / vLLM Ascend | Código/segurança/modelos | Editor C#/.NET, centro de segurança com agentes e inferência em hardware Huawei; só ranking do dia. | Não faz sentido | descartado | 1 | 2026-12-16 (22h) | repositório não identificado no post |
+| P-Accept / LiDAR-to-CAD / experience-engine-skill | Pesquisa/3D/games | Estima aceite em NeurIPS, scan LiDAR vira CAD e crítica de mecânica de jogo; mesmo listão de skills novas. | Não faz sentido | descartado | 1 | 2026-12-16 (22h) | repositório não identificado no post |
