@@ -180,17 +180,6 @@
       "motivo_descarte": null
     },
     {
-      "nome": "Impeccable",
-      "mencoes": 6,
-      "radar": "2026-12-12 (teste)",
-      "categoria": "Design",
-      "o_que_faz": "Skill de design/front-end caprichado.",
-      "veredito": "Talvez",
-      "status": "só no radar",
-      "link_original": "repositório não identificado no post",
-      "motivo_descarte": null
-    },
-    {
       "nome": "UI UX Pro Max",
       "mencoes": 6,
       "radar": "2026-12-12 (teste)",
@@ -660,17 +649,6 @@
       "o_que_faz": "Skill da Anthropic contra design genérico.",
       "veredito": "Já instalado",
       "status": "instalado",
-      "link_original": "repositório não identificado no post",
-      "motivo_descarte": null
-    },
-    {
-      "nome": "Emil Kowalski's skills",
-      "mencoes": 6,
-      "radar": "2026-12-12 (22h)",
-      "categoria": "Design/motion",
-      "o_que_faz": "Skills de design e motion fino do Emil Kowalski.",
-      "veredito": "Vale instalar",
-      "status": "em avaliação",
       "link_original": "repositório não identificado no post",
       "motivo_descarte": null
     },
@@ -2286,17 +2264,6 @@
       "motivo_descarte": null
     },
     {
-      "nome": "find-skills (skills.sh)",
-      "mencoes": 1,
-      "radar": "2026-12-15 (22h)",
-      "categoria": "Skills/descoberta",
-      "o_que_faz": "Descreve o que está construindo e a skill procura skills compatíveis no ecossistema aberto.",
-      "veredito": "Talvez",
-      "status": "só no radar",
-      "link_original": "repositório não identificado no post",
-      "motivo_descarte": null
-    },
-    {
       "nome": "Screenshot-to-Code",
       "mencoes": 1,
       "radar": "2026-12-15 (22h)",
@@ -2591,17 +2558,6 @@
       "veredito": "Vale instalar",
       "status": "instalado",
       "link_original": "https://github.com/davila7/claude-code-templates",
-      "motivo_descarte": null
-    },
-    {
-      "nome": "openai/plugins",
-      "mencoes": 5,
-      "radar": "2026-12-16 (12h)",
-      "categoria": "Codex/plugins",
-      "o_que_faz": "Layout oficial de plugins do Codex: manifesto .codex-plugin/plugin.json, skills, MCP e marketplace; referência para empacotar skills. Voltou a subir (5 menções).",
-      "veredito": "Talvez",
-      "status": "só no radar",
-      "link_original": "https://github.com/openai/plugins",
       "motivo_descarte": null
     },
     {
@@ -3002,6 +2958,226 @@
       "veredito": "Não faz sentido",
       "status": "descartado",
       "link_original": null
+    },
+    {
+      "nome": "Impeccable (pbakaus/impeccable)",
+      "mencoes": 18,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Design",
+      "o_que_faz": "Vocabulário de design para o agente: polish/bolder, critique/audit, caça design genérico antes de publicar; Apache-2.0 conferido. Voltou a subir (18 menções), dono identificado.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/pbakaus/impeccable",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "openai/plugins",
+      "mencoes": 8,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Codex/plugins",
+      "o_que_faz": "65 bundles oficiais de plugins do Codex (Figma, Notion, Expo, Netlify etc.); voltou a subir (8 menções). Sem licença única do repo: cada plugin tem termos próprios.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/openai/plugins",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Emil Kowalski skills (emilkowalski/skills)",
+      "mencoes": 7,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Design/motion",
+      "o_que_faz": "Easing e motion fino de interface, revisão de animação e performance; MIT conferido. Voltou a subir (7 menções) com dono identificado. Instalada como skill operacional (emil_design_motion); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/emilkowalski/skills",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "find-skills (skills.sh)",
+      "mencoes": 2,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Skills/descoberta",
+      "o_que_faz": "Descreve o que está construindo e procura skills compatíveis no ecossistema aberto; voltou a subir (2 menções), dono não identificado nos posts.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "awesome-codex-subagents / awesome-codex-skills",
+      "mencoes": 2,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Codex/listão",
+      "o_que_faz": "Listas de subagentes e skills para Codex, só em listões de 25/50 repos, donos não identificados nos posts.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "distilly / nature-skills / agent-rules-books / google-maps-scraper / stickman-video-director",
+      "mencoes": 2,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Listão Codex",
+      "o_que_faz": "Itens só dos listões de 25/50 repos para Codex; stickman-video-director é o único com cara de reel, google-maps-scraper pede cuidado com termos do Google Maps.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Mem0 / Cognee / OpenViking",
+      "mencoes": 2,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Memória de agente",
+      "o_que_faz": "Memória de longo prazo para agentes, só listão de memória; duplica o fluxo de memória atual.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Craft Anything (storytold/craft-anything)",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Apps/clone",
+      "o_que_faz": "Entende como um software funciona e ajuda a criar a própria versão; Apache-2.0 conferido, post forte, mas comentários apontam consumo alto de tokens e risco de engenharia reversa.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/storytold/craft-anything",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Papercraft (xikhar/papercraft)",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Vídeo/design",
+      "o_que_faz": "Cenas e vídeos pop-up de papel artesanal com dobradiças, sombras em camadas e lente macro tilt-shift; MIT conferido. Instalada como skill operacional (papercraft_pop_up); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/xikhar/papercraft",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Pixelcore (xikhar/pixelcore)",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Vídeo/design",
+      "o_que_faz": "Pixel art em camadas com luz calculada por engine WebGL2: cenas, loops e personagens; MIT conferido. Instalada como skill operacional (pixelcore); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/xikhar/pixelcore",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "screenwriting-skills (itydhr88)",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Roteiro",
+      "o_que_faz": "26 skills de roteiro para filme/TV no Claude Code e Codex segundo o post; repositório citado retornou 404 na conferência.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Agent Skills Atlas (cporter202/agent-skills-atlas)",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Skills/descoberta",
+      "o_que_faz": "Catálogo de 141.783 skills listadas para Codex/Claude/Cursor; sem licença no repo conferido e duplica o radar/find-skills.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/cporter202/agent-skills-atlas",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Single Grain marketing skills",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Marketing",
+      "o_que_faz": "Skills de marketing da Single Grain (MIT segundo o post): keyword gap exige Ahrefs, auditoria de landing e podcast virando conteúdo; algumas exigem API keys e duplica marketing_skills.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "GitMCP",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "MCP/docs",
+      "o_que_faz": "Servidor MCP que entrega a documentação de qualquer repo do GitHub ao agente, sem API key segundo o post; duplica Context7.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "DaVinci Resolve MCP / Google Workspace MCP",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "MCP",
+      "o_que_faz": "Editar/graduar/renderizar no DaVinci por chat e Gmail/Drive/Calendar/Docs via MCP, só listão de MCPs; DaVinci fora do fluxo atual e Google duplica conectores.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "next-ai-draw-io",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Diagramas/MCP",
+      "o_que_faz": "Diagramas draw.io gerados por IA via MCP, só listão; duplica archify/visual_explainer.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Claudian / Claude Obsidian / memU / Rowboat",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Memória/Obsidian",
+      "o_que_faz": "Claude dentro do Obsidian, base de conhecimento que se liga sozinha e memória pessoal de agente, só listão, donos não identificados nos posts.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Inference-Opt Skill",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Modelos locais",
+      "o_que_faz": "LLM local mais rápido, só listão de skills novas; fora dos projetos atuais.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": "LLM local mais rápido, só listão de skills novas; fora dos projetos atuais."
+    },
+    {
+      "nome": "RobotSkills (Unitree)",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Robótica",
+      "o_que_faz": "Skills SKILL.md para robôs Unitree, Apache-2.0 segundo o post; o software é grátis, o robô não.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": "Skills SKILL.md para robôs Unitree, Apache-2.0 segundo o post; o software é grátis, o robô não."
+    },
+    {
+      "nome": "zotero-mcp-server (alerta)",
+      "mencoes": 1,
+      "radar": "2026-12-17 (12h)",
+      "categoria": "Segurança/MCP",
+      "o_que_faz": "Alerta: versão 0.18.1 no PyPI com malware segundo o post de 17/12; não instalar, desligar auto-update de MCPs.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": "Alerta: versão 0.18.1 no PyPI com malware segundo o post de 17/12; não instalar, desligar auto-update de MCPs."
     }
   ]
 }
