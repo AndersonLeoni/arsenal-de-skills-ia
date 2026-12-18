@@ -3528,6 +3528,206 @@
    "veredito": "Talvez",
    "status": "só no radar",
    "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "claude-mem",
+   "mencoes": 13,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Memória de agente",
+   "o_que_faz": "Memória entre sessões para retomar contexto; voltou a subir, maioria só listões/rankings, dono não identificado nos posts. Duplica a memória atual do Muse.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Context7",
+   "mencoes": 8,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Docs/MCP",
+   "o_que_faz": "Documentação atualizada por versão de bibliotecas; voltou a subir, maioria só listão, dono não identificado nos posts.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Claude SEO",
+   "mencoes": 7,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "SEO",
+   "o_que_faz": "Plugin de auditoria de SEO; voltou a subir, maioria só listão. Duplica open_seo/marketing_skills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "youtube-agent-skill (Jakeschincariol/youtube-agent-skill)",
+   "mencoes": 6,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Vídeo/conteúdo",
+   "o_que_faz": "11 skills de canal: roteiro com hook pontuado (21 fórmulas), título+thumbnail, retenção, cortes de Shorts; MIT conferido, sem API key, nada publica sozinho. Voltou a subir com 3 posts dedicados em 18/12. Instalada como skill operacional (youtube_agent_skill); upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/Jakeschincariol/youtube-agent-skill"
+  },
+  {
+   "nome": "morluto/rea — REA: Reverse Engineer Anything",
+   "mencoes": 3,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Agentes/engenharia reversa",
+   "o_que_faz": "MCP de engenharia reversa de binários/apps; MIT conferido, posts dedicados em 18/12 (distinto do rea_video). Fora dos projetos atuais e superfície de risco.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/morluto/rea"
+  },
+  {
+   "nome": "AI-MONEY-MAKER-HANDBOOK / AI Money Maker Handbook",
+   "mencoes": 2,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Renda extra",
+   "o_que_faz": "Manual de métodos de renda extra com IA; dono não identificado no post, cara de listão/hype.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "koala73/worldmonitor — World Monitor",
+   "mencoes": 2,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Dashboard/MCP",
+   "o_que_faz": "Dashboard de inteligência global em tempo real com MCP; AGPL-3.0 conferida — fora pela licença.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/koala73/worldmonitor"
+  },
+  {
+   "nome": "AI Real Estate Claude",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Imobiliário/agentes",
+   "o_que_faz": "/realestate analyze com 5 agentes: score, comparáveis, aluguel estimado e PDF; post dedicado de engajamento altíssimo, repo não identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "wespreajam/openaeo — OpenAEO",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "SEO/AEO",
+   "o_que_faz": "Auditoria de AEO (marca citada por IA); repo citado retornou 404 na conferência.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "30 Claude Skills for Small Businesses",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Pequeno negócio",
+   "o_que_faz": "Pacote de 30 skills para pequeno negócio; repo não identificado, links só por DM.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "ReVideo",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Vídeo/conteúdo",
+   "o_que_faz": "Engenharia reversa de reel viral plano a plano com plano de edição; repo não identificado. Duplica rea_video/reverse_engineer_video.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "addyosmani/web-quality-skills — Web Quality Skills",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Design/apps",
+   "o_que_faz": "Skills de qualidade web com medição: Lighthouse, Core Web Vitals, WCAG, SEO; MIT conferido. Instalada como skill operacional (web_quality_skills); upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/addyosmani/web-quality-skills"
+  },
+  {
+   "nome": "Jeffallan/claude-skills — Fullstack Dev Skills",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Pacote fullstack de 71 skills; MIT conferido, só listão. Duplica muito do arsenal.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Jeffallan/claude-skills"
+  },
+  {
+   "nome": "lucasmarkes/hairline — Hairline",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Design/motion",
+   "o_que_faz": "33 figuras isométricas de linha que respondem ao cursor, DOM/React sem dependências; MIT conferido, post dedicado. Instalada como skill operacional (hairline_motion); pacote não baixado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/lucasmarkes/hairline"
+  },
+  {
+   "nome": "mromidev/claude-animated-shorts",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Vídeo curto",
+   "o_que_faz": "Shorts animados de história 100% em código local (three.js+Remotion); MIT conferido. Duplica animated_shorts.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/mromidev/claude-animated-shorts"
+  },
+  {
+   "nome": "Illyism/seo-skills",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "SEO",
+   "o_que_faz": "32 skills de SEO terminando em correções/PRs; MIT conferido, só listão, parte usa Ahrefs/DataForSEO (chave paga). Duplica open_seo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Illyism/seo-skills"
+  },
+  {
+   "nome": "NemoVideo / openscreen / claude-video-effects",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Repos de edição citados só em listões de vídeo, donos não identificados e função não detalhada.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Founder Skill / Napkin / /poteto-mode",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Agentes/negócio",
+   "o_que_faz": "Conselho virtual de founders, arquivo de erros do agente e verificação antes de concluir; só listões, repos não identificados.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "21 agentes pré-prontos",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Repo com 21 agentes copiáveis; exige chave OpenAI segundo o post, repo não identificado, links só por DM.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "SuperClaude / Opcode",
+   "mencoes": 1,
+   "radar": "2026-12-18 (12h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Comandos /sc: extras e app desktop para Claude Code sem terminal; só listão, repos não identificados.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
   }
  ]
 }
