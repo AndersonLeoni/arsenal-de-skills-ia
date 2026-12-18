@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17",
+ "atualizado_em": "2026-12-18",
  "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
  "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
  "itens": [
@@ -3327,6 +3327,206 @@
    "o_que_faz": "Shorts verticais 3D 'what-if' no estilo de um criador específico, roteiro+voz+legenda automáticos; voltou com engajamento alto. Formato faceless de imitação, fora do jogo.",
    "veredito": "Não faz sentido",
    "status": "descartado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "awesome-gamedev-agent-skills",
+   "mencoes": 6,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Games",
+   "o_que_faz": "Skills de gamedev para 12 engines; voltou a subir.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "rea-video (JuneYaooo/rea-video)",
+   "mencoes": 4,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Vídeo/conteúdo",
+   "o_que_faz": "Breakdown de vídeo plano a plano em VIDEO.md; Apache-2.0. Instalada (rea_video).",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/JuneYaooo/rea-video"
+  },
+  {
+   "nome": "andrej-karpathy-skills (multica-ai)",
+   "mencoes": 4,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "CLAUDE.md com 4 princípios; sem licença no repo conferido.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/multica-ai/andrej-karpathy-skills"
+  },
+  {
+   "nome": "claude-code-best-practice (shanraisshan)",
+   "mencoes": 4,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Boas práticas do Claude Code; MIT; voltou a subir.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+   "nome": "replica-skill",
+   "mencoes": 4,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Clone/design",
+   "o_que_faz": "Clona app em 11 passos; risco de direito autoral.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Task Master",
+   "mencoes": 3,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Gerenciador de tarefas de IA, só listões.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "100x Engineer Skill (DeadInternetStudios)",
+   "mencoes": 3,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Planeja, constrói, testa e revisa; voltou a subir.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "BMAD Method",
+   "mencoes": 3,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Agentes para projeto grande, só listões.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Spec Kit (github/spec-kit)",
+   "mencoes": 2,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Spec-driven development oficial do GitHub; MIT.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/github/spec-kit"
+  },
+  {
+   "nome": "Vox Explainer Skill",
+   "mencoes": 2,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Explainer estilo Vox via Atlas Cloud API; dono citado 404.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Graphiti",
+   "mencoes": 2,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Memória de agente",
+   "o_que_faz": "Memória para agentes, só listões.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "academic-writing-skills (WenyuChiou)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Estudo/faculdade",
+   "o_que_faz": "Escrita acadêmica sem citação inventada; MIT. Instalada (academic_writing).",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/WenyuChiou/academic-writing-skills"
+  },
+  {
+   "nome": "hire-your-mck (brianlee0113)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Trabalho/decks",
+   "o_que_faz": "Deck editável com fonte por número; MIT.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/brianlee0113/hire-your-mck"
+  },
+  {
+   "nome": "diagram-design (cathrynlavery)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Design/diagramas",
+   "o_que_faz": "54 diagramas editoriais HTML+SVG; MIT, dono identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+   "nome": "Apple Design skill (Emil Kowalski)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Design/motion",
+   "o_que_faz": "Design das talks da Apple; já instalada (emil_design_motion).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/emilkowalski/skills"
+  },
+  {
+   "nome": "ThreeUI",
+   "mencoes": 1,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Design/3D",
+   "o_que_faz": "Efeitos 3D com código para site.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "teardown (elvaroofficial citado)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Design/explainer",
+   "o_que_faz": "Simulador desmontável em HTML; repo citado 404.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Claude Night Factory",
+   "mencoes": 1,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Vídeo/hype",
+   "o_que_faz": "Promete 50 reels dormindo, sem repo; hype.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "explainroo / onetake",
+   "mencoes": 1,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Skills de vídeo sem dono no post.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "stickman-video-director (kaomei citado)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (08h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Roteiro vira stickman animado; repo citado 404.",
+   "veredito": "Talvez",
+   "status": "só no radar",
    "link_original": "repositório não identificado no post"
   }
  ]
