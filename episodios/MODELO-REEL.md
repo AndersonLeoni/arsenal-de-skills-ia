@@ -28,12 +28,17 @@ Adaptamos só a estrutura — arte, texto e identidade são nossos.
 - **Narração:** pt-BR contínua e natural, uma tomada só, ritmo de
   listão numerado, legendas queimadas sincronizadas por frase.
 - **Fechamento:** grade com os 10, CTA de salvar + comentar
-  **SKILLS** para receber o guia em PDF na DM (ManyChat grátis,
+  **REPO** para receber o guia em PDF na DM (ManyChat grátis,
   automação migra de publicação em publicação) e pergunta final.
+  Palavra-chave mudou de SKILLS para REPO a partir do episódio 2
+  (decisão do Anderson em 2026-12-15: a pronúncia de "skills" saía
+  errada na narração; "repo" sai natural em pt-BR, "répo"). O
+  episódio 1, já publicado, permanece SKILLS. Quando o ep. 2 entrar
+  no ar, a automação ManyChat migra com gatilho REPO/repo.
 - **Visual:** escuro/verde-água, grade e glow em movimento, barra de
   progresso no topo, selo de status visível ("em avaliação • ainda
   não testados" quando aplicável). Nada de slideshow parado: cards
-  deslizam, Crimson flutua e muda de posição por cena, botão SKILLS
+  deslizam, Crimson flutua e muda de posição por cena, botão REPO
   pulsa no CTA.
 
 ## Regras de honestidade
@@ -48,7 +53,7 @@ Adaptamos só a estrutura — arte, texto e identidade são nossos.
 
 ## Tática de formatos
 
-- Reel do Crimson a cada 3 dias: descoberta e funil SKILLS.
+- Reel do Crimson a cada 3 dias: descoberta e funil REPO (ep. 1 foi SKILLS).
 - Carrossel semanal de profundidade (série Relembrar de livros).
 - Post único como prova humana de treino/vida.
 
@@ -73,8 +78,9 @@ fechamento) por episódio. Depois disso, usar a melhor tomada já gerada e
 remontar — nunca ficar regenerando em busca da tomada perfeita. Anderson
 cobrou isso no episódio 1 ("primeiro" saía "primeuro" numa tomada e certo
 na anterior; a tomada aprovada tinha só o "s-kills" como senão menor).
-Pronúncia a vigiar nas falas geradas: "primeiro" e "SKILLS" como palavra
-única. Se um trecho aprovado já existe, reaproveitar o arquivo em vez de
+Pronúncia a vigiar nas falas geradas: "primeiro". A palavra-chave
+SKILLS foi aposentada no ep. 2 justamente pela pronúncia (ver
+Fechamento); na narração, escrever "répo" para forçar a leitura certa. Se um trecho aprovado já existe, reaproveitar o arquivo em vez de
 gerar de novo.
 
 ## Calendário de constância (definido pelo Anderson em 2026-12-13)

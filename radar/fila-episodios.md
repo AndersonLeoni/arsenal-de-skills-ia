@@ -52,23 +52,27 @@ Os 10 desta edição são os destaques do guia em PDF.
 | 9 | Matt Pocock Skills | Programação | em avaliação |
 | 10 | last30days-skill | Pesquisa | em avaliação |
 
-## Episódio 2 — sexta 18/12/2026 · pendente
+## Episódio 2 — sexta 18/12/2026 · produzido antecipado, aguardando aprovação
 
-Os 5 restantes em avaliação + 5 talvez de maior menção, com variedade
-de categoria.
+Refeito em 14/12/2026 a pedido do Anderson: as 10 mais faladas dos
+boletins do radar (menções contadas, inflação de listão descontada),
+sem repetir o episódio 1. Vídeo, PDF e legenda em
+`~/workspace/instagram/ep02-crimson/` (ep02-final.mp4, 69,8s).
+Ghost Editor, Emil Kowalski's skills, addyosmani/agent-skills,
+Cloudflare security-audit-skill e Diagram Design voltam pra reserva.
 
-| # | Item | Categoria | Status |
-|---|------|-----------|--------|
-| 1 | Superpowers | Fluxo de engenharia | em avaliação |
-| 2 | Ghost Editor | Vídeo falado | em avaliação |
-| 3 | Emil Kowalski's skills | Design/motion | em avaliação |
-| 4 | addyosmani/agent-skills | Fluxo de engenharia | em avaliação |
-| 5 | Cloudflare security-audit-skill | Segurança | em avaliação |
-| 6 | github/github-mcp-server | MCP/GitHub | só no radar |
-| 7 | AI Design Skills | Design | só no radar |
-| 8 | Whisper | Áudio/transcrição | só no radar |
-| 9 | yt-dlp | Vídeo/download | só no radar |
-| 10 | Diagram Design | Design/diagramas | só no radar |
+| # | Item | Categoria | Status | Menções |
+|---|------|-----------|--------|---------|
+| 1 | instagram-agent-skill | Conteúdo | instalado | 29 (13/12 12h) + 11 (14/12 22h) |
+| 2 | marketingskills | Conteúdo | instalado | 16 (recorte 11–14/12) |
+| 3 | HyperFrames | Vídeo por código | instalado | 9 (baseline) |
+| 4 | FFmpeg Skill | Vídeo por código | instalado | 7 (baseline) |
+| 5 | yt-dlp | Captura/transcrição | só no radar | 7 (baseline, parte listões) |
+| 6 | Whisper | Captura/transcrição | só no radar | 8 (baseline) |
+| 7 | AI Design Skills | Design | só no radar | 9 (12/12 22h) |
+| 8 | Frontend Slides | Design | só no radar | 7 (13/12 12h, maioria listões) |
+| 9 | github/github-mcp-server | Agente trabalhando | só no radar | 20 (12/12 22h, muitas genéricas) |
+| 10 | Superpowers | Agente trabalhando | em avaliação | 9 (baseline) |
 
 ## Episódio 3 — segunda 21/12/2026 · pendente (novidades de 13/12)
 
