@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18",
+ "atualizado_em": "2026-12-19",
  "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
  "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
  "itens": [
@@ -3903,6 +3903,226 @@
    "veredito": "Talvez",
    "status": "só no radar",
    "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "google-gemini/gemini-skills — Gemini Skills",
+   "mencoes": 7,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Seis skills oficiais da API Gemini (dev, CLI, embeddings/RAG, Live, vídeo Omni Flash, Genie) para o agente não gerar código com modelo/SDK velho; Apache-2.0 conferida, uso da API exige chave própria. Instalada como skill operacional (gemini_skills); upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/google-gemini/gemini-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "awesome-gamedev-agent-skills (voltou a subir)",
+   "mencoes": 5,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Games",
+   "o_que_faz": "79-82 skills de gamedev para 12 engines; voltou a subir (5 menções, posts dedicados em 18-19/12). Fora dos projetos atuais.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "affaan-m/ECC — Everything Claude Code (voltou a subir)",
+   "mencoes": 4,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Skills (pacote)",
+   "o_que_faz": "Pacotão de 72 agentes e 300+ skills; voltou a subir (4 menções, post forte em 19/12). Duplica o arsenal e pesa o contexto; só cherry-pick.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/affaan-m/ECC",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Marketing Psychology (coreyhaines31/marketingskills)",
+   "mencoes": 3,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Marketing",
+   "o_que_faz": "50+ modelos mentais de psicologia de marketing; é parte do marketingskills já instalado (marketing_skills).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/coreyhaines31/marketingskills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Paid Ads / Claude Ads",
+   "mencoes": 3,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Marketing/ads",
+   "o_que_faz": "Auditoria de mídia paga em 12 plataformas; voltou em listões de marketing. Sem mídia paga ativa hoje; duplica marketing_skills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Conector de Instagram com 150+ ferramentas (fluxo)",
+   "mencoes": 3,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Instagram/automação",
+   "o_que_faz": "Série de vídeos prometendo 50 reels automáticos via conector; repositório não identificado no post, cara de hype/curso. Nada publica sem aprovação dele.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Teach (/teach)",
+   "mencoes": 2,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Estudo/faculdade",
+   "o_que_faz": "Lição interativa em 4 partes com exemplos e quiz a partir de um tema; repositório não identificado no post. Duplica socratic_tutor/academic_writing.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "OpenAEO (wespreajam/openaeo citado, voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "SEO/AEO",
+   "o_que_faz": "Auditoria de AEO (marca citada por respostas de IA); voltou a subir (2 menções), repo citado retornou 404 em conferência anterior. Duplica open_seo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-marketing (thatrebeccarae / dgtldept)",
+   "mencoes": 2,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Marketing",
+   "o_que_faz": "Pack de marketing com vídeo Remotion; duplica marketing_skills/contentskills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/thatrebeccarae/claude-marketing",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Marketing Engineering (irinabut12-oss/marketing-skills)",
+   "mencoes": 2,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Marketing/ads",
+   "o_que_faz": "49 skills de ads/SEO para Google Ads e Meta Ads; duplica marketing_skills e não há mídia paga ativa.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/irinabut12-oss/marketing-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "TencentDB Agent Memory (TencentCloud, voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Memória de agente",
+   "o_que_faz": "Memória longa local em 4 camadas para agentes; MIT segundo o post, voltou a subir. Duplica a memória atual do Muse; infra pesada.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Cinetic Studio (Leonxlnx/cinetic)",
+   "mencoes": 2,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Direção de filme curto de lançamento/demo pelo agente: roteiro, animação em código, corte na música e QA do export; MIT conferida, sons do catálogo com licença própria. Instalada como skill operacional (cinetic_studio); upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/Leonxlnx/cinetic",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "trader-skill",
+   "mencoes": 1,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Trading",
+   "o_que_faz": "11 skills de day trading automatizado; fora do jogo e risco financeiro.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "lead-finder (maverickmaltin/lead-finder)",
+   "mencoes": 1,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Renda extra",
+   "o_que_faz": "Acha pessoas pedindo ajuda com IA nas redes e rascunha outreach; licença não confirmada na conferência e abordagem fria tem risco de spam. Não instalado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/maverickmaltin/lead-finder",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Skill finder de 1 milhão de skills (fluxo)",
+   "mencoes": 1,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Skill que busca num diretório gigante e baixa skills para a tarefa; repositório não identificado no post. Instalar sem vetting é risco; duplica claude_code_templates/skillspector.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "job-search-skill (pedrambuilds/job-search-skill)",
+   "mencoes": 1,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Carreira",
+   "o_que_faz": "15 skills de busca de emprego com candidatura automática; ele não está procurando emprego e auto-aplicar tem risco.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/pedrambuilds/job-search-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "MengTo/Skills",
+   "mencoes": 1,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Design/3D",
+   "o_que_faz": "200+ skills de design, 3D, ilustração, games e vídeo do Meng To; MIT conferida. Duplica hallmark/ui_ux_pro_max/threejs_skills; cherry-pick futuro.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/MengTo/Skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "video-edit-skill (tenfoldmarc/video-edit-skill)",
+   "mencoes": 1,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Vídeo falado",
+   "o_que_faz": "Clipes de celular viram reel: melhor take, corta silêncio, legenda e motion; sem arquivo de licença no repo conferido — fora da instalação automática. Duplica video_edit_skill/herk_edit_kit.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/tenfoldmarc/video-edit-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Mirabase (mirabase/mirabase)",
+   "mencoes": 1,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Memória/contexto",
+   "o_que_faz": "Sistema de contexto open-source: arquivos versionados, busca e memória longa com compilador de contexto citado; Apache-2.0 conferida. Infra pesada, duplica a memória atual.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/mirabase/mirabase",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "explainer-video (doorlessai/explainer-video)",
+   "mencoes": 1,
+   "radar": "2026-12-19 (08h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Explainer animado 100% em código com 132 estilos Three.js/Canvas, voz e legenda, sem API paga de vídeo; MIT conferida, assets CC BY exigem crédito. Instalada como skill operacional (explainer_video_doorless); upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/doorlessai/explainer-video",
    "motivo_descarte": null
   }
  ]
