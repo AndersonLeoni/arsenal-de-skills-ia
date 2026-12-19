@@ -3728,6 +3728,182 @@
    "veredito": "Talvez",
    "status": "só no radar",
    "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "claude-video (bradautomates/claude-video)",
+   "mencoes": 6,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Vídeo/conteúdo",
+   "o_que_faz": "Claude assiste vídeo (frames+transcrição) e vira skill/roteiro; voltou a subir (6 menções).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/bradautomates/claude-video",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "PixelFX (patch-gg/pixelfx)",
+   "mencoes": 4,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Vídeo/design",
+   "o_que_faz": "244 efeitos pixel art em código + skill de criar novos; MIT conferido, dono identificado nesta varredura (voltou a subir, 4 menções). Instalada como skill operacional (pixelfx_effects); upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/patch-gg/pixelfx",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "youtube-agent-skill — variantes pedrambuilds/maverickmaltin",
+   "mencoes": 3,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Vídeo/conteúdo",
+   "o_que_faz": "Variantes do youtube-agent-skill com posts de engajamento altíssimo em 18/12; a versão Jakeschincariol já foi instalada às 12h — não duplicar.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "GSAP Skills (greensock/gsap-skills)",
+   "mencoes": 3,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Design/motion",
+   "o_que_faz": "Skills oficiais de GSAP (timelines, ScrollTrigger, performance); MIT conferido. A skill gsap já está instalada.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/greensock/gsap-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Three.js Skills (CloudAI-X/threejs-skills)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Design/3D",
+   "o_que_faz": "13 skills de Three.js r186 sem API velha (cena, luz, loaders, shaders, performance, R3F); MIT conferido, post dedicado em 18/12. Instalada como skill operacional (threejs_skills); upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/CloudAI-X/threejs-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "101% of Astra 6.3 (51bodila/101-percent-of-astra-6.3)",
+   "mencoes": 2,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Código/agentes",
+   "o_que_faz": "Pack de setup do Codex/Astra com AGENTS.md completo; MIT conferido, 2 posts em 18/12. Duplica grill_me/templates e é setup de outro agente.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/51bodila/101-percent-of-astra-6.3",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "huashu-motion",
+   "mencoes": 2,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Motion graphics estilo Vox/Kurzgesagt com 50+ receitas segundo o post; voltou a subir. Duplica huashu_art_motion já instalada.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "reanimate (NiazMorshed2007/reanimate)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Engenharia reversa de animação frame a frame; MIT conferido, dono identificado nesta varredura. Já instalada (reanimate).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/NiazMorshed2007/reanimate",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "GeorgeVideoAgent — editor de vídeo em 7 etapas",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Vídeo/conteúdo",
+   "o_que_faz": "Edição como código com 1 skill por etapa (brief, rough cut, música, legenda, cor) e estilos reutilizáveis da série; repo não identificado no post. Duplica herk_edit_kit/video_edit_skill.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Motion Design Skill (LottieFiles/motion-design-skill)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Design/motion",
+   "o_que_faz": "Princípios de motion (timing, easing, coreografia) para agentes; MIT conferido. Duplica motion_design/emil_design_motion.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/LottieFiles/motion-design-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Genjutsu (AThevon/genjutsu)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Design/motion",
+   "o_que_faz": "Design system + motion anti-slop para web/mobile; licença 'Other'/NOASSERTION na API — fora da instalação automática. Duplica hallmark/unslop.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/AThevon/genjutsu",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Dembrandt Skills (dembrandt/dembrandt-skills)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Design/apps",
+   "o_que_faz": "45 capacidades de UX/design system para agentes; MIT conferido. Duplica hallmark/ui_ux_pro_max/web_quality_skills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/dembrandt/dembrandt-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Goose Skills (gooseworks-ai/goose-skills)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Marketing/renda extra",
+   "o_que_faz": "Growth/GTM: ads, social, conteúdo, lead gen e scraping com data APIs; MIT conferido, parte pode exigir API key. Duplica marketing_skills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/gooseworks-ai/goose-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "eCommerce Skills (nexscope-ai/eCommerce-Skills)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Renda extra",
+   "o_que_faz": "Pesquisa de produto, marketing e analytics para vendedores (Amazon/Shopify/Etsy/TikTok Shop); MIT conferido. Sem loja ativa hoje.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/nexscope-ai/eCommerce-Skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "ArchiSkills (ayoubmep/archiskills)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "CAD/arquitetura",
+   "o_que_faz": "Ranking e instalação automática de skills para apps CAD (Revit, AutoCAD, Blender); MIT conferido, repo bem novo. Fora dos projetos atuais.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/ayoubmep/archiskills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Vox Explainer Skill (cka2000 citado)",
+   "mencoes": 1,
+   "radar": "2026-12-18 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Explainer estilo Vox; dono citado nesta varredura retornou 404 na conferência e posts anteriores citavam API paga.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
   }
  ]
 }
