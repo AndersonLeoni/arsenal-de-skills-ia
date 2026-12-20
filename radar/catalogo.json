@@ -4324,6 +4324,216 @@
       "veredito": "Não faz sentido",
       "status": "descartado",
       "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "mattpocock/skills (voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Programação",
+      "o_que_faz": "Skills de engenharia do Matt Pocock; grill-me já instalado.",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/mattpocock/skills"
+    },
+    {
+      "nome": "Ponytail (DietrichGebert/ponytail, voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Programação",
+      "o_que_faz": "Só o código necessário, apagar o resto; MIT. Instalada (ponytail_lazy).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "nome": "openai/plugins (voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Código/agentes",
+      "o_que_faz": "Bundles oficiais de plugins do Codex; sem licença única.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/openai/plugins"
+    },
+    {
+      "nome": "Lemo-Opuscar (voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Vídeo",
+      "o_que_faz": "99 estilos de filme em código; maioria listão.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Agent-Skills-for-Context-Engineering (voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Contexto",
+      "o_que_faz": "Engenharia de contexto para agentes; duplica memória atual.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+    },
+    {
+      "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Skills (catálogo)",
+      "o_que_faz": "Biblioteca de 3.800+ skills; duplica claude_code_templates.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "nome": "affaan-m/ECC (voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Skills (pacote)",
+      "o_que_faz": "Pacotão que duplica o arsenal.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "nome": "stop-slop (voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Texto",
+      "o_que_faz": "Remove clichê de IA; duplica humanizer/unslop.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/hardikpandya/stop-slop"
+    },
+    {
+      "nome": "stitch-skills (voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "Prompt vira telas/React via Stitch; duplica design stack.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "nome": "awesome-gamedev-agent-skills (voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Games",
+      "o_que_faz": "Skills de gamedev; fora dos projetos.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "remotion-dev/skills",
+      "mencoes": 4,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Vídeo",
+      "o_que_faz": "Skills oficiais do Remotion; sem licença no repo; remotion já instalado.",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/remotion-dev/skills"
+    },
+    {
+      "nome": "Astryx (voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Design",
+      "o_que_faz": "Design system da Meta em listões; repo não identificado.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "OpenMotion (nexu-io/openmotion, voltou a subir)",
+      "mencoes": 3,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Vídeo/motion",
+      "o_que_faz": "Referência vira motion editável; Apache-2.0; pesado, duplica hyperframes/remotion.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/nexu-io/openmotion"
+    },
+    {
+      "nome": "wondelai/skills",
+      "mencoes": 1,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Livros/negócios/design",
+      "o_que_faz": "67 skills de frameworks de livros; MIT; cherry-pick futuro.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/wondelai/skills"
+    },
+    {
+      "nome": "Antialgorithm (mankidev/antialgorithm)",
+      "mencoes": 1,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Design/criativo",
+      "o_que_faz": "Foge da escolha criativa média; MIT. Instalada (antialgorithm).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/mankidev/antialgorithm"
+    },
+    {
+      "nome": "vercel-labs/agent-skills",
+      "mencoes": 1,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "Skills oficiais Vercel; sem licença no repo.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "nome": "OmniGet (tonhowtf/omniget)",
+      "mencoes": 1,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Download/MCP",
+      "o_que_faz": "Downloader+MCP com contas logadas; GPL-3.0.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "https://github.com/tonhowtf/omniget"
+    },
+    {
+      "nome": "editonny (soumatheusgomes/editonny)",
+      "mencoes": 1,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Vídeo falado",
+      "o_que_faz": "Limpeza local de talking-head com aprovação; MIT. Instalada (editonny).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/soumatheusgomes/editonny"
+    },
+    {
+      "nome": "Mergestorm",
+      "mencoes": 1,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Código/MCP",
+      "o_que_faz": "MCP de avisos de PR; repo não identificado no post.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "FreeLLMAPI (tashfeenahmed/freellmapi)",
+      "mencoes": 1,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Tokens/API",
+      "o_que_faz": "Agrega free tiers de 87 provedores; risco de termos.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "https://github.com/tashfeenahmed/freellmapi"
+    },
+    {
+      "nome": "Hypit (hypit-ai/hypit)",
+      "mencoes": 1,
+      "radar": "2026-12-19 (22h)",
+      "categoria": "Vídeo",
+      "o_que_faz": "Clona vídeo viral com face-swap; NOASSERTION.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "https://github.com/hypit-ai/hypit"
     }
   ]
 }
