@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19",
+  "atualizado_em": "2026-12-20",
   "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
   "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
   "itens": [
@@ -4974,6 +4974,226 @@
       "status": "só no radar",
       "link_original": "repositório não identificado no post",
       "motivo_descarte": "Duplica claude_video_watch/chatterbox_tts/earshot."
+    },
+    {
+      "nome": "Marketing Skills (coreyhaines31/marketingskills, voltou a subir)",
+      "mencoes": 28,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Marketing",
+      "o_que_faz": "Skills de CRO/copy/SEO/landing page; voltou a subir (28 menções, 3 posts na noite de 20/12). Já instalado (marketing_skills).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/coreyhaines31/marketingskills",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Impeccable (pbakaus/impeccable, voltou a subir)",
+      "mencoes": 12,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "Vocabulário de design anti-slop com checagens de qualidade; voltou a subir (12 menções). Duplica hallmark/frontend_design/ui_ux_pro_max.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/pbakaus/impeccable",
+      "motivo_descarte": "Duplica hallmark/frontend_design/ui_ux_pro_max."
+    },
+    {
+      "nome": "last30days-skill (mvanhorn/last30days-skill, voltou a subir)",
+      "mencoes": 8,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Pesquisa",
+      "o_que_faz": "Pesquisa e resume o que foi falado nos últimos 30 dias; voltou a subir (8 menções). Duplica a pesquisa atual; parte pode exigir chave.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/mvanhorn/last30days-skill",
+      "motivo_descarte": "Duplica a pesquisa atual; parte pode exigir chave."
+    },
+    {
+      "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Skills (catálogo)",
+      "o_que_faz": "Biblioteca de 3.873+ skills; voltou a subir (7 menções, trending 19-20/12). Duplica claude_code_templates; só cherry-pick.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/sickn33/agentic-awesome-skills",
+      "motivo_descarte": "Duplica claude_code_templates; só cherry-pick."
+    },
+    {
+      "nome": "Ponytail (DietrichGebert/ponytail, voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Programação",
+      "o_que_faz": "Agente reusa o que existe e escreve menos código; voltou a subir (7 menções). Já instalado (ponytail_lazy).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/DietrichGebert/ponytail",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Three.js Skills (CloudAI-X/threejs-skills, voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Design/3D",
+      "o_que_faz": "13 skills de Three.js r186 sem API velha; voltou a subir (6 menções). Já instalado (threejs_skills).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/CloudAI-X/threejs-skills",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "GitHub MCP Server oficial (github/github-mcp-server, voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "MCP",
+      "o_que_faz": "MCP oficial para ler repos/issues/PRs sem clonar; voltou a subir (5 menções). Infra com token, duplica o acesso atual.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/github/github-mcp-server",
+      "motivo_descarte": "Infra com token, duplica o acesso atual."
+    },
+    {
+      "nome": "Starwish (plataforma de contratar agente)",
+      "mencoes": 3,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Marketing/hype",
+      "o_que_faz": "Plataforma externa empurrada nos posts de Marketing Skills da noite de 20/12; repositório não identificado no post. Funil/hype.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": "Funil/hype."
+    },
+    {
+      "nome": "Graphify (voltou a subir)",
+      "mencoes": 2,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Código/contexto",
+      "o_que_faz": "Grafo consultável local do código/docs; voltou a subir (2 menções), dono não identificado nos posts (conferência sugere Graphify-Labs/graphify, Apache-2.0). Duplica codebase-memory-mcp/archify.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": "Duplica codebase-memory-mcp/archify."
+    },
+    {
+      "nome": "100x Engineer Skill (DeadInternetStudios/100x-engineer-skill, voltou a subir)",
+      "mencoes": 2,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Programação",
+      "o_que_faz": "Verificação formal em blocos, screenshots, ledger e relatório com evidências; MIT conferida, rodada normal leva horas (custo de token). Duplica addy_agent_skills/grill_me.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "motivo_descarte": "Duplica addy_agent_skills/grill_me."
+    },
+    {
+      "nome": "Uizze (uizze/uizze)",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "Skills de design com referência de app real (ui-design, anti-ui-slop, image-to-ui); MIT/Apache-2.0 conferidas, skills sem conta, MCP pago não conectado. Instalada como skill operacional (uizze_design); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/uizze/uizze",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "ThinkUI",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "Telas reais de produto via MCP para agente não gerar UI genérica; repositório não identificado no post, conferência sugere Dionisselami/thinkui sem licença. Duplica uizze_design.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": "Duplica uizze_design."
+    },
+    {
+      "nome": "ICM Architect (RinDig/icm-architect)",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Agentes/fluxo",
+      "o_que_faz": "Workspace de pastas numeradas + markdown de estado que agente sem memória opera (walk test); MIT conferida, Codex/Muse, sem API key. Instalada como skill operacional (icm_architect); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/RinDig/icm-architect",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "SEO Machine (TheCraigHewitt/seomachine)",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Marketing/SEO",
+      "o_que_faz": "Workspace de blog longo otimizado para SEO; MIT conferida, exige DataForSEO pago para dados reais. Duplica marketing_skills/open_seo.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/TheCraigHewitt/seomachine",
+      "motivo_descarte": "Duplica marketing_skills/open_seo."
+    },
+    {
+      "nome": "Nanolize / Codegraph (listão Real Engineer Mode)",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Código/contexto",
+      "o_que_faz": "Economia de token e mapa local de código; só listão, repositórios não identificados no post e homônimos na conferência. Duplica Graphify/codebase-memory-mcp.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": "Duplica Graphify/codebase-memory-mcp."
+    },
+    {
+      "nome": "Octocode / idosal/git-mcp / adhikasp/mcp-git-ingest (listão MCP GitHub)",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "MCP",
+      "o_que_faz": "MCPs para ler/analisar repo e virar contexto consultável; git-mcp Apache-2.0 e mcp-git-ingest MIT conferidos, Octocode sem dono no post. Duplica Context7/skill_seekers.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/idosal/git-mcp",
+      "motivo_descarte": "Duplica Context7/skill_seekers."
+    },
+    {
+      "nome": "replica-skill (Jakeschincariol/replica-skill, voltou a subir)",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Apps/renda extra",
+      "o_que_faz": "Mapeia e reconstrói app existente com testes botão a botão; MIT conferida. Limite de cópia/marca; só app próprio/referência genérica.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/Jakeschincariol/replica-skill",
+      "motivo_descarte": "Limite de cópia/marca; só app próprio/referência genérica."
+    },
+    {
+      "nome": "contentskills (Blotato, voltou a subir)",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Conteúdo",
+      "o_que_faz": "Skills de conteúdo gratuitas da Blotato; voltou a subir na noite de 20/12. Já instalado (contentskills).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Cinematic Skill (Moh4696/cinematic-skill, voltou a subir)",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Vídeo",
+      "o_que_faz": "Documentário faceless por prompt com aprovação por etapa; voltou a subir. Já instalado (cinematic_skill).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/Moh4696/cinematic-skill",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Illyism/seo-skills (voltou a subir)",
+      "mencoes": 1,
+      "radar": "2026-12-20 (22h)",
+      "categoria": "Marketing/SEO",
+      "o_que_faz": "32 skills de SEO/AEO (SEO Roast, comparação honesta); voltou a subir, parte exige chave paga. Duplica marketing_skills/open_seo.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/Illyism/seo-skills",
+      "motivo_descarte": "Duplica marketing_skills/open_seo."
     }
   ]
 }
