@@ -5394,6 +5394,176 @@
       "veredito": "Vale instalar",
       "status": "instalado",
       "link_original": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "nome": "instagram-agent-skill (voltou a subir)",
+      "mencoes": 30,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Instagram",
+      "o_que_faz": "13 skills que rodam uma conta de Instagram (reel, legenda, calendário, auditoria); voltou a subir (30 menções, vários posts em 21/12). Já instalado (instagram_agent_skill).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Claude Code Best Practice (shanraisshan/claude-code-best-practice, voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Programação/fluxo",
+      "o_que_faz": "Guia comunitário de fluxo de agente (plano, contexto, skills/hooks); MIT conferida, não é da Anthropic. Instalada como skill operacional (claude_code_best_practice); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "nome": "Repos Anthropic: Claude Code Playground / Launch Your Agent / Claude Quickstarts",
+      "mencoes": 3,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Agentes/programação",
+      "o_que_faz": "Listão de repos oficiais para montar agente (setup, entrevista→v0, projetos prontos); parte exige API key/uso pago segundo o post. Repositórios exatos não identificados no post.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "agency-agents (msitarzewski/agency-agents, voltou a subir)",
+      "mencoes": 3,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Agentes",
+      "o_que_faz": "Centenas de personas especialistas (marketing, design, código); MIT conferida. Duplica stack atual; só cherry-pick pontual, não instalar inteiro.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/msitarzewski/agency-agents"
+    },
+    {
+      "nome": "Hindsight (voltou a subir)",
+      "mencoes": 2,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Memória",
+      "o_que_faz": "Memória de agente que aprende com o uso; voltou a subir (2 menções, listão). Duplica a memória atual e pede infra própria.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "AgentRank (voltou a subir)",
+      "mencoes": 2,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Marketing/negócios",
+      "o_que_faz": "400+ skills de negócio em bundles; voltou a subir (2 menções). Dono não identificado no post; duplica marketing_skills.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Awwwards Effects (Usman-Badar/awwwards-effects-skill)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Design/web",
+      "o_que_faz": "285 efeitos web estilo Awwwards (GSAP/Three.js/WebGL) como skill; licença não confirmada (notas/frames de obras da comunidade/Codrops) — não instalado.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/Usman-Badar/awwwards-effects-skill"
+    },
+    {
+      "nome": "LinkedIn skill do @charlesgastaud (/li-*)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Conteúdo/LinkedIn",
+      "o_que_faz": "11 competências de LinkedIn com humanizer e nota; MIT segundo o post, repositório não identificado no post. Duplica humanizer/marketing_skills.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Remocn (Remocn/remocn, voltou e dono identificado)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Vídeo/motion",
+      "o_que_faz": "Componentes Remotion prontos (transições, fundos, cenas) e regras de craft; MIT conferida, Remotion mantém licença própria. Instalada como skill operacional (remocn_remotion); MCP hospedado não conectado, upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/Remocn/remocn"
+    },
+    {
+      "nome": "claude-website-rebuilder",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Sites/renda extra",
+      "o_que_faz": "Reconstrói site antigo em 4 páginas com dados/fotos reais e antes/depois; repositório não identificado no post (guia por comentário). Útil para renda extra com site local, com permissão do dono.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Agent Room",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Agentes/MCP",
+      "o_que_faz": "MCP hospedado para Claude Code e Codex revisarem o trabalho um do outro; plano grátis segundo o post, sem repositório identificado. Serviço externo com código/diff — não conectar sem decisão.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Fluxo Suno + Krea via MCP",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Conteúdo/áudio-imagem",
+      "o_que_faz": "Agente abre Suno (música) e Krea (imagem/vídeo) por MCP; gerações custam créditos dos serviços. Repositório não identificado no post.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Skill de headline/copy (@skilldropp.ai, Day 03)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Conteúdo/copy",
+      "o_que_faz": "Reescreve headline vaga em benefício concreto; repositório não identificado no post (entrega por comentário). Duplica marketing_skills/humanizer.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "OpenHiggsfield AI",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Vídeo/imagem",
+      "o_que_faz": "Alternativa open-source ao Higgsfield para imagem/vídeo, só em listão; repositório não identificado no post.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "OpenWhispr",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Áudio/transcrição",
+      "o_que_faz": "Ditado local voz→texto, só em listão; repositório não identificado no post. Duplica Whisper local já usado.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Adobe_Premiere_Pro_MCP",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Vídeo/MCP",
+      "o_que_faz": "MCP de terceiros para agente editar no Premiere Pro (CEP bridge); dono não identificado no post. Fora do fluxo atual (sem Premiere no pipeline).",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Vertex MCP Tools",
+      "mencoes": 1,
+      "radar": "2026-12-21 (12h)",
+      "categoria": "Agentes/MCP",
+      "o_que_faz": "Produto de conectar agente a GitHub/Slack/Drive/Notion com aprovação; repositório não identificado no post, cara de anúncio.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "repositório não identificado no post"
     }
   ]
 }
