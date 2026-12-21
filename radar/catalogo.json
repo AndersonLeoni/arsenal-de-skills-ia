@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20",
+  "atualizado_em": "2026-12-21",
   "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
   "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
   "itens": [
@@ -5194,6 +5194,206 @@
       "status": "só no radar",
       "link_original": "https://github.com/Illyism/seo-skills",
       "motivo_descarte": "Duplica marketing_skills/open_seo."
+    },
+    {
+      "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+      "mencoes": 14,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Skills (catálogo)",
+      "o_que_faz": "Biblioteca de 3.800+ skills; voltou a subir, trending 19-21/12. Só cherry-pick.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "nome": "ECC (affaan-m/ECC, voltou a subir)",
+      "mencoes": 8,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Skills (pacote)",
+      "o_que_faz": "Sistema completo de agentes/skills/hooks/MCP; voltou a subir. Pacote inteiro duplica a stack.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "nome": "Context7 (voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Docs/MCP",
+      "o_que_faz": "Docs atualizadas via MCP; voltou a subir, maioria listão.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": null
+    },
+    {
+      "nome": "last30days-skill (voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Pesquisa",
+      "o_que_faz": "Pesquisa últimos 30 dias; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "nome": "OpenCode (anomalyco/opencode, voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Agentes",
+      "o_que_faz": "Agente de código open-source no terminal; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/anomalyco/opencode"
+    },
+    {
+      "nome": "Orca (stablyai/orca, voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Agentes",
+      "o_que_faz": "IDE para equipes de agentes em paralelo; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/stablyai/orca"
+    },
+    {
+      "nome": "claude-mem (voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Memória",
+      "o_que_faz": "Memória entre sessões; voltou a subir, só listões.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": null
+    },
+    {
+      "nome": "gstack (garrytan/gstack, voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Programação",
+      "o_que_faz": "Fluxo de engenharia para agentes; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/garrytan/gstack"
+    },
+    {
+      "nome": "Graphify (voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Código/contexto",
+      "o_que_faz": "Grafo consultável do código; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/Graphify-Labs/graphify"
+    },
+    {
+      "nome": "CLI-Anything (HKUDS/CLI-Anything, voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Agentes",
+      "o_que_faz": "Gera CLI de programa para agente sem MCP; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "nome": "OpenMotion (nexu-io/openmotion, voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Vídeo/motion",
+      "o_que_faz": "Vídeo de referência vira motion editável com a marca; Apache-2.0; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/nexu-io/openmotion"
+    },
+    {
+      "nome": "Astryx (voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "Design system da Meta; voltou a subir, só listões.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": null
+    },
+    {
+      "nome": "Context Mode (mksglu/context-mode, voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Código/contexto",
+      "o_que_faz": "Saída pesada fora do contexto; Elastic License 2.0 — fora.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "nome": "video-use (browser-use/video-use, voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Vídeo falado",
+      "o_que_faz": "Edita filmagem real pela transcrição; MIT, chave ElevenLabs no upstream (aqui Whisper local). Instalada (video_use).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/browser-use/video-use"
+    },
+    {
+      "nome": "Magnitude (voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Modelos locais",
+      "o_que_faz": "Modelo grande no PC comum; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "nome": "Skill Creator (anthropics/skills, voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Skills (gerador)",
+      "o_que_faz": "Tarefa repetida vira skill; repo sem licença conferida; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/anthropics/skills"
+    },
+    {
+      "nome": "Web Design Guidelines (Vercel, voltou a subir)",
+      "mencoes": 3,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "Auditoria de acessibilidade/UX; repo sem licença conferida; voltou a subir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "nome": "Canvas Design (voltou a subir)",
+      "mencoes": 3,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Design",
+      "o_que_faz": "Capa/poster/PDF de uma frase; já instalado (canvas_design).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/anthropics/skills"
+    },
+    {
+      "nome": "Open Intelligent UI (wzc520pyfm/open-intelligent-ui)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "UI generativa a partir de DESIGN.md, sem catálogo; MIT. Instalada (open_intelligent_ui).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/wzc520pyfm/open-intelligent-ui"
+    },
+    {
+      "nome": "Bob (Bndrwe/bob)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (08h)",
+      "categoria": "3D/vídeo",
+      "o_que_faz": "Motor 3D para agentes num arquivo só; MIT. Instalada (bob_3d_agents).",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/Bndrwe/bob"
     }
   ]
 }
