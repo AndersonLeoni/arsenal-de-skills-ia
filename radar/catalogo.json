@@ -5564,6 +5564,206 @@
       "veredito": "Não faz sentido",
       "status": "descartado",
       "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "instagram-agent-skill (voltou a subir)",
+      "mencoes": 33,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Instagram",
+      "o_que_faz": "13 skills que rodam uma conta de Instagram; voltou a subir (33 menções, posts em 21/12). Já instalado (instagram_agent_skill).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "ECC (affaan-m/ECC, voltou a subir)",
+      "mencoes": 18,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Skills (pacote)",
+      "o_que_faz": "Sistema completo de agentes/skills/hooks/MCP; voltou a subir (18 menções). Pacote inteiro duplica a stack; só cherry-pick.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+      "mencoes": 9,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Skills (catálogo)",
+      "o_que_faz": "Catálogo de 3.800+ skills; voltou a subir (9 menções). Duplica claude_code_templates/find_skills; só cherry-pick com vetting.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "nome": "Ponytail (voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Programação",
+      "o_que_faz": "Agente escreve só o código necessário; voltou a subir (6 menções). Já instalado (ponytail_lazy).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "video-use (browser-use/video-use, voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Vídeo falado",
+      "o_que_faz": "Edita filmagem real pela transcrição; voltou a subir (5 menções). Já instalado (video_use).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/browser-use/video-use"
+    },
+    {
+      "nome": "REA (morluto/rea, voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Programação",
+      "o_que_faz": "Engenharia reversa de app/binário com agente; MIT conferida, voltou a subir (4 menções). Limite de cópia/marca; duplica replica-skill.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/morluto/rea"
+    },
+    {
+      "nome": "Graphify (voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Código/contexto",
+      "o_que_faz": "Mapa/grafo consultável do projeto; voltou a subir (4 menções), dono não identificado nos posts. Duplica archify.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "find-skills (vercel-labs/skills, voltou e dono identificado)",
+      "mencoes": 4,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Skills (descoberta)",
+      "o_que_faz": "CLI npx skills + skills.sh para achar/rodar/instalar skills em Claude Code/Codex/Cursor; MIT conferida, trava de vetting. Instalada como skill operacional (find_skills); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/vercel-labs/skills"
+    },
+    {
+      "nome": "Claude Code Best Practice (shanraisshan, voltou a subir)",
+      "mencoes": 3,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Programação/fluxo",
+      "o_que_faz": "Guia comunitário de fluxo de agente; voltou a subir (3 menções, post forte em 21/12). Já instalado (claude_code_best_practice).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "nome": "last30days-skill (voltou a subir)",
+      "mencoes": 3,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Pesquisa",
+      "o_que_faz": "Pesquisa o que foi falado nos últimos 30 dias; voltou a subir (3 menções). Duplica a pesquisa atual; parte pode exigir chave.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "MengTo/Skills (voltou a subir)",
+      "mencoes": 2,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "Skills de design/3D de landing pages, jogos e filmes reais (DesignCode), Codex/Claude Code/Cursor; MIT conferida, cherry-pick. Instalada como skill operacional (mengto_skills); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/MengTo/Skills"
+    },
+    {
+      "nome": "seed-skill (Jakeschincariol/seed-skill, voltou a subir)",
+      "mencoes": 2,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Negócios",
+      "o_que_faz": "11 skills de captação para startup; voltou a subir (2 menções). Fora dos projetos atuais.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "https://github.com/Jakeschincariol/seed-skill"
+    },
+    {
+      "nome": "reverse-api-engineer / rae",
+      "mencoes": 1,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Automação/scraping",
+      "o_que_faz": "Captura tráfego de site sem API e gera cliente da API interna; repo citado retornou 404 na conferência, scraping fere termos de redes sociais.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "skill-distill (sybil-solutions/skill-distill, voltou a subir)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Skills (gerador)",
+      "o_que_faz": "Destila sessão boa em skill reproduzível por modelo open-weight local, com loop de correção; MIT conferida. Duplica skill_seekers/book_to_skill.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/sybil-solutions/skill-distill"
+    },
+    {
+      "nome": "Soundbox / Mirli (mirli-ai/soundbox)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Áudio/vídeo",
+      "o_que_faz": "SFX, música, TTS e clonagem de voz locais open-weight, MCP de 49 ferramentas; MIT conferida, sem conta/créditos, modelos pesados não baixados. Instalada como skill operacional (soundbox_mirli); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/mirli-ai/soundbox"
+    },
+    {
+      "nome": "agent-governance-toolkit (microsoft/agent-governance-toolkit)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Agentes",
+      "o_que_faz": "Governança de agentes: política em código, zero-trust, sandbox, kill switch, suporte .NET; MIT conferida. Infra pesada para o fluxo atual.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/microsoft/agent-governance-toolkit"
+    },
+    {
+      "nome": "Serena (oraios/serena) + Qwen Code (QwenLM/qwen-code)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Código/agentes",
+      "o_que_faz": "Grafo semântico via MCP (licença NOASSERTION na conferência) e agente de terminal multi-modelo (Apache-2.0 segundo o post); só listão. Duplica Graphify/archify; outro harness.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/oraios/serena"
+    },
+    {
+      "nome": "Fluxo editor de vídeo em 5 passos (@chase.h.ai)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Vídeo/fluxo",
+      "o_que_faz": "HyperFrames+faster-whisper+FFmpeg+Playwright, rough cut por transcrição e storyboard por beats; fluxo sem repositório, ferramentas já instaladas.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Fluxo Muse Friday",
+      "mencoes": 1,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Conteúdo/fluxo",
+      "o_que_faz": "IA lê conta e concorrentes e rascunha os 7 posts da semana para aprovação; fluxo sem repositório, duplica a rotina atual.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
+    },
+    {
+      "nome": "DeskDive + fastsh (listão)",
+      "mencoes": 1,
+      "radar": "2026-12-21 (22h)",
+      "categoria": "Agentes",
+      "o_que_faz": "Captura de tela nativa com MCP e shell persistente rápido no Windows; só listão, repositórios não identificados no post.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post"
     }
   ]
 }
