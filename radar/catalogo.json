@@ -5984,6 +5984,226 @@
    "status": "só no radar",
    "link_original": "repositório não identificado no post",
    "motivo_descarte": null
+  },
+  {
+   "nome": "ECC (affaan-m/ECC, voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Skills (pacote)",
+   "o_que_faz": "Sistema completo de agentes/skills/hooks/MCP; voltou a subir (11 menções). Pacote inteiro duplica a stack; só cherry-pick.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/affaan-m/ECC",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+   "mencoes": 10,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Catálogo de 3.899+ skills; voltou a subir (10 menções, #1 trending em 22/12 segundo posts). Duplica find_skills/claude_code_templates; só cherry-pick com vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/sickn33/agentic-awesome-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-mem (thedotmack/claude-mem, voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Memória",
+   "o_que_faz": "Memória persistente entre sessões; voltou a subir (8 menções). Duplica a memória atual, observador consome token.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/thedotmack/claude-mem",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Lemo-Opuscar (lemomo-ai/lemo-opuscar, voltou a subir)",
+   "mencoes": 7,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "99 estilos de filme em código; voltou a subir (7 menções). Prompts CC BY-NC — fora para monetização.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/lemomo-ai/lemo-opuscar",
+   "motivo_descarte": "99 estilos de filme em código; voltou a subir (7 menções). Prompts CC BY-NC — fora para monetização."
+  },
+  {
+   "nome": "claude-animation-skills (artemnovitckii, voltou a subir)",
+   "mencoes": 5,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Vídeo/animação",
+   "o_que_faz": "Skills visuais /zach-d-films etc.; voltou a subir (5 menções). Família já instalada.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Understand Anything (voltou a subir)",
+   "mencoes": 3,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Código/contexto",
+   "o_que_faz": "Mapa interativo da codebase; voltou a subir (3 menções, só listões). Duplica archify.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Claude Video Effects (Vibha-Ramprakash/claude-video-effects)",
+   "mencoes": 2,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Vídeo falado",
+   "o_que_faz": "56 efeitos atrás da cabeça com face tracking; PolyForm Noncommercial conferida — fora para monetização, ideia reproduzível com stack própria.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/Vibha-Ramprakash/claude-video-effects",
+   "motivo_descarte": "56 efeitos atrás da cabeça com face tracking; PolyForm Noncommercial conferida — fora para monetização, ideia reproduzível com stack própria."
+  },
+  {
+   "nome": "replica-skill (Jakeschincariol/replica-skill, voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Apps/pesquisa",
+   "o_que_faz": "Mapeia app, lê reviews e reconstrói; MIT conferida, voltou a subir (2 menções). Só parte de reviews, com conceito/visual próprios.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Jakeschincariol/replica-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "awesome-gamedev-agent-skills (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Games",
+   "o_que_faz": "79 skills de game dev; voltou a subir (2 menções). Fora do foco atual.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "PPT Master (só listão)",
+   "mencoes": 2,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Slides",
+   "o_que_faz": "Slides pelo agente, listões de 22/12; duplica pptx. Dono não identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "GSD (só listão)",
+   "mencoes": 2,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Programação/fluxo",
+   "o_que_faz": "Framework de fluxo/spec, listões de 22/12; duplica grill_me/addy. Dono não identificado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "VideoLingo (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Vídeo/dublagem",
+   "o_que_faz": "Traduz e dubla vídeo; voltou a subir (2 menções). Dono não identificado nos posts.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-video-skills (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "61 skills de vídeo em código; voltou a subir (2 menções), repo citado retornou 404 na conferência. Duplica stack de vídeo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "OmniRoute (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Agentes/tokens",
+   "o_que_faz": "Roteador para 200+ provedores grátis; risco de termos, mesmo padrão dos descartados.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "Roteador para 200+ provedores grátis; risco de termos, mesmo padrão dos descartados."
+  },
+  {
+   "nome": "AfterCode",
+   "mencoes": 1,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Motion graphics por descrição; dono não identificado, duplica hyperframes/remotion.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Better Interface + Interface Design + UI Skills (pack Nate Herk)",
+   "mencoes": 1,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Design/apps",
+   "o_que_faz": "Revisão de tela e memória de design; post de 22/12, donos não identificados, duplica web_quality/emil/ibelick.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Scenario Agent Skills (scenario-labs/skills)",
+   "mencoes": 1,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Mídia/3D",
+   "o_que_faz": "Escolhe modelo imagem/vídeo/áudio/3D, precifica antes e mantém personagem/marca via Scenario MCP; MIT conferida. Instalada como skill operacional (scenario_skills), MCP pago não conectado, trava de custo; upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/scenario-labs/skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "awesome-claude-plugins",
+   "mencoes": 1,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Índice de plugins com métricas de adoção; dono não identificado no post, sem licença conferida. Duplica find_skills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Content Skills diagnóstico de reel (@coachspitz.ai)",
+   "mencoes": 1,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "Instagram",
+   "o_que_faz": "Diagnostica por que reel flopou pelos insights; repo não identificado, duplica relatório semanal.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "blender-skills (EL4CTEO/blender-skills, voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-22 (12h)",
+   "categoria": "3D/Blender",
+   "o_que_faz": "28 skills Blender 5.2/5.3 Codex/Claude Code; MIT conferida. Já instalado (blender).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/EL4CTEO/blender-skills",
+   "motivo_descarte": null
   }
  ]
 }
