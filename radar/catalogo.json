@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22",
+ "atualizado_em": "2026-12-23",
  "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
  "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
  "itens": [
@@ -6404,6 +6404,206 @@
    "veredito": "Talvez",
    "status": "só no radar",
    "link_original": null
+  },
+  {
+   "nome": "claude-mem / thedotmack/claude-mem (voltou a subir)",
+   "mencoes": 25,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Memória/contexto",
+   "o_que_faz": "Memória permanente entre sessões para o agente não esquecer o projeto; voltou a subir forte, maioria em listões. duplica a memória que o Muse já mantém; sistema pesado para ganho incerto.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/thedotmack/claude-mem"
+  },
+  {
+   "nome": "Marketing Skills / coreyhaines31/marketingskills (voltou a subir)",
+   "mencoes": 22,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Marketing",
+   "o_que_faz": "53 skills de marketing (copy, SEO, ads, estratégia) dentro do agente; voltou a subir com posts novos em 22–23/12. já instalado (marketing_skills).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+   "nome": "OpenMontage (voltou a subir)",
+   "mencoes": 18,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Sistema agêntico de produção de vídeo prompt→filme; topo dos listões de vídeo repostados. já instalado (open_montage).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+   "mencoes": 16,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Catálogo de 3.899+ skills para Claude Code/Codex/Cursor, #1 trending segundo posts de 22/12. duplica find_skills; catálogo sem certificação, só cherry-pick com vetting — ainda mais com a campanha de skills falsas desta semana.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+   "nome": "ECC / affaan-m/ECC (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Skills (pacote)",
+   "o_que_faz": "Sistema completo de agentes/skills/hooks/MCP para Claude Code, muito repostado. pacote inteiro duplica a stack instalada e pesa contexto; só cherry-pick pontual.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/affaan-m/ECC"
+  },
+  {
+   "nome": "Lemo-Opuscar (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Estilos de filme em código para vídeo; voltou nos listões de vídeo. prompts CC BY-NC, fora para conteúdo monetizável.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/lemomo-ai/lemo-opuscar"
+  },
+  {
+   "nome": "Stitch Skills / google-labs-code/stitch-skills (voltou a subir)",
+   "mencoes": 9,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Design/apps",
+   "o_que_faz": "Prompt vira tela de app e componente React validado; subiu com os posts dos plugins do Google. instalado ontem (stitch_skills), MCP/API key não conectados.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+   "nome": "Awesome DESIGN.md / VoltAgent/awesome-design-md",
+   "mencoes": 8,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Design/apps",
+   "o_que_faz": "Biblioteca de arquivos DESIGN.md de sistemas de design famosos para o agente gerar UI coerente, sem ferramenta extra. MIT conferida; instalada como awesome_design_md, MCP pago do getdesign.md não conectado, marca de terceiros fora.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+   "nome": "VideoLingo (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Vídeo/dublagem",
+   "o_que_faz": "Traduz e dubla vídeo com legenda multilíngue; quase só repostagem de listão. repositório não identificado nos posts; duplica stack de legenda/voz.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "Cloudflare security-audit-skill (voltou a subir)",
+   "mencoes": 5,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Segurança",
+   "o_que_faz": "Auditoria de segurança em 6 fases por subagentes, com agente fresco tentando refutar cada achado. MIT conferida; instalada como cloudflare_security_audit, só repo próprio em sandbox e com trava de custo de token.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+   "nome": "youtube-agent-skill / Jakeschincariol (voltou a subir)",
+   "mencoes": 4,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Vídeo/YouTube",
+   "o_que_faz": "11 helpers de YouTube (viral, roteiro, pacote, retenção); post forte em 23/12. já instalado (youtube_agent_skill).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/Jakeschincariol/youtube-agent-skill"
+  },
+  {
+   "nome": "Claude-BugHunter / elementalsouls/Claude-BugHunter",
+   "mencoes": 4,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Segurança",
+   "o_que_faz": "85 skills de caça a bugs/vulnerabilidades a partir de reports reais. duplica a auditoria Cloudflare recém-instalada; parte ofensiva só em ambiente autorizado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+   "nome": "Hormozi AI Skill",
+   "mencoes": 4,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Marketing/negócio",
+   "o_que_faz": "Diagnóstico de negócio com corpus de 2.000+ vídeos públicos do Hormozi, relatório HTML de oferta/marketing. repositório não identificado no post; corpus de terceiro e funil por comentário, duplica marketing_skills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "Site Clone / cth9191/site-clone",
+   "mencoes": 3,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Design/apps",
+   "o_que_faz": "Teardown medido de site em navegador real + reconstrução verificada por pixel-diff, para remix. MIT conferida; instalada como site_clone_teardown, só site próprio/autorizado e visual próprio.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/cth9191/site-clone"
+  },
+  {
+   "nome": "CLI-Anything / HKUDS/CLI-Anything (voltou a subir)",
+   "mencoes": 3,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Automação",
+   "o_que_faz": "Agente dirige software sem conector (Blender, GIMP, OBS) via linha de comando. poderoso mas amplo demais; testar só com caso concreto e sandbox.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+   "nome": "Elephant-Goldfish Model / google/elephant-goldfish-model (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Programação/fluxo",
+   "o_que_faz": "Spec escrita com contexto e revisada por agentes frescos sem a conversa, para expor premissa escondida. Apache-2.0 conferida, mas revisão completa usa 10+ subagentes e muito token; duplica grill_me/addy, testar lite antes.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/google/elephant-goldfish-model"
+  },
+  {
+   "nome": "huashu-agent-swarm / alchaincyf/huashu-skills",
+   "mencoes": 1,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Vários agentes em paralelo, cada um no seu worktree, sem sobrescrever o trabalho do outro. MIT segundo fontes; enxame custa token e duplica o fluxo atual, só com teto pequeno.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/alchaincyf/huashu-skills"
+  },
+  {
+   "nome": "Cinematic City Blender / Prithvi-Web/cinematic-city-blender",
+   "mencoes": 1,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "Vídeo/3D",
+   "o_que_faz": "Filme de cidade 3D no Blender gerado por código, com guia e skill para repetir a cena. MIT conferida, mas render pesado pede GPU/Blender; duplica blender/cidade_3d_mapa.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Prithvi-Web/cinematic-city-blender"
+  },
+  {
+   "nome": "vector-search-rag-kit / falconer1340 — ALERTA",
+   "mencoes": 1,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "RAG/memória",
+   "o_que_faz": "Kit de busca vetorial/RAG para agentes, promovido em reel de 23/12. citado no relatório da JFrog da campanha de skills falsas com infostealer; não instalar nem rodar.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/falconer1340/vector-search-rag-kit"
+  },
+  {
+   "nome": "MCP-Claude-Kit / yogurtharbour7092 — ALERTA",
+   "mencoes": 1,
+   "radar": "2026-12-23 (08h)",
+   "categoria": "MCP",
+   "o_que_faz": "Toolkit para construir servidores MCP, promovido em reel de 22/12. citado nominalmente no relatório da JFrog da campanha de skills falsas com infostealer; não instalar nem rodar.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/yogurtharbour7092/mcp-claude-kit"
   }
  ]
 }
