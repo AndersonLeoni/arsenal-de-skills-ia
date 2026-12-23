@@ -6604,6 +6604,296 @@
    "veredito": "Não faz sentido",
    "status": "descartado",
    "link_original": "https://github.com/yogurtharbour7092/mcp-claude-kit"
+  },
+  {
+   "nome": "Remotion (voltou a subir)",
+   "mencoes": 26,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Vídeo e motion graphics escritos em código React; topo dos listões de vídeo. Já instalado (remotion).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Marketing Skills / coreyhaines31/marketingskills (voltou a subir)",
+   "mencoes": 22,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Marketing",
+   "o_que_faz": "Skills de copy, SEO, ads e estratégia dentro do agente; voltou nos listões. Já instalado (marketing_skills).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+   "nome": "instagram-agent-skill (voltou a subir)",
+   "mencoes": 16,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Instagram",
+   "o_que_faz": "Skills para analisar e planejar conta do Instagram pelo agente; voltou forte. Já instalado (instagram_agent_skill); publicação automática fora, nada sem aprovação.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "HyperFrames (voltou a subir)",
+   "mencoes": 16,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "HTML vira vídeo renderizado; voltou nos listões. Já instalado (hyperframes).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "FFmpeg Skill (voltou a subir)",
+   "mencoes": 16,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Edição de vídeo por comandos FFmpeg guiados pelo agente. Já instalado (ffmpeg_skill).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "OpenMontage (voltou a subir)",
+   "mencoes": 14,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Prompt vira filme com roteiro, visual, voz e música; maioria repostagem do listão Video Studio. Já instalado (open_montage).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "mattpocock/skills (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Programação/fluxo",
+   "o_que_faz": "Skills de engenharia do Matt Pocock (grill-me, tdd, diagnóstico); só a parte grill_me instalada.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/mattpocock/skills"
+  },
+  {
+   "nome": "Humanizer / blader/humanizer (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Conteúdo",
+   "o_que_faz": "Tira cara de texto de IA de legenda e roteiro. Já instalado (humanizer).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/blader/humanizer"
+  },
+  {
+   "nome": "Superpowers / obra/superpowers (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Programação/fluxo",
+   "o_que_faz": "Framework de fluxo com plano, teste e revisão obrigatórios; duplica grill_me/addy_agent_skills e pesa contexto.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/obra/superpowers"
+  },
+  {
+   "nome": "video-use / browser-use/video-use (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Edita vídeo pela transcrição palavra a palavra, com plano antes do corte. Já instalado (video_use, Whisper local).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/browser-use/video-use"
+  },
+  {
+   "nome": "Lemo-Opuscar (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "99 estilos de filme em código; maioria repostagem de listão. Prompts CC BY-NC — fora para conteúdo monetizável.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/lemomo-ai/lemo-opuscar"
+  },
+  {
+   "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+   "mencoes": 10,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Catálogo de 3.899+ skills; duplica find_skills, sem certificação — só cherry-pick com vetting, ainda mais na campanha de skills falsas.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+   "nome": "Impeccable / pbakaus/impeccable (voltou a subir)",
+   "mencoes": 9,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Design/apps",
+   "o_que_faz": "Comandos de crítica e polimento de UI gerada por IA; duplica hallmark/emil/ibelick/web_quality.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/pbakaus/impeccable"
+  },
+  {
+   "nome": "Hallmark / Nutlope/hallmark (voltou a subir)",
+   "mencoes": 9,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Design/apps",
+   "o_que_faz": "Design que não parece feito por IA. Já instalado (hallmark).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/Nutlope/hallmark"
+  },
+  {
+   "nome": "ECC / affaan-m/ECC (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Skills (pacote)",
+   "o_que_faz": "Sistema completo de agentes/skills/hooks/MCP; pacote inteiro duplica a stack e pesa contexto.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/affaan-m/ECC"
+  },
+  {
+   "nome": "claude-mem / thedotmack/claude-mem (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Memória/contexto",
+   "o_que_faz": "Memória permanente entre sessões; duplica a memória que o Muse já mantém, sistema pesado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/thedotmack/claude-mem"
+  },
+  {
+   "nome": "PySceneDetect / Breakthrough/PySceneDetect",
+   "mencoes": 2,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Detecta cortes de cena e separa vídeo por cena, local sem API paga; BSD-3-Clause conferida. Instalada como skill operacional (pyscenedetect_scene_cuts); upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/Breakthrough/PySceneDetect"
+  },
+  {
+   "nome": "MengTo/Skills (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Design/3D",
+   "o_que_faz": "310 skills de design/3D/games/vídeo segundo post de 23/12; já instalado (mengto_skills), cherry-pick.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/MengTo/Skills"
+  },
+  {
+   "nome": "replica-skill / Jakeschincariol/replica-skill (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Apps/pesquisa",
+   "o_que_faz": "Mapeia app, lê reviews e reconstrói; MIT segundo posts. Só reviews/conceito, visual próprio.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Jakeschincariol/replica-skill"
+  },
+  {
+   "nome": "cstack / Charles Zheng",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Vídeo/animação",
+   "o_que_faz": "Roteiro, animação em código a 30fps e montagem com legenda/SFX num pacote só; repositório não identificado no post (busca no GitHub não confirmou). Duplica stack de vídeo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Theme Factory / anthropics/skills",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Design/conteúdo",
+   "o_que_faz": "Temas visuais consistentes para pôster/carrossel; repo anthropics/skills sem licença conferida. Duplica design_dna/awesome_design_md.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/anthropics/skills"
+  },
+  {
+   "nome": "Postiz / gitroomhq/postiz-app (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Social media",
+   "o_que_faz": "Agendamento/publicação em redes sociais; AGPL-3.0 conferida — fora pela regra da casa, e publicação segue com aprovação.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/gitroomhq/postiz-app"
+  },
+  {
+   "nome": "FreeHand / microsoft/FreeHand (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Harness de agente mínimo (uma ferramenta bash, prompt curto, medidor de custo); MIT conferida. Duplica o Muse e roda sem sandbox segundo posts anteriores.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/microsoft/FreeHand"
+  },
+  {
+   "nome": "round-check (fluxo)",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Vídeo/QA",
+   "o_que_faz": "QC interno que pega frame congelado, primeiro frame escuro e loop quebrado antes de postar; repositório não identificado no post. Ideia aproveitável com stack própria.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Hormozi AI Skill (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Marketing/negócio",
+   "o_que_faz": "Diagnóstico de negócio com corpus de vídeos públicos do Hormozi; repositório não identificado no post, duplica marketing_skills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "blender-skills / EL4CTEO/blender-skills (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "3D/Blender",
+   "o_que_faz": "Skills de Blender para agentes com verificação do arquivo; MIT segundo post. Já instalado (blender).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/EL4CTEO/blender-skills"
+  },
+  {
+   "nome": "OmniRoute (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Agentes/tokens",
+   "o_que_faz": "Gateway para provedores grátis com troca automática de modelo; risco de termos, mesmo padrão dos descartados.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Claude Content Skills / @jayantcreates.ai",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Instagram",
+   "o_que_faz": "Fluxo de conteúdo de Instagram open-source segundo o post; repositório não identificado no post, duplica contentskills/instagram_agent_skill.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "repo-security-review / Consensys + mermaid-diagram-skill / mgranberry",
+   "mencoes": 1,
+   "radar": "2026-12-23 (12h)",
+   "categoria": "Segurança/diagramas",
+   "o_que_faz": "Auditoria de segurança de repo e diagramas Mermaid validados; sem licença nos repos conferidos. Duplicam cloudflare_security_audit/diagram_design.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Consensys/repo-security-review"
   }
  ]
 }
