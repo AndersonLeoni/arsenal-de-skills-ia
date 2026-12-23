@@ -6204,6 +6204,206 @@
    "status": "instalado",
    "link_original": "https://github.com/EL4CTEO/blender-skills",
    "motivo_descarte": null
+  },
+  {
+   "nome": "OpenMontage (voltou a subir)",
+   "mencoes": 17,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "Sistema agêntico de produção de vídeo prompt→filme; voltou a subir (17 menções, listão Video Studio repostado). Já instalado (open_montage).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Catálogo de 3.913 skills v23.1.0 segundo posts de 22/12, sem certificação de segurança; voltou a subir (13 menções). Duplica find_skills; só cherry-pick com vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+   "nome": "Lemo-Opuscar (voltou a subir)",
+   "mencoes": 10,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "99 estilos de filme em código; voltou a subir (10 menções, listão repostado). Prompts CC BY-NC — fora para monetização.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/lemomo-ai/lemo-opuscar"
+  },
+  {
+   "nome": "Ponytail (voltou a subir)",
+   "mencoes": 9,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Programação",
+   "o_que_faz": "Agente escreve só o código necessário; voltou a subir (9 menções). Já instalado (ponytail_lazy).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "ECC (affaan-m/ECC, voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Skills (pacote)",
+   "o_que_faz": "Sistema completo de agentes/skills/hooks/MCP; voltou a subir (8 menções, post mais engajado). Pacote inteiro duplica a stack; só cherry-pick.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/affaan-m/ECC"
+  },
+  {
+   "nome": "VideoLingo (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Vídeo/dublagem",
+   "o_que_faz": "Traduz/dubla vídeo clonando voz com legenda multilíngue; voltou a subir (8 menções, quase só repostagem do listão Video Studio). Dono não identificado nos posts.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "Earshot (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Áudio/vídeo",
+   "o_que_faz": "Efeitos sonoros posicionados na timeline pelo agente; voltou a subir (8 menções, listão repostado). Já instalado (earshot).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/Leonxlnx/earshot"
+  },
+  {
+   "nome": "Graphify (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Código/contexto",
+   "o_que_faz": "Grafo consultável da codebase; voltou a subir (8 menções), dono não identificado nos posts. Duplica archify.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "Diagram Design (cathrynlavery/diagram-design, voltou a subir)",
+   "mencoes": 6,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Design/diagramas",
+   "o_que_faz": "Texto vira diagrama com marca; voltou a subir (6 menções). Já instalado (diagram_design).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+   "nome": "last30days-skill (voltou a subir)",
+   "mencoes": 5,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Pesquisa",
+   "o_que_faz": "Pesquisa o que foi falado nos últimos 30 dias; voltou a subir (5 menções). Duplica a pesquisa atual.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "awesome-gamedev-agent-skills (voltou a subir)",
+   "mencoes": 4,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Games",
+   "o_que_faz": "79 skills de game dev; voltou a subir (4 menções). Fora do foco atual.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "claude-animation-skills (artemnovitckii, voltou a subir)",
+   "mencoes": 4,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Vídeo/animação",
+   "o_que_faz": "Skills visuais /zach-d-films etc.; voltou a subir (4 menções). Família já instalada.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "Herk Edit Kit (voltou a subir)",
+   "mencoes": 3,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "15 skills de edição sobre HyperFrames; voltou a subir (3 menções). Já instalado (herk_edit_kit).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "Cinetic Studio (voltou a subir)",
+   "mencoes": 3,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Brief vira filme com música no beat; voltou a subir (3 menções). Já instalado (cinetic_studio).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "Reanimate (NiazMorshed2007/reanimate, voltou a subir)",
+   "mencoes": 3,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Copia animação frame a frame com comparação; voltou a subir (3 menções, post dedicado 22/12). Já instalado (reanimate).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/NiazMorshed2007/reanimate"
+  },
+  {
+   "nome": "replica-skill (Jakeschincariol/replica-skill, voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Apps/pesquisa",
+   "o_que_faz": "Mapeia app, lê reviews e reconstrói; MIT segundo posts, voltou a subir (2 menções). Só reviews/conceito, visual próprio.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Jakeschincariol/replica-skill"
+  },
+  {
+   "nome": "Stitch Skills (google-labs-code/stitch-skills)",
+   "mencoes": 1,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Design/apps",
+   "o_que_faz": "Skills oficiais do Google Stitch: prompt vira tela e componente React validado, Codex/Claude Code/Cursor; Apache-2.0 conferida, exige Stitch MCP + API key. Instalada como skill operacional (stitch_skills), MCP não conectado; upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+   "nome": "ClearerVoice-Studio (modelscope/ClearerVoice-Studio, voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Áudio/voz",
+   "o_que_faz": "Limpeza/separação/super-resolução de voz local, alternativa ao Adobe Podcast Enhance; Apache-2.0 conferida. Instalada como skill operacional (clearervoice_studio), modelos pesados não baixados; upstream não executado.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/modelscope/ClearerVoice-Studio"
+  },
+  {
+   "nome": "Motion Skills (art-ai/motion-skills)",
+   "mencoes": 1,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "56 skills de motion graphics para agentes com studio local; repo citado retornou 404 na conferência de 22/12. Duplica stack de motion.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "Design to Motion",
+   "mencoes": 1,
+   "radar": "2026-12-22 (22h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Design parado vira MP4 animado (stories); repositório não identificado no post. Duplica hyperframes/remotion.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
   }
  ]
 }
