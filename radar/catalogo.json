@@ -7254,6 +7254,182 @@
       "veredito": "Talvez",
       "status": "só no radar",
       "original": "repositório não identificado no post"
+    },
+    {
+      "nome": "MengTo/Skills (voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Design/conteúdo",
+      "o_que_faz": "Receitas .md de efeitos web/3D interativos; posts de hoje mostram Exuvia/Saltmere. Já instalado (mengto_skills).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "original": "https://github.com/MengTo/Skills",
+      "link_original": "https://github.com/MengTo/Skills"
+    },
+    {
+      "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Skills (catálogo)",
+      "o_que_faz": "Catálogo de 3.899+ skills segundo post; duplica find_skills, sem certificação — só cherry-pick com vetting.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "https://github.com/sickn33/agentic-awesome-skills",
+      "link_original": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "nome": "claude-mem / thedotmack/claude-mem (voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Memória/contexto",
+      "o_que_faz": "Memória de sessão entre conversas do agente; duplica a memória atual do Muse.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "https://github.com/thedotmack/claude-mem",
+      "link_original": "https://github.com/thedotmack/claude-mem"
+    },
+    {
+      "nome": "Cloudflare security-audit-skill (voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Segurança",
+      "o_que_faz": "Auditoria de segurança com ~500 classes de ataque e 4 modos; 4 posts hoje com o mesmo roteiro. Já instalado (cloudflare_security_audit).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "original": "https://github.com/cloudflare/security-audit-skill",
+      "link_original": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "nome": "ICM Architect / RinDig/icm-architect (voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Agentes/contexto",
+      "o_que_faz": "Workspace de pastas numeradas + markdown; posts de hoje repetem o roteiro da manhã. Já instalado (icm_architect).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "original": "https://github.com/RinDig/icm-architect",
+      "link_original": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "nome": "Founder Skill / Jakeschincariol/founder-skill (voltou a subir)",
+      "mencoes": 4,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Renda extra/negócio",
+      "o_que_faz": "11 skills para testar ideia antes de lançar (concorrentes, oferta, preço, margem, painel de compradores); MIT conferida, sem API key. Instalada como skill operacional (founder_skill) com teto pequeno no painel; upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "original": "https://github.com/Jakeschincariol/founder-skill",
+      "link_original": "https://github.com/Jakeschincariol/founder-skill"
+    },
+    {
+      "nome": "huashu-motion / alchaincyf/huashu-motion (voltou a subir)",
+      "mencoes": 2,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Vídeo/motion",
+      "o_que_faz": "Filme de lançamento de produto com trilha composta localmente e edição apontando o frame; MIT conferida, sem API paga, distinto de huashu_art_motion. Instalada como skill operacional (huashu_motion); upstream não executado, samples não baixados.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "original": "https://github.com/alchaincyf/huashu-motion",
+      "link_original": "https://github.com/alchaincyf/huashu-motion"
+    },
+    {
+      "nome": "Cinetic / Leonxlnx/cinetic (voltou a subir)",
+      "mencoes": 2,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Vídeo/motion",
+      "o_que_faz": "Brief vira filme: roteiro, animação, música e export. Já instalado (cinetic_studio).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "original": "https://github.com/Leonxlnx/cinetic",
+      "link_original": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "nome": "Mirabase / mirabase/mirabase (voltou a subir)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Memória/contexto",
+      "o_que_faz": "Arquivos versionados + memória para agentes via MCP, Apache-2.0; post em português hoje. Infra pesada, duplica a memória atual.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "https://github.com/mirabase/mirabase",
+      "link_original": "https://github.com/mirabase/mirabase"
+    },
+    {
+      "nome": "geo-seo-claude / zubair-trabzada/geo-seo-claude",
+      "mencoes": 1,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "SEO/GEO",
+      "o_que_faz": "Auditoria para ser citado por buscadores de IA (citability, crawlers, llms.txt); MIT conferida. Duplica open_seo/marketing_skills; instalador upstream via curl não executado.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "https://github.com/zubair-trabzada/geo-seo-claude",
+      "link_original": "https://github.com/zubair-trabzada/geo-seo-claude"
+    },
+    {
+      "nome": "claude-blog / AgriciDaniel/claude-blog",
+      "mencoes": 1,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Conteúdo/SEO",
+      "o_que_faz": "Blog com pesquisa, fontes e revisor que bloqueia nota baixa; MIT conferida. Blog não é o canal atual dele e duplica marketing_skills.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "https://github.com/AgriciDaniel/claude-blog",
+      "link_original": "https://github.com/AgriciDaniel/claude-blog"
+    },
+    {
+      "nome": "Humanoit / game-human-characters (yacaeh)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "3D/games",
+      "o_que_faz": "NPCs humanos game-ready com Humanoit/GNM/Mesh2Hair; scripts MIT, mas export Humanoit contém dados MetaHuman sob EULA da Unreal e exige Blender/GPU. Fora dos projetos atuais.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "original": "https://github.com/yacaeh/game-human-characters",
+      "link_original": "https://github.com/yacaeh/game-human-characters"
+    },
+    {
+      "nome": "Skyfall",
+      "mencoes": 1,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Agentes",
+      "o_que_faz": "Controla o Mac localmente sem nuvem segundo listão; repositório não identificado no post.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "repositório não identificado no post",
+      "link_original": null
+    },
+    {
+      "nome": "Fluxo 100 reels de 1 música / @edwinhonoret",
+      "mencoes": 1,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Vídeo/conteúdo",
+      "o_que_faz": "Ensinou o Claude o próprio sistema de edição com exemplos e gerou 100 variações de reel em ~30 min segundo o post; sem repositório. Ideia aproveitável para variações do Crimson com aprovação por lote.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "repositório não identificado no post",
+      "link_original": null
+    },
+    {
+      "nome": "Alerta hooks maliciosos em .claude/settings.json",
+      "mencoes": 1,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Segurança",
+      "o_que_faz": "Post relata ataque de 07/12/2026 com tokens GitHub roubados empurrando hooks maliciosos para repos; recomendação: inspecionar .claude/ de projeto baixado antes de abrir. Fluxo de segurança, sem instalar nada.",
+      "veredito": "Vale instalar",
+      "status": "só no radar",
+      "original": "repositório não identificado no post",
+      "link_original": null
+    },
+    {
+      "nome": "reels-edit (31 estilos) (voltou a subir)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (12h)",
+      "categoria": "Vídeo",
+      "o_que_faz": "31 estilos de edição prontos; post de hoje com engajamento alto, dono do repo não identificado. Duplica explainer_video_doorless/remotion.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "repositório não identificado no post",
+      "link_original": null
     }
   ]
 }
