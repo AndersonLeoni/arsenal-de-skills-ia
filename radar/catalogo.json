@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23",
+  "atualizado_em": "2026-12-24",
   "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
   "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
   "itens": [
@@ -7094,6 +7094,166 @@
       "veredito": "Não faz sentido",
       "status": "descartado",
       "repo": "https://github.com/INK-Q/agy-fast"
+    },
+    {
+      "nome": "ICM Architect / RinDig/icm-architect (voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Agentes/contexto",
+      "o_que_faz": "Workspace de pastas numeradas + markdown como estado, sem código de orquestração; 6 posts na manhã de 24/12 com o mesmo roteiro (repostagem). Já instalado (icm_architect).",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "original": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "nome": "instagram-agent-skill (voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Instagram",
+      "o_que_faz": "13 skills /ig-* para planejar e analisar conta; já instalado (instagram_agent_skill), publicação automática fora.",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "original": "repositório não identificado no post"
+    },
+    {
+      "nome": "echo-dot-assist / Gamer92000",
+      "mencoes": 2,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Casa/automação",
+      "o_que_faz": "Echo Dot 2/3 vira satélite de voz local do Home Assistant, sem Amazon; MIT conferida, exige hardware antigo, Linux para unlock e API paga para o cérebro. Fora dos projetos atuais.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "original": "https://github.com/Gamer92000/echo-dot-assist"
+    },
+    {
+      "nome": "Vyral Content skills",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Instagram/conteúdo",
+      "o_que_faz": "Hooks destilados de 200 mil vídeos virais + aprendizado com os próprios números; repositório não identificado no post. Ideia forte para o gancho do Crimson, duplica youtube_agent_skill/antialgorithm.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "repositório não identificado no post"
+    },
+    {
+      "nome": "CrewSkills / time de edição do @ohneis652",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Vídeo/conteúdo",
+      "o_que_faz": "4 skills (carrossel, voz ElevenLabs, prompt de vídeo Seedance/Kling/Veo, editor de reel) vendidas como curso; repositório não identificado no post, APIs pagas. Duplica stack instalada.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "repositório não identificado no post"
+    },
+    {
+      "nome": "reels-edit (31 estilos)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Vídeo",
+      "o_que_faz": "31 estilos de edição prontos (/paper-cutout-explainer etc.); dono do repo não identificado no post. Duplica explainer_video_doorless/remotion.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "repositório não identificado no post"
+    },
+    {
+      "nome": "apple-hig + apple-design",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "HIG e Design Talks da Apple viram skills de revisão de interface; MIT segundo o post, repositório não identificado. Duplica emil_design_motion/ui_ux_pro_max.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "repositório não identificado no post"
+    },
+    {
+      "nome": "skill-distill / sybil-solutions/skill-distill (voltou a subir)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Agentes/skills",
+      "o_que_faz": "Destila sessão boa em skill que modelo barato repete, adapters Codex/Claude Code; MIT conferida. Instalada como skill operacional (skill_distill); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "original": "https://github.com/sybil-solutions/skill-distill"
+    },
+    {
+      "nome": "Skillland / skillland-io/skills",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Skills/QA",
+      "o_que_faz": "Validador de SKILL.md (63 regras da spec Agent Skills) com validate/fix/build; MIT conferida. Instalada como skill operacional (skillland_validator); validador npx não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "original": "https://github.com/skillland-io/skills"
+    },
+    {
+      "nome": "Ghostscan / rootnull-dev/ghostscan",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Segurança/skills",
+      "o_que_faz": "Scanner local read-only de skill/repo antes de instalar (instrução escondida, código arriscado); Apache-2.0 conferida, repo com 1 estrela na conferência. Duplica skillspector.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "https://github.com/rootnull-dev/ghostscan"
+    },
+    {
+      "nome": "ai-motion-studio / gmidave/ai-motion-studio",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Vídeo/motion",
+      "o_que_faz": "38 ferramentas de motion/3D/voz ligadas para agente num repo só; licença NOASSERTION na conferência — fora pela regra da casa. Duplica stack de vídeo.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "original": "https://github.com/gmidave/ai-motion-studio"
+    },
+    {
+      "nome": "motion-graphics-skills / charlie947/motion-graphics-skills",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Vídeo/motion",
+      "o_que_faz": "15 skills de motion launch-grade em código (charts, launch films, reels), Claude Code e Codex; MIT conferida. Instalada como skill operacional (charlie947_motion_graphics); upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "original": "https://github.com/charlie947/motion-graphics-skills"
+    },
+    {
+      "nome": "claude-gif / AgriciDaniel/claude-gif",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Vídeo/GIF",
+      "o_que_faz": "6 pipelines de GIF (Remotion, FFmpeg, SVG; Veo pago opcional); MIT conferida. Duplica ffmpeg_skill/remotion.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "https://github.com/AgriciDaniel/claude-gif"
+    },
+    {
+      "nome": "happy-skills / notedit/happy-skills",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Design/motion",
+      "o_que_faz": "Skills de GSAP (split text, morph SVG); MIT conferida. Duplica gsap já instalada.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "original": "https://github.com/notedit/happy-skills"
+    },
+    {
+      "nome": "OpenJarvis / Stanford",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Agentes",
+      "o_que_faz": "Assistente pessoal local (Ollama, voz, Gmail/Calendar); repositório não identificado no post. Duplica o Muse.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "repositório não identificado no post"
+    },
+    {
+      "nome": "Agent Skills open-source / @open.source.trend (Exuvia, Fidvra, Saltmere)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (08h)",
+      "categoria": "Design/conteúdo",
+      "o_que_faz": "Skills abertas de landing pages/games/filmes para reconstruir o efeito da capa; repositório não identificado no post. Duplica mengto_skills.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "original": "repositório não identificado no post"
     }
   ]
 }
