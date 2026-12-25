@@ -7870,6 +7870,226 @@
    "status": "só no radar",
    "link_original": "repositório não identificado no post",
    "motivo_descarte": null
+  },
+  {
+   "nome": "Superpowers / obra/superpowers (voltou a subir)",
+   "mencoes": 15,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Programação",
+   "o_que_faz": "Framework de skills de engenharia (brainstorm, plano, TDD, review, subagentes) para Claude Code/Codex/Cursor; 9 dos posts são de 24–25/12. Talvez — pacote pesado e duplica addy_agent_skills/grill_me/no_mistakes_gate já instalados; só cherry-pick se um app pedir.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/obra/superpowers",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Context7 / upstash/context7 (voltou a subir)",
+   "mencoes": 14,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Agentes/MCP",
+   "o_que_faz": "MCP que entrega documentação atualizada de biblioteca para o agente parar de chutar API velha; quase só listões. Talvez — útil nos apps dele, mas é serviço/MCP de terceiro e a conferência de docs já é feita na fonte oficial.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/upstash/context7",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Playwright MCP / microsoft/playwright-mcp (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Automação web",
+   "o_que_faz": "MCP oficial da Microsoft: agente abre navegador real, clica e testa site pela árvore de acessibilidade; posts de 24–25/12 reforçam. Talvez — duplica o navegador do Muse e webapp_testing já instalado; sem caso novo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/microsoft/playwright-mcp",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "GitHub MCP Server oficial (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Agentes/MCP",
+   "o_que_faz": "MCP oficial do GitHub para ler código, issues, PRs e Actions pelo agente; só listões de MCP. Talvez — duplica conectores/gh já usados e exige token; nada novo para os projetos dele.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/github/github-mcp-server",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Catálogo de 3.900+ skills para Claude Code/Codex/Cursor, de novo em post de 25/12 como SKILL.md. Talvez — só consulta pontual com vetting (find_skills já cobre); pacote inteiro, nunca.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/sickn33/agentic-awesome-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Graphify (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Programação",
+   "o_que_faz": "Transforma codebase em grafo consultável para o agente entender acoplamento; dono não identificado nos posts. Talvez — duplica untangle_codebase instalado em 24/12; sem dono conferido não instala.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-mem / thedotmack/claude-mem (voltou a subir)",
+   "mencoes": 7,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Memória/contexto",
+   "o_que_faz": "Memória permanente entre sessões do agente, local, com instalação em um comando segundo post de 25/12. Talvez — duplica a memória atual do Muse; Apache-2.0 já conferida em rodada anterior.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/thedotmack/claude-mem",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "gstack / garrytan/gstack (voltou a subir)",
+   "mencoes": 7,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Programação",
+   "o_que_faz": "Time de engenharia em skills (office-hours, review, QA no navegador, ship) do Garry Tan; MIT conferida, post forte em 25/12. Talvez — são ~70 skills, pede Bun, tem telemetria opt-in e duplica addy_agent_skills/grill_me; só /office-hours e /review pontuais se ele quiser.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/garrytan/gstack",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "last30days-skill (voltou a subir)",
+   "mencoes": 7,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Pesquisa",
+   "o_que_faz": "Pesquisa o que foi falado nos últimos 30 dias (Reddit/X/YouTube) e resume com fontes. Talvez — duplica social_media_research_skills e este radar; fontes podem exigir chave.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Caveman (voltou a subir)",
+   "mencoes": 6,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Programação",
+   "o_que_faz": "Força o agente a responder telegráfico para economizar token; dono não identificado nos posts. Não faz sentido — duplica ponytail_lazy/unslop e perde a clareza que ele cobra nas entregas.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Blender MCP (voltou a subir)",
+   "mencoes": 5,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "3D/MCP",
+   "o_que_faz": "Controlar cena do Blender pelo agente via MCP; dono diverge entre posts (vários forks). Talvez — skill blender já instalada e MCP não conectado; só se um reel 3D pedir cena de verdade.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Ruflo / ruvnet/ruvlo (voltou a subir)",
+   "mencoes": 4,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Enxame de 60+ agentes coordenados no Claude Code, post novo em 25/12 dizendo nº 1 do GitHub. Talvez — só se um episódio pedir enxame, com teto de token; no dia a dia é custo sem retorno.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/ruvnet/ruvlo",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Awesome GameDev Agent Skills (voltou a subir)",
+   "mencoes": 3,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "3D/games",
+   "o_que_faz": "79–82 skills para agente criar jogo em Unity/Unreal/Godot/web, dois posts em 25/12. Não faz sentido — game não é projeto dele; pixel do Crimson já tem nb3_pixel_character_craft/pixelcore.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "i-have-adhd (voltou a subir)",
+   "mencoes": 3,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Programação",
+   "o_que_faz": "Força resposta curta e acionável do agente; as 3 menções são repostagens do mesmo carrossel de 22 skills, dono não identificado. Talvez — espírito já coberto por ponytail_lazy/unslop.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "codex-plugin-cc / openai/codex-plugin-cc",
+   "mencoes": 2,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Agentes/programação",
+   "o_que_faz": "Plugin oficial da OpenAI para chamar o Codex de dentro do Claude Code (review, adversarial review, delegar tarefa); Apache-2.0 conferida no README, exige conta ChatGPT ou API key. Vale instalar — INSTALADO (codex_plugin_cc) como skill operacional de segunda opinião, sem conectar conta nem executar upstream; review gate proibido pelo risco de loop/cota.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/openai/codex-plugin-cc",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-hud (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Programação",
+   "o_que_faz": "Painel de status do Claude Code no terminal (contexto, custo, agentes); repostagens do mesmo carrossel, dono não identificado. Talvez — só ajuda quem vive no terminal dele; duplica o monitoramento que já existe aqui.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "awesome-mcp-servers (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Agentes/MCP",
+   "o_que_faz": "Listão comunitário de 5.000+ servidores MCP para plugar no agente. Talvez — catálogo duplica find_skills; lista não é vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "DuoM (duom.cloud)",
+   "mencoes": 1,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Agentes/MCP",
+   "o_que_faz": "Catálogo + instalador de MCPs/skills com sinais de risco antes de instalar (Playwright, GitHub, Figma oficiais); repositório não identificado no post, busca completa pede API key grátis. Talvez — ideia boa de vetting, mas instalador de terceiro duplica find_skills/skillspector/skillland_validator já instalados.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "SKILL.md (serviço)",
+   "mencoes": 1,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Vitrine de 3.900+ skills prontas para Claude segundo o post de 25/12; repositório não identificado no post. Não faz sentido — é o catálogo do sickn33 reembalado como serviço, sem repo nem vetting.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "alirezarezvani/claude-skills (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-25 (12h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "435 skills + 12 agentes (engenharia, marketing, produto, finanças) em um comando, post dedicado em 25/12. Talvez — pacote gigante duplica marketing_skills/addy_agent_skills; só cherry-pick com vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/alirezarezvani/claude-skills",
+   "motivo_descarte": null
   }
  ]
 }
