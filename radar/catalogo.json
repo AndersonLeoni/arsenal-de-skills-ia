@@ -7430,6 +7430,226 @@
       "status": "só no radar",
       "original": "repositório não identificado no post",
       "link_original": null
+    },
+    {
+      "nome": "GitHub MCP Server oficial (voltou a subir)",
+      "mencoes": 9,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Agentes/MCP",
+      "o_que_faz": "Servidor MCP oficial do GitHub: ler código, PRs, issues e actions pelo agente. Duplica conectores/gh já usados; posts da noite são listões de MCP.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Chrome DevTools MCP (voltou a subir)",
+      "mencoes": 8,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Agentes/MCP",
+      "o_que_faz": "Agente usa navegador real: abrir site, preencher formulário, inspecionar. Já instalado (chrome_devtools_mcp); 4 dos posts são o mesmo roteiro repostado.",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "find-skills / vercel-labs/skills (voltou a subir)",
+      "mencoes": 7,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Skills (catálogo)",
+      "o_que_faz": "Busca de skills no skills.sh pelo agente; posts em PT na véspera de Natal. Já instalado (find_skills), uso pontual com vetting.",
+      "veredito": "Já instalado",
+      "status": "instalado",
+      "link_original": "https://github.com/vercel-labs/skills",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Blender MCP (voltou a subir)",
+      "mencoes": 6,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "3D/MCP",
+      "o_que_faz": "Controlar cena do Blender pelo agente via MCP; dono diverge entre posts (vários forks). Skill blender já instalada; MCP não conectado.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "MarkItDown / Microsoft (voltou a subir)",
+      "mencoes": 5,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Documentos",
+      "o_que_faz": "PDF/Word/Excel viram markdown limpo para o agente ler. Duplica leitura de documentos já disponível.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "REA / morluto/rea (voltou a subir)",
+      "mencoes": 3,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Programação",
+      "o_que_faz": "Engenharia reversa de app a partir de link para reconstruir com agente; posts PT e listão. Risco de copiar produto alheio; uso só em teardown autorizado, duplica site_clone_teardown.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "reels-edit (31 estilos) (voltou a subir)",
+      "mencoes": 3,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Vídeo",
+      "o_que_faz": "31 estilos de edição prontos para reel; dono do repo não identificado nos posts. Duplica explainer_video_doorless/remotion.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Scrapling / D4Vinci/Scrapling (voltou a subir, dono identificado)",
+      "mencoes": 2,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Pesquisa/automação",
+      "o_que_faz": "Framework Python de coleta/parsing web com skill e MCP oficiais; BSD-3-Clause conferida. Instalada como skill operacional (scrapling_research) com trava robots/termos e sem bypass anti-bot; upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/D4Vinci/Scrapling",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "OpenShorts / mutonby/openshorts",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Vídeo",
+      "o_que_faz": "Vídeo longo vira cortes 9:16 com detecção de momentos, face tracking e legenda; núcleo MIT conferido, pasta cloud/ comercial fora, seleção upstream pede chave Gemini. Instalada como skill operacional (openshorts_clips) com trava de custo; Docker não subido.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/mutonby/openshorts",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Popost / PopostAI/popost",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Vídeo/conteúdo",
+      "o_que_faz": "Refaz reel/carrossel viral a partir de link em projeto editável, 200+ templates; licença Apache-2.0 com termos adicionais/restrições comerciais segundo conferência — fora pela regra da casa, e remake de viral tem risco de direito autoral.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/PopostAI/popost",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "garden-skills / ConardLi/garden-skills",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Design/apps",
+      "o_que_faz": "Coleção de skills (web-design-engineer, motion-showreel, web-video-presentation); MIT conferida. Duplica hallmark/ui_ux_pro_max/mengto_skills; cherry-pick se um app pedir.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "https://github.com/ConardLi/garden-skills",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "untangle-codebase / caldoai/skills",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Programação",
+      "o_que_faz": "Desembaraça codebase: acoplamento escondido, duplicação e código morto; MIT conferida. Instalada como skill operacional (untangle_codebase) em modo relatório primeiro, refatoração só em recorte aprovado; upstream não executado.",
+      "veredito": "Vale instalar",
+      "status": "instalado",
+      "link_original": "https://github.com/caldoai/skills",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "obs-mcp (controle do OBS via MCP)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Vídeo/MCP",
+      "o_que_faz": "Controlar cenas/gravação do OBS pelo agente; repositório não identificado no post e há vários forks com licenças distintas (MIT/GPL). Só com dono conferido e se ele gravar no OBS.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "youtube-transcript-mcp",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Vídeo/MCP",
+      "o_que_faz": "Transcrição de vídeo do YouTube com timestamps via MCP; repositório não identificado no post, vários homônimos MIT. Duplica claude_video_watch/yt-dlp.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "mcp-debugger + mcp_excalidraw + gmailcal-mcp-rs (listão KRIXO)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Agentes/MCP",
+      "o_que_faz": "Debug DAP ao vivo, diagramas Excalidraw programáticos e triagem Gmail/Calendar via MCP; donos não identificados no resumo do post. Gmail/Calendar duplicam conectores já ligados.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "Onyx / onyx-dot-app/onyx",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Memória/RAG",
+      "o_que_faz": "Chat/RAG self-hosted sobre 50+ apps; núcleo MIT com pastas ee sob licença enterprise e stack pesada (4 vCPU/10 GB). Duplica a memória atual do Muse.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "https://github.com/onyx-dot-app/onyx",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "watch-youtube (fluxo)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Vídeo/skills",
+      "o_que_faz": "Agente assiste tutorial do YouTube e destila em SKILL.md; repositório não identificado no post (funil comentário SKILLS). Duplica claude_video_watch/skill_distill.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "marketing-engineering-skills",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Marketing",
+      "o_que_faz": "49 skills de Google/Meta Ads segundo ranking; repositório não identificado no post. Duplica marketing_skills.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "sensdiego/codigo-aberto",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Jurídico PT-BR",
+      "o_que_faz": "Skills jurídicas abertas em PT-BR para Claude/Codex; fora dos projetos dele.",
+      "veredito": "Não faz sentido",
+      "status": "descartado",
+      "link_original": "https://github.com/sensdiego/codigo-aberto",
+      "motivo_descarte": null
+    },
+    {
+      "nome": "2 ferramentas de reel do @slashskills (fluxo)",
+      "mencoes": 1,
+      "radar": "2026-12-24 (22h)",
+      "categoria": "Vídeo/conteúdo",
+      "o_que_faz": "Uma escreve/ranqueia hooks e edita o corte, outra pega hook fraco antes de gravar com legenda/SFX; repositórios não identificados no post (funil REELS). Duplica youtube_agent_skill/antialgorithm.",
+      "veredito": "Talvez",
+      "status": "só no radar",
+      "link_original": "repositório não identificado no post",
+      "motivo_descarte": null
     }
   ]
 }
