@@ -8090,6 +8090,226 @@
    "status": "só no radar",
    "link_original": "https://github.com/alirezarezvani/claude-skills",
    "motivo_descarte": null
+  },
+  {
+   "nome": "Superpowers / obra/superpowers (voltou a subir)",
+   "mencoes": 28,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Programação",
+   "o_que_faz": "Framework de skills de engenharia (brainstorm, plano, TDD, review, subagentes) para Claude Code/Codex/Cursor; 6 posts só na tarde de 25/12. Talvez — pacote pesado e duplica addy_agent_skills/grill_me/no_mistakes_gate já instalados; só cherry-pick se um app pedir.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/obra/superpowers",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+   "mencoes": 18,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Catálogo de 3.900+ skills para Claude Code/Codex/Cursor, de novo em listões de 25/12. Talvez — só consulta pontual com vetting (find_skills já cobre); pacote inteiro, nunca.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/sickn33/agentic-awesome-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Chrome DevTools MCP (voltou a subir)",
+   "mencoes": 16,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Automação web/MCP",
+   "o_que_faz": "MCP do Chrome DevTools: agente abre navegador real, inspeciona rede/console e testa site; roteiro repostado em 25/12. Já instalado (chrome_devtools_mcp).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null,
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Context7 / upstash/context7 (voltou a subir)",
+   "mencoes": 14,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Agentes/MCP",
+   "o_que_faz": "MCP que entrega documentação atualizada de biblioteca para o agente parar de chutar API velha; quase só listões. Talvez — útil nos apps dele, mas é serviço/MCP de terceiro e a conferência de docs já é feita na fonte oficial.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/upstash/context7",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "GitHub MCP Server oficial (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Agentes/MCP",
+   "o_que_faz": "MCP oficial do GitHub para ler código, issues, PRs e Actions pelo agente; só listões de MCP. Talvez — duplica conectores/gh já usados e exige token; nada novo para os projetos dele.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/github/github-mcp-server",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "last30days-skill (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Pesquisa",
+   "o_que_faz": "Pesquisa o que foi falado nos últimos 30 dias (Reddit/X/YouTube/HN/GitHub) e resume com fontes; nº1 de marketing no listão de 25/12. Talvez — duplica social_media_research_skills e este radar; fontes podem exigir chave.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null,
+   "motivo_descarte": null
+  },
+  {
+   "nome": "MarkItDown / microsoft/markitdown (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Documentos",
+   "o_que_faz": "Converte PDF/Office/HTML em Markdown para o agente ler; só listões de MCP. Talvez — duplica a extração atual e o Docling instalado em 25/12.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/microsoft/markitdown",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Ponytail / DietrichGebert/ponytail (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Programação",
+   "o_que_faz": "Força o agente a escrever o mínimo de código que resolve (menos token, menos enfeite); post dedicado na noite de 25/12. Já instalado (ponytail_lazy).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/DietrichGebert/ponytail",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-video / bradautomates (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Vídeo/pesquisa",
+   "o_que_faz": "Skill /watch: agente assiste vídeo/YouTube (frames + transcrição) em vez de só ler legenda; posts dedicados em 25/12. Já instalado (claude_video_watch).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/bradautomates/claude-video",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "ECC / affaan-m/ECC (voltou a subir)",
+   "mencoes": 9,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Programação/agentes",
+   "o_que_faz": "Everything Claude Code: harness com centenas de skills/agentes e memória entre sessões, compatível com Codex/Cursor segundo os posts. Talvez — pacote gigante duplica addy_agent_skills/marketing_skills; só papel pontual com vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/affaan-m/ECC",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "gstack / garrytan/gstack (voltou a subir)",
+   "mencoes": 9,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Programação",
+   "o_que_faz": "Time de engenharia em skills (office-hours, review, QA no navegador, ship) do Garry Tan; MIT já conferida. Talvez — ~70 skills, pede Bun, telemetria opt-in e duplica addy_agent_skills/grill_me; só /office-hours e /review pontuais.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/garrytan/gstack",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Graphify (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Programação",
+   "o_que_faz": "Transforma codebase em grafo consultável para o agente entender acoplamento; dono não identificado nos posts. Talvez — duplica untangle_codebase instalado em 24/12; sem dono conferido não instala.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null,
+   "motivo_descarte": null
+  },
+  {
+   "nome": "claude-mem / thedotmack/claude-mem (voltou a subir)",
+   "mencoes": 6,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Memória/contexto",
+   "o_que_faz": "Memória permanente entre sessões do agente, local; Apache-2.0 já conferida. Talvez — duplica a memória atual do Muse.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/thedotmack/claude-mem",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Ruflo / ruvnet/ruvlo (voltou a subir)",
+   "mencoes": 5,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Enxame de 50+ agentes coordenados (hive-mind) para Claude Code e Codex; post novo na tarde de 25/12. Talvez — só se um episódio pedir enxame, com teto de token; no dia a dia é custo sem retorno.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/ruvnet/ruvlo",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "i-have-adhd (voltou a subir)",
+   "mencoes": 4,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Programação",
+   "o_que_faz": "Força resposta curta, numerada e acionável do agente; repostagens do mesmo carrossel de 22 skills, dono não identificado nos posts. Talvez — espírito já coberto por ponytail_lazy/unslop.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null,
+   "motivo_descarte": null
+  },
+  {
+   "nome": "agency-agents / msitarzewski/agency-agents (voltou a subir)",
+   "mencoes": 4,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Agentes",
+   "o_que_faz": "230+ agentes especialistas prontos (The Agency); MIT já conferida em rodada anterior. Talvez — pacote inteiro fora, só papel pontual se precisar; duplica founder_skill/arena_skill.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/msitarzewski/agency-agents",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Walk-In Skill / Motionsites-AI/walk-in-skill",
+   "mencoes": 1,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Design/sites",
+   "o_que_faz": "Site walk-in: scroll caminha para dentro do lugar real (loja, café, academia, galeria), seis referências abertas com prompt completo, Claude Code/Codex/Cursor; MIT conferida no README/SKILL.md, geração de vídeo custa crédito se não houver filmagem própria. Vale instalar — INSTALADO (walk_in_skill) como skill operacional com trava de custo e stand-in declarado; upstream não executado. Serve à renda extra (site para comércio local).",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/Motionsites-AI/walk-in-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Collage / prakhar2603/collage-skill",
+   "mencoes": 1,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Vídeo/conteúdo",
+   "o_que_faz": "Explainer de colagem de papel estilo Vox e engraving reel vertical sincronizado à voz, peças de domínio público do Wikimedia Commons, HyperFrames sem API key; MIT conferida, recorte de objeto bom só no macOS. Vale instalar — INSTALADO (collage_paper_explainer) como skill operacional com crédito das peças obrigatório; upstream não executado. Formato novo para Drop News/livro.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/prakhar2603/collage-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Bold Council / HnHSolvane/bold-council",
+   "mencoes": 1,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Agentes/decisão",
+   "o_que_faz": "Conselho de 5 conselheiros que interroga, debate de verdade e entrega Go/Change/Stop; MIT conferida, repo novo de 24/12 com 1 estrela, sessão completa gasta 11–14 rodadas auxiliares. Talvez — duplica grill_me/founder_skill/arena_skill e consome cota; só para decisão grande, em modo quick.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/HnHSolvane/bold-council",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "GPT-code-video-skills",
+   "mencoes": 1,
+   "radar": "2026-12-25 (22h)",
+   "categoria": "Vídeo/skills",
+   "o_que_faz": "Extrai cortes, paleta e prompts de qualquer vídeo para reconstruir o reel e traz pack de 662 skills de vídeo classificadas por segurança; MIT segundo o post, repositório não identificado no post (link só por comentário XRAY) e o próprio demo errou 12 de 16 shots. Talvez — duplica reverse_engineer_video/video_to_skill/pyscenedetect; sem repo identificado não instala.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null,
+   "motivo_descarte": null
   }
  ]
 }
