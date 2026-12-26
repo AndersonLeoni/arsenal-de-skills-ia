@@ -8310,6 +8310,226 @@
    "status": "só no radar",
    "link_original": null,
    "motivo_descarte": null
+  },
+  {
+   "nome": "gstack / garrytan/gstack (voltou a subir)",
+   "mencoes": 10,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Programação",
+   "o_que_faz": "Time de engenharia em skills (office-hours, review, QA, ship); MIT já conferida, quase só listões nesta varredura.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/garrytan/gstack",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Context7 / upstash/context7 (voltou a subir)",
+   "mencoes": 9,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Agentes/MCP",
+   "o_que_faz": "MCP de documentação atualizada de biblioteca; só listões.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/upstash/context7",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Graphify (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Programação",
+   "o_que_faz": "Codebase vira grafo consultável; dono não identificado nos posts, duplica untangle_codebase.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "sickn33/agentic-awesome-skills (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Catálogo de 3.900+ skills; só consulta pontual com vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/sickn33/agentic-awesome-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "last30days-skill (voltou a subir)",
+   "mencoes": 8,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Pesquisa",
+   "o_que_faz": "Pesquisa social dos últimos 30 dias com síntese; post de 26/12 no trio power skills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Caveman (voltou a subir)",
+   "mencoes": 7,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Programação",
+   "o_que_faz": "Resposta telegráfica para economizar token; duplica ponytail_lazy/unslop e perde clareza.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "ECC / affaan-m/ECC (voltou a subir)",
+   "mencoes": 7,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Programação/agentes",
+   "o_que_faz": "Everything Claude Code, harness gigante compatível Codex/Cursor segundo posts de 26/12; pacote inteiro fora.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/affaan-m/ECC",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "i-have-adhd / ayghri/i-have-adhd (voltou, dono identificado)",
+   "mencoes": 5,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Programação",
+   "o_que_faz": "Resposta curta e acionável; MIT conferida na API em 26/12. Espírito já coberto por ponytail_lazy/unslop.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/ayghri/i-have-adhd",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "reels-edit 31 estilos (voltou, dono citado 404)",
+   "mencoes": 3,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Vídeo",
+   "o_que_faz": "31 estilos de reel por comando; post de 26/12 cita ryansimpson/reels-edit MIT, mas o repo retornou 404 na conferência — não instalar.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Ruflo / ruvnet/ruvlo (voltou a subir)",
+   "mencoes": 3,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Enxame de 60+ agentes; só com teto de token se um episódio pedir.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/ruvnet/ruvlo",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "youtube-agent-skill (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Vídeo/conteúdo",
+   "o_que_faz": "11 skills de YouTube (script, retenção, shorts); já instalada (youtube_agent_skill).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Pack Roblox — 14 repos (Nick Saraev)",
+   "mencoes": 1,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Games",
+   "o_que_faz": "Roblox Studio MCP, boilerplate, Luau skill, Rojo, ProfileStore etc.; repos exatos não identificados no post e game fora dos projetos dele.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "REAV / kunchenguid/reav",
+   "mencoes": 1,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Vídeo/skills",
+   "o_que_faz": "Reverse engineer de vídeo com evidência medida/timecoded e receita para original; MIT conferida. INSTALADO (reav_video_teardown), modelos/hosted com trava.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/kunchenguid/reav",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Gemini DemoLab / google-gemini/demolab",
+   "mencoes": 1,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Design/pesquisa",
+   "o_que_faz": "Skills oficiais Gemini: deep-research, frontend-design, nano-banana-parallax, research-visuals; Apache-2.0 conferida. INSTALADO (gemini_demolab), geração com trava de custo.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/google-gemini/demolab",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "ORBIT — índice de 1.000 skills (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Índice de skills 3D/motion/game para Claude/Codex/Hermes; repositório não identificado no post, duplica find_skills.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Sandbox Runtime / anthropics/sandbox-runtime",
+   "mencoes": 1,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Agentes/segurança",
+   "o_que_faz": "Sandbox OS-level (arquivos/rede) para agente/MCP sem container; Apache-2.0 conferida, beta research preview, pede npm global — não conectado.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/anthropics/sandbox-runtime",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "anarlog / fastrepl/anarlog (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Produtividade",
+   "o_que_faz": "Bloco de notas de reunião local-first, BYOK; MIT conferida. Fora do fluxo atual dele.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/fastrepl/anarlog",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Pack SEO — claude-seo/geo-seo/schema/programmatic-seo/seo-skills/claude-blog",
+   "mencoes": 1,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Marketing/SEO",
+   "o_que_faz": "6 skills de SEO em 5 repos segundo o post; donos não identificados, duplica marketing_skills/open_seo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Stack CrewAI + MCP Servers + Browser Use (fluxo)",
+   "mencoes": 1,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Orquestração CrewAI + MCP oficial + Browser Use; fluxo sem repo único, pode exigir API key, duplica agentes do Muse.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "storytelling / artemnovitckii content-skills (voltou a subir)",
+   "mencoes": 1,
+   "radar": "2026-12-26 (08h)",
+   "categoria": "Conteúdo",
+   "o_que_faz": "Skill de storytelling (hook, ritmo, plot twist); já instalada via content_skills_artem.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
   }
  ]
 }
