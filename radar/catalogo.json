@@ -8948,6 +8948,226 @@
    "status": "só no radar",
    "link_original": "https://github.com/microsoft/graphrag",
    "motivo_descarte": "Talvez — MIT conferida, mas pesado e duplica a memória/pesquisa atual; só com corpus grande próprio"
+  },
+  {
+   "nome": "ECC / affaan-m/ECC (voltou a subir)",
+   "mencoes": 30,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Programação/agentes",
+   "o_que_faz": "Harness gigante de agentes/skills/hooks, compatível com Codex segundo os posts; post novo na manhã de 27/12, mas o mais engajado é listão.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/affaan-m/ECC",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Impeccable / pbakaus/impeccable (voltou a subir)",
+   "mencoes": 17,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Design/sites",
+   "o_que_faz": "Design skill anti-slop para Claude/Codex/Cursor; posts novos na madrugada de 27/12.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/pbakaus/impeccable",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Taste Skill / Leonxlnx/taste-skill (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Design/sites",
+   "o_que_faz": "Regras de gosto visual para site não sair genérico; post de 27/12 alerta hooks que rodam comandos na sessão.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Leonxlnx/taste-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "linkedin-skills / sergebulaev/linkedin-skills (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Conteúdo",
+   "o_que_faz": "12 skills de LinkedIn para Claude Code e Codex; screenshot do repo de novo em 27/12.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/sergebulaev/linkedin-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "MotionSites-AI/claude-skill (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Design/sites",
+   "o_que_faz": "Sites cinematográficos/3D por prompt para Claude Code/Codex/Cursor; post novo em 27/12.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Motionsites-AI/claude-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Lemo-Opuscar / lemomo-ai/lemo-opuscar (voltou a subir)",
+   "mencoes": 9,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Vídeo/motion",
+   "o_que_faz": "Estilos visuais para explainer animado, de novo em listões de animação de 27/12.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/lemomo-ai/lemo-opuscar",
+   "motivo_descarte": "prompts CC BY-NC já conferidos — fora; duplica huashu/cinetic"
+  },
+  {
+   "nome": "Agent Reach / Panniantong/Agent-Reach (voltou a subir)",
+   "mencoes": 6,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Pesquisa/agentes",
+   "o_que_faz": "Lê plataformas sociais/web sem API oficial, usando login do usuário segundo post de 27/12.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Panniantong/Agent-Reach",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Sellbird (voltou a subir)",
+   "mencoes": 3,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Marketing/vendas",
+   "o_que_faz": "Prospecção/outreach: acha empresas, decisores e manda cold email, em listões de marketing.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "repositório não identificado no post, outreach em massa fora do foco e risco de spam"
+  },
+  {
+   "nome": "GSD Core / open-gsd/gsd-core",
+   "mencoes": 2,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Programação",
+   "o_que_faz": "Workflow spec-driven com contexto em arquivos e subagentes frescos para tarefa longa; MIT conferida na API.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/open-gsd/gsd-core",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Ruflo / ruvnet/ruvlo (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Enxame de 60+ agentes com memória coletiva; post forte na madrugada de 27/12, comentários céticos com custo de uso.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/ruvnet/ruvlo",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "video-to-skill / danny19862025/video-to-skill (variante nova)",
+   "mencoes": 2,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Vídeo/skills",
+   "o_que_faz": "Vídeo tutorial vira skill reutilizável para Claude/Codex/Cursor; YouTube pede chave Gemini, MP4 não; MIT conferida.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/danny19862025/video-to-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Task Observer (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Skills",
+   "o_que_faz": "Meta-skill que observa correções e sugere atualização de skill sem aplicar sozinha; 2 posts em 27/12.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Zernio (MCP de Instagram)",
+   "mencoes": 1,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Conteúdo/Instagram",
+   "o_que_faz": "Conector MCP de terceiro que lê métricas e posta reels automaticamente a partir do Claude.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "repositório não identificado no post, entregar o Instagram a terceiro duplica o conector oficial e a aprovação dele"
+  },
+  {
+   "nome": "Skills — meta-skill diretório de 1M de skills",
+   "mencoes": 1,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Skills (catálogo)",
+   "o_que_faz": "Promete buscar num diretório gigante e baixar skills automaticamente para o setup; link só por comentário SKILLS.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "repositório não identificado no post, download automático sem vetting e duplica find_skills"
+  },
+  {
+   "nome": "insta-claude",
+   "mencoes": 1,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Conteúdo/Instagram",
+   "o_que_faz": "Skill única que promete roteiro, voz, animação, postagem e aprendizado de performance do reel.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Ubersuggest SEO Skills / ubersuggest/seo-skills",
+   "mencoes": 1,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Marketing/SEO",
+   "o_que_faz": "9 skills + 1 agente de SEO com dados ao vivo para Claude Code; Apache-2.0 conferida na API.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/ubersuggest/seo-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "alma + future-agi + t3code (top 10 GitHub 27/12)",
+   "mencoes": 1,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Agentes",
+   "o_que_faz": "Cliente GUI de agentes, observabilidade de agentes e app de controle Claude Code/Codex, só no listão diário do gittrend.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Courtroom / cratosgpt/courtroom-skill",
+   "mencoes": 1,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Agentes/decisão",
+   "o_que_faz": "Põe uma ideia em julgamento: acusação, defesa, juiz e júri com lentes diferentes votam com condições; MIT conferida na API.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/cratosgpt/courtroom-skill",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "delegate-skills / amElnagdy/delegate-skills",
+   "mencoes": 1,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Programação",
+   "o_que_faz": "Delega tarefa de código a outro agente CLI por lane, com revisão do diff antes do commit; MIT conferida.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/amElnagdy/delegate-skills",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "hidden-logic / Prowess (novos, fora do corte por engajamento)",
+   "mencoes": 1,
+   "radar": "2026-12-27 (08h)",
+   "categoria": "Vídeo/agentes",
+   "o_que_faz": "Explainer 3D vertical por comando e dashboard único de skills/MCP/plugins para vários agentes.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
   }
  ]
 }
