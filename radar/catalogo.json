@@ -9808,6 +9808,226 @@
    "status": "descartado",
    "link_original": "https://www.instagram.com/reel/DhQTJvHh-gu/",
    "motivo_descarte": "PolyForm Noncommercial conferida no LICENSE — fora da instalação automática e do uso comercial do perfil; ideia serve ao reel falado"
+  },
+  {
+   "nome": "HyperFrames (voltou a subir)",
+   "mencoes": 30,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "HTML vira MP4 com motion e legenda; topo do listão de vídeo repostado.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Remotion (voltou a subir)",
+   "mencoes": 24,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Vídeo programático em React, na série 'Claude Code virou estúdio de vídeo'.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "FFmpeg Skill (voltou a subir)",
+   "mencoes": 22,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Edição de vídeo por comando dentro do agente, em todo listão de vídeo.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "instagram-agent-skill (voltou a subir)",
+   "mencoes": 21,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "13 skills de Instagram (hook, reel, carrossel, resposta) prometendo rodar a conta.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Superpowers / obra/superpowers (voltou a subir)",
+   "mencoes": 19,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Fluxo de engenharia com brainstorm, plano, TDD e subagentes.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "pacote duplica addy_agent_skills/grill_me/no_mistakes_gate; só cherry-pick"
+  },
+  {
+   "nome": "anthropics/skills (voltou a subir)",
+   "mencoes": 18,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Pack oficial de skills da Anthropic no listão '30 Claude Skills in 2027'.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "base já coberta pelas skills instaladas; só cherry-pick pontual"
+  },
+  {
+   "nome": "Whisper (voltou a subir)",
+   "mencoes": 17,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Transcrição com tempos para o agente saber onde cortar.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "já coberto no pipeline (video_use/ffmpeg_skill com Whisper local); sem skill nova"
+  },
+  {
+   "nome": "Impeccable / pbakaus/impeccable (voltou a subir)",
+   "mencoes": 17,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Design anti-slop para Claude/Codex/Cursor.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "Apache-2.0 já conferida, duplica hallmark/ui_ux_pro_max/frontend_design/antislop_filter"
+  },
+  {
+   "nome": "UI UX Pro Max (voltou a subir)",
+   "mencoes": 17,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Design system e UI para agente, em listões de design.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "OpenMontage (voltou a subir)",
+   "mencoes": 16,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Prompt vira filme completo; série repetida em vários perfis.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Ghost Editor (voltou a subir)",
+   "mencoes": 15,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Editor de vídeo com IA dentro do Claude Code, só em listão de 15 repos de vídeo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "só listão repostado e duplica hyperframes/video_use/editonny; sem ganho claro"
+  },
+  {
+   "nome": "mattpocock/skills (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Skills de engenharia do Matt Pocock no topo dos rankings.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "MotionSites-AI/claude-skill (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Site cinematográfico a partir de designs de referência.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "licença NOASSERTION já conferida (fora da instalação automática) e duplica walk_in_skill/hairline_motion"
+  },
+  {
+   "nome": "Marketing Skills / coreyhaines31 (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Skills de marketing/CRO/copy para agente.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "Ponytail (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Agente preguiçoso que escreve menos código sem pular teste.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": null
+  },
+  {
+   "nome": "linkedin-skills / sergebulaev/linkedin-skills (voltou a subir)",
+   "mencoes": 10,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Skills de LinkedIn para Claude Code/Codex.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "MIT já conferida, parte exige API key; só se quiser presença profissional"
+  },
+  {
+   "nome": "Design Taste API / Taste Search API (novo)",
+   "mencoes": 3,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "API que busca 10 mil+ sites bem avaliados e julga o design para o site não sair genérico.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "repositório não identificado no post, cara de serviço/API (custo não declarado) e duplica hallmark/antislop_filter/design_dna"
+  },
+  {
+   "nome": "Reel Room (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Skill que transforma take cru em reel pronto: corta pausa, escolhe take, legenda palavra a palavra, confere hook e gera capa.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "repositório não identificado no post e duplica editonny/video_use/hyperframes; ideia do call sheet serve ao reel falado"
+  },
+  {
+   "nome": "open-3d-skills (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Plugin que ensina o agente a gerar cena 3D só por código, sem modelo .OBJ/.FBX/.GLB, para site interativo.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post",
+   "motivo_descarte": "repositório não identificado no post e duplica threejs_skills/bob_3d_agents; só com repo e licença conferidos"
+  },
+  {
+   "nome": "Ply2D / danielwh2/ply2d (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-28 (22h)",
+   "categoria": "Radar Instagram",
+   "o_que_faz": "Modelo .glb/.obj/.vox/.aseprite ou PNG em fatias vira sprite pixel 2.5D girando em canvas 2D, sem WebGL; MIT conferida no LICENSE.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/danielwh2/ply2d",
+   "motivo_descarte": null
   }
  ]
 }
