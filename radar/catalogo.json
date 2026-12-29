@@ -10268,6 +10268,206 @@
    "link_original": "",
    "motivo": "repositório não identificado no post e duplica agent_memory_markdown; só com repo conferido",
    "post_instagram": "https://www.instagram.com/p/DhhkOb3xAb_/"
+  },
+  {
+   "nome": "HyperFrames (voltou a subir)",
+   "mencoes": 39,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "HTML vira MP4 com motion e legenda; topo dos listões repostados. Já instalado — já instalado (hyperframes).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "Remotion (voltou a subir)",
+   "mencoes": 36,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Vídeo programático em React. Já instalado — já instalado (remotion).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "FFmpeg Skill (voltou a subir)",
+   "mencoes": 28,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Edição de vídeo por comando no agente. Já instalado — já instalado (ffmpeg_skill).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "OpenMontage (voltou a subir)",
+   "mencoes": 26,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Prompt vira filme completo. Já instalado — já instalado (open_montage).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "Superpowers / obra/superpowers (voltou a subir)",
+   "mencoes": 25,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Fluxo de engenharia com brainstorm, plano, TDD e subagentes. Talvez — duplica addy_agent_skills/grill_me/no_mistakes_gate; só cherry-pick.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/obra/superpowers"
+  },
+  {
+   "nome": "Impeccable / pbakaus/impeccable (voltou a subir)",
+   "mencoes": 23,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Design anti-slop para Claude/Codex/Cursor. Talvez — Apache-2.0 já conferida, duplica hallmark/ui_ux_pro_max/frontend_design/antislop_filter.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "instagram-agent-skill (voltou a subir)",
+   "mencoes": 22,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "13 skills de Instagram. Já instalado — já instalado (instagram_agent_skill); publicação segue com aprovação dele.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/Jakeschincariol/instagram-agent-skill"
+  },
+  {
+   "nome": "Lemo-Opuscar (voltou a subir)",
+   "mencoes": 21,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "99 estilos de filme para animação com Claude. Não faz sentido — licença não-comercial já conferida.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": null
+  },
+  {
+   "nome": "Whisper (voltou a subir)",
+   "mencoes": 20,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Transcrição de áudio/vídeo. Talvez — já coberto no pipeline com Whisper local; sem skill nova.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "Three.js Skills (voltou a subir)",
+   "mencoes": 19,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Gráficos/cenas 3D no navegador. Já instalado — já instalado (threejs_skills).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "anthropics/skills (voltou a subir)",
+   "mencoes": 17,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Pack oficial de skills da Anthropic. Talvez — base já coberta; só cherry-pick pontual.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/anthropics/skills"
+  },
+  {
+   "nome": "Humanizer (voltou a subir)",
+   "mencoes": 15,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Tira cara de texto de IA. Já instalado — já instalado (humanizer).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "Marketing Skills / coreyhaines31 (voltou a subir)",
+   "mencoes": 15,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Skills de marketing/CRO/copy. Já instalado — já instalado (marketing_skills).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+   "nome": "Taste Skill / Leonxlnx/taste-skill (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Gosto visual para site não sair genérico. Talvez — duplica hallmark/ibelick_skills/design_dna.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Leonxlnx/taste-skill"
+  },
+  {
+   "nome": "Ponytail (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Agente que escreve menos código sem pular teste. Já instalado — já instalado (ponytail_lazy).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": null
+  },
+  {
+   "nome": "UI UX Pro Max (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Design system e UI para agente. Já instalado — já instalado (ui_ux_pro_max).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+   "nome": "Reels Edit — 32 estilos (voltou a subir)",
+   "mencoes": 4,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Estilos de edição nomeados aplicados pelo Claude. Talvez — repositório não identificado no post e duplica hyperframes/editonny.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
+  },
+  {
+   "nome": "Artideck / Innei/artideck (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Agente desenha opções em artefatos locais no navegador; você escolhe e fixa comentário. Vale instalar — INSTALADO (artideck_visual_review, MIT; upstream não executado).",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/Innei/artideck"
+  },
+  {
+   "nome": "Pixel Agents / pixel-agents-hq/pixel-agents (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "Agentes viram personagens pixel art num escritório. Talvez — MIT conferida, hoje só Claude Code; ideia de reel, sem runtime agora.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/pixel-agents-hq/pixel-agents"
+  },
+  {
+   "nome": "Claude Skill — 39 designs de site (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-29 (12h)",
+   "categoria": "Radar 29/12 12h",
+   "o_que_faz": "39 designs/prompts de site. Talvez — repositório não identificado no post (funil AI) e duplica hallmark/ui_ux_pro_max.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": null
   }
  ]
 }
