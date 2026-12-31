@@ -11068,6 +11068,206 @@
    "veredito": "Não faz sentido",
    "status": "descartado",
    "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "HyperFrames (voltou a subir)",
+   "mencoes": 36,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "HTML vira MP4 com motion e legenda; topo dos listões de vídeo. Já instalado — já instalado (hyperframes).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "instagram-agent-skill (voltou a subir)",
+   "mencoes": 34,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "13 skills de Instagram (hook, legenda, plano semanal) em onda de posts novos hoje. Já instalado — já instalado (instagram_agent_skill); publicação segue com aprovação dele.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/Jakeschincariol/instagram-agent-skill"
+  },
+  {
+   "nome": "FFmpeg Skill (voltou a subir)",
+   "mencoes": 33,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Edição de vídeo por comando dentro do agente. Já instalado — já instalado (ffmpeg_skill).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "anthropics/skills (voltou a subir)",
+   "mencoes": 23,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Pack oficial de skills da Anthropic circulando de novo. Talvez — base já coberta pelas skills instaladas; só cherry-pick pontual.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/anthropics/skills"
+  },
+  {
+   "nome": "Superpowers / obra/superpowers (voltou a subir)",
+   "mencoes": 22,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Fluxo de engenharia com brainstorm, plano, TDD e subagentes. Talvez — duplica addy_agent_skills/grill_me/no_mistakes_gate; só cherry-pick com vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/obra/superpowers"
+  },
+  {
+   "nome": "UI UX Pro Max (voltou a subir)",
+   "mencoes": 22,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Design system e UI para agente. Já instalado — já instalado (ui_ux_pro_max).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+   "nome": "Impeccable / pbakaus/impeccable (voltou a subir)",
+   "mencoes": 21,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Design anti-slop para Claude/Codex/Cursor. Talvez — Apache-2.0 já conferida, duplica hallmark/ui_ux_pro_max/frontend_design/antislop_filter.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/pbakaus/impeccable"
+  },
+  {
+   "nome": "Remotion (voltou a subir)",
+   "mencoes": 20,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Vídeo programático em React. Já instalado — já instalado (remotion).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Whisper (voltou a subir)",
+   "mencoes": 19,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Transcrição com tempos para o agente saber onde cortar. Talvez — já coberto no pipeline (video_use/ffmpeg_skill com Whisper local); sem skill nova.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Marketing Skills / coreyhaines31 (voltou a subir)",
+   "mencoes": 19,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Skills de marketing/CRO/copy para agente. Já instalado — já instalado (marketing_skills).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+   "nome": "Taste Skill / Leonxlnx/taste-skill (voltou a subir)",
+   "mencoes": 17,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Gosto visual para site não sair genérico. Talvez — duplica hallmark/ibelick_skills/design_dna e hook pede vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Leonxlnx/taste-skill"
+  },
+  {
+   "nome": "Humanizer (voltou a subir)",
+   "mencoes": 14,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Tira cara de texto de IA da escrita. Já instalado — já instalado (humanizer).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Ghost Editor (voltou a subir)",
+   "mencoes": 14,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Editor de vídeo por IA dentro do Claude Code, em todo listão de vídeo. Talvez — só listão repostado e duplica hyperframes/video_use/editonny; sem ganho claro.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "mattpocock/skills (voltou a subir)",
+   "mencoes": 14,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Skills de engenharia do Matt Pocock (grill-me, TDD, diagnóstico). Já instalado — já instalado em parte (grill_me); resto duplica addy_agent_skills.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/mattpocock/skills"
+  },
+  {
+   "nome": "OpenMontage (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Produção de vídeo por agente a partir de um tema. Já instalado — já instalado (open_montage).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Agent Reach / Panniantong/Agent-Reach (voltou a subir)",
+   "mencoes": 5,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "CLI que lê Reddit/X/YouTube e outras plataformas sem API key paga; post novo 'AGENT EYES' hoje. Talvez — MIT já conferida, mas duplica a busca social/radar e parte pede login próprio/respeito aos termos; sem conectar conta.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+   "nome": "Open UI / 21ar/open-ui (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Biblioteca de 2.400+ interações reais de 500+ apps, cada uma com guia DESIGN.md para o agente adaptar o padrão; MIT conferida no repo. Vale instalar — INSTALADO (open_ui_interactions, MIT; skill operacional, upstream não executado, gravações/marcas de terceiros não copiadas); serve aos apps dele quando um gesto/motion pedir referência real.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/21ar/open-ui"
+  },
+  {
+   "nome": "watermarks-remover / guillaumemeyer (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Remove a marca d'água invisível de proveniência de texto gerado por IA. Não faz sentido — é apagar rastro de origem de texto de IA, não ganho para o perfil, e humanizer já cobre escrita natural; fora da instalação.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "https://github.com/guillaumemeyer/watermarks-remover"
+  },
+  {
+   "nome": "ResumeSkills / Paramchoudhary (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Currículo + vaga viram perguntas prováveis de entrevista com respostas de treino. Talvez — só faz sentido se ele for preparar entrevista; o próprio post avisa que o exemplo inventa detalhe fora do currículo, então exige conferência.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Paramchoudhary/ResumeSkills"
+  },
+  {
+   "nome": "trailoftbits/skills — variant-analysis (voltou)",
+   "mencoes": 1,
+   "radar": "2026-12-30 (22h)",
+   "categoria": "Radar 30/12 22h",
+   "o_que_faz": "Caça variantes do mesmo bug no código inteiro, da Trail of Bits. Talvez — segurança/code review pontual; duplica cloudflare_security_audit/debug_skill no uso dele, só cherry-pick se um bug se repetir.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/trailofbits/skills"
   }
  ]
 }
