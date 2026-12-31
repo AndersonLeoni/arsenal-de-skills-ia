@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30",
+ "atualizado_em": "2026-12-31",
  "fonte": "Radar de repositórios de IA no Instagram (execuções teste, 08h, 12h e 22h de 2026-12-12; reel enviado pelo Anderson e execuções 08h e 12h de 2026-12-13)",
  "nota": "Curadoria com crédito. Itens não instalados não têm código copiado aqui; status honesto em cada item. Menções = posts do Instagram que citaram o item na varredura; listões repostados inflam menções.",
  "itens": [
@@ -11268,6 +11268,206 @@
    "veredito": "Talvez",
    "status": "só no radar",
    "link_original": "https://github.com/trailofbits/skills"
+  },
+  {
+   "nome": "HyperFrames (voltou a subir)",
+   "mencoes": 61,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "HTML vira MP4 com motion e legenda; segue no topo dos listões de vídeo. Já instalado — já instalado (hyperframes).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "FFmpeg Skill (voltou a subir)",
+   "mencoes": 46,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Edição de vídeo por comando dentro do agente, citado em quase todo fluxo de vídeo. Já instalado — já instalado (ffmpeg_skill).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Remotion (voltou a subir)",
+   "mencoes": 41,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Vídeo programático em React. Já instalado — já instalado (remotion).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Superpowers / obra/superpowers (voltou a subir)",
+   "mencoes": 29,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Fluxo de engenharia com brainstorm, plano, TDD e subagentes. Talvez — duplica addy_agent_skills/grill_me/no_mistakes_gate; só cherry-pick com vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/obra/superpowers"
+  },
+  {
+   "nome": "instagram-agent-skill (voltou a subir)",
+   "mencoes": 26,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "13 skills de Instagram (hook, legenda, plano semanal), onda segue forte. Já instalado — já instalado (instagram_agent_skill); publicação segue com aprovação dele.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/Jakeschincariol/instagram-agent-skill"
+  },
+  {
+   "nome": "MotionSites Web Builder (voltou a subir)",
+   "mencoes": 22,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Site cinematográfico a partir de centenas de designs empacotados numa skill. Talvez — licença NOASSERTION já conferida (fora da instalação automática) e duplica cinematic_scroll_websites/walk_in_skill/hairline_motion.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Whisper (voltou a subir)",
+   "mencoes": 22,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Transcrição com tempos para o agente saber onde cortar. Talvez — já coberto no pipeline (video_use/ffmpeg_skill com Whisper local); sem skill nova.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "anthropics/skills (voltou a subir)",
+   "mencoes": 21,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Pack oficial de skills da Anthropic circulando de novo. Talvez — base já coberta pelas skills instaladas; só cherry-pick pontual.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/anthropics/skills"
+  },
+  {
+   "nome": "Ponytail (voltou a subir)",
+   "mencoes": 19,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Agente que escreve menos código sem pular teste. Já instalado — já instalado (ponytail_lazy).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Impeccable / pbakaus/impeccable (voltou a subir)",
+   "mencoes": 19,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Design anti-slop para Claude/Codex/Cursor. Talvez — Apache-2.0 já conferida, duplica hallmark/ui_ux_pro_max/frontend_design/antislop_filter.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/pbakaus/impeccable"
+  },
+  {
+   "nome": "UI UX Pro Max (voltou a subir)",
+   "mencoes": 18,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Design system e UI para agente. Já instalado — já instalado (ui_ux_pro_max).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+   "nome": "Humanizer (voltou a subir)",
+   "mencoes": 16,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Tira cara de texto de IA da escrita. Já instalado — já instalado (humanizer).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "mattpocock/skills (voltou a subir)",
+   "mencoes": 15,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Skills de engenharia do Matt Pocock (grill-me, TDD, diagnóstico). Já instalado — já instalado em parte (grill_me); resto duplica addy_agent_skills.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/mattpocock/skills"
+  },
+  {
+   "nome": "Marketing Skills / coreyhaines31 (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Skills de marketing/CRO/copy para agente. Já instalado — já instalado (marketing_skills).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+   "nome": "frontend-design (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Skill oficial de front-end da Anthropic em onda de posts de design. Já instalado — já instalado (frontend_design).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/anthropics/skills"
+  },
+  {
+   "nome": "linkedin-skills (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Agente de LinkedIn com skills de conteúdo/perfil. Talvez — MIT já conferida numa variante, parte exige API key; só se quiser presença profissional.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Individual Narrative / Saeedmora/individual-narrative (novo)",
+   "mencoes": 3,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Dá ao agente uma vida simulada de 20 anos via MCP para gerar 'intuição'; 3 posts do mesmo autor e o repo citado retornou 404 na conferência. Talvez — curiosidade de pesquisa, sem uso nos projetos dele e sem repo conferido; não instala.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "marketing-factory.skill (novo)",
+   "mencoes": 2,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "12 agentes prometendo marca de US$ 1M e 50 reels UGC via Higgsfield MCP; repositório não identificado no post, funil SKILL. Não faz sentido — promessa inflada, custo do Higgsfield não declarado e duplica marketing_skills/instagram_agent_skill; ideia dos 12 papéis serve de checklist, sem instalar.",
+   "veredito": "Não faz sentido",
+   "status": "descartado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "motion-js / aj47/motion-js (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Motion graphics em canvas JS puro renderizado pelo Chrome direto no encoder de hardware; MIT conferida no repo (criado em 20/12, 12 estrelas). Vale instalar — INSTALADO (motion_js_canvas, MIT; skill operacional, upstream não executado, exige GPU — testar cena curta e cair para Remotion/HyperFrames se falhar); serve de render alternativo do reel do Crimson.",
+   "veredito": "Vale instalar",
+   "status": "instalado",
+   "link_original": "https://github.com/aj47/motion-js"
+  },
+  {
+   "nome": "shared-agent-memory (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-31 (08h)",
+   "categoria": "Radar 31/12 08h",
+   "o_que_faz": "Memória local compartilhada entre Claude Code/Codex/Gemini via SQLite + MCP, com guard contra segredo. Talvez — dono do repo não identificado com confiança no post e duplica agent_memory_markdown; só com repo e licença conferidos.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
   }
  ]
 }
