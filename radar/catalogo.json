@@ -11468,6 +11468,206 @@
    "veredito": "Talvez",
    "status": "só no radar",
    "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "HyperFrames (voltou a subir)",
+   "mencoes": 54,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "HTML vira MP4 com motion e legenda; segue no topo dos listões de vídeo. Já instalado — já instalado (hyperframes).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "FFmpeg Skill (voltou a subir)",
+   "mencoes": 42,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Edição de vídeo por comando dentro do agente, citado em quase todo fluxo de vídeo. Já instalado — já instalado (ffmpeg_skill).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Marketing Skills / coreyhaines31 (voltou a subir)",
+   "mencoes": 41,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Skills de marketing/CRO/copy para agente, onda forte de posts dedicados. Já instalado — já instalado (marketing_skills).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+   "nome": "Remotion (voltou a subir)",
+   "mencoes": 27,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Vídeo programático em React. Já instalado — já instalado (remotion).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Whisper (voltou a subir)",
+   "mencoes": 20,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Transcrição com tempos para o agente saber onde cortar. Talvez — já coberto no pipeline (video_use/ffmpeg_skill com Whisper local); sem skill nova.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Superpowers / obra/superpowers (voltou a subir)",
+   "mencoes": 19,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Fluxo de engenharia com brainstorm, plano, TDD e subagentes. Talvez — duplica addy_agent_skills/grill_me/no_mistakes_gate; só cherry-pick com vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/obra/superpowers"
+  },
+  {
+   "nome": "anthropics/skills (voltou a subir)",
+   "mencoes": 17,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Pack oficial de skills da Anthropic circulando de novo. Talvez — base já coberta pelas skills instaladas; só cherry-pick pontual.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/anthropics/skills"
+  },
+  {
+   "nome": "Impeccable / pbakaus/impeccable (voltou a subir)",
+   "mencoes": 14,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Design anti-slop para Claude/Codex/Cursor. Talvez — Apache-2.0 já conferida, duplica hallmark/ui_ux_pro_max/frontend_design/antislop_filter.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/pbakaus/impeccable"
+  },
+  {
+   "nome": "Humanizer (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Tira cara de texto de IA da escrita. Já instalado — já instalado (humanizer).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "mattpocock/skills (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Skills de engenharia do Matt Pocock (grill-me, TDD, diagnóstico). Já instalado — já instalado em parte (grill_me); resto duplica addy_agent_skills.",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/mattpocock/skills"
+  },
+  {
+   "nome": "Ghost Editor (voltou a subir)",
+   "mencoes": 13,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Editor de vídeo por IA dentro do Claude Code, em todo listão de vídeo. Talvez — só listão repostado e duplica hyperframes/video_use/editonny; sem ganho claro.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Taste Skill / Leonxlnx/taste-skill (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Gosto visual para site não sair genérico. Talvez — duplica hallmark/ibelick_skills/design_dna e hook pede vetting.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/Leonxlnx/taste-skill"
+  },
+  {
+   "nome": "UI UX Pro Max (voltou a subir)",
+   "mencoes": 12,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Design system e UI para agente. Já instalado — já instalado (ui_ux_pro_max).",
+   "veredito": "Já instalado",
+   "status": "instalado",
+   "link_original": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+   "nome": "last30days (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Pesquisa social dos últimos 30 dias para pauta. Talvez — duplica a busca social/radar que já roda.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Claude Shorts (voltou a subir)",
+   "mencoes": 11,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Shorts/reels automáticos a partir de vídeo longo, nos listões. Talvez — duplica hyperframes/editonny/autoclip; sem ganho claro sobre o pipeline.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Mirabase / mirabase/mirabase (voltou a subir)",
+   "mencoes": 2,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Memória/contexto compartilhado entre Claude Code, Codex e Cursor via MCP, com pacote de contexto citado por tarefa; 2 posts novos em 31/12. Talvez — Apache-2.0 já conferida, mas duplica agent_memory_markdown instalado em 29/12 e pede runtime próprio; sem ganho claro agora.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "https://github.com/mirabase/mirabase"
+  },
+  {
+   "nome": "gamedev — loop screenshot-crítica (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Agente roda o jogo/app, tira screenshots das mesmas câmeras, critica o visual e itera um elemento por vez mantendo só o que melhora; repositório não identificado no post (funil GAME). Talvez — sem repo/licença não instala, mas a ideia serve direto aos apps/editor dele e reforça test_as_a_user/artideck_visual_review.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "Obsidian Mind + Obsidian Second Brain (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Claude puxa só as notas relevantes do vault e atualiza a base durante a conversa; repositório não identificado no post (funil MEMORY). Talvez — duplica obsidian_skills/agent_memory_markdown; só com repo e licença conferidos.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "reel2repo / Reel to Repo (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "Bot recebe um reel salvo, identifica os repositórios citados e avisa se algum parece suspeito; repositório não identificado no post (link na bio). Talvez — ideia é o próprio radar dele, mas instalação automática de skill alheia fere a regra de vetting/aprovação; só com repo conferido e trava manual.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
+  },
+  {
+   "nome": "tune Codex / ASTRA 101 (novo)",
+   "mencoes": 1,
+   "radar": "2026-12-31 (12h)",
+   "categoria": "Radar 31/12 12h",
+   "o_que_faz": "16 skills + 10 regras de AGENTS.md para rotear tarefas grandes do Codex; repositório não identificado no post (funil ASTRA). Talvez — duplica o arsenal já instalado e sem repo/licença não instala; ideia do roteamento silencioso em tarefa pequena serve de referência.",
+   "veredito": "Talvez",
+   "status": "só no radar",
+   "link_original": "repositório não identificado no post"
   }
  ]
 }
